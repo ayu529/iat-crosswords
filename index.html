@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f5f1" />
+    <title>Crossword — A little space to think</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Crossword home">
+        <span class="brand-mark" aria-hidden="true">✳</span>
+        <span>little clues</span>
+      </a>
+      <span class="edition">A MOMENT FOR YOURSELF</span>
+      <button class="menu-button" type="button" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <main class="page">
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR DAILY PAUSE</p>
+        <h1 id="page-title">A little space<br class="mobile-break" /> to think.</h1>
+        <p class="subtitle">A fresh grid, whenever you’re ready.</p>
+      </section>
+
+      <section class="puzzle" aria-label="Crossword puzzle">
+        <div class="puzzle-heading">
+          <div>
+            <p class="puzzle-date">MONDAY, NOVEMBER 21</p>
+            <h2>The little crossword <span>·</span> No. 001</h2>
+          </div>
+          <div class="timer" aria-label="Timer">
+            <span class="timer-dot"></span>
+            <span id="timer">00:00</span>
+          </div>
+        </div>
+
+        <div class="play-area">
+          <div class="grid-wrap">
+            <div class="crossword-grid" role="grid" aria-label="Empty crossword grid"></div>
+            <p class="grid-hint"><span class="keycap">↵</span> Tap a square to begin</p>
+          </div>
+
+          <aside class="clues" aria-label="Clues">
+            <div class="clue-tabs" role="tablist" aria-label="Clue direction">
+              <button class="clue-tab active" id="across-tab" type="button" role="tab" aria-selected="true">Across</button>
+              <button class="clue-tab" id="down-tab" type="button" role="tab" aria-selected="false">Down</button>
+            </div>
+            <div class="clue-empty">
+              <span class="clue-spark" aria-hidden="true">✳</span>
+              <p>Your clues will<br />be right here.</p>
+              <span class="clue-note">For now, enjoy the quiet.</span>
+            </div>
+            <div class="clue-footer">
+              <span>13 × 13 GRID</span>
+              <span>NO RUSH</span>
+            </div>
+          </aside>
+        </div>
+
+        <footer class="puzzle-footer">
+          <span>Made for curious minds.</span>
+          <span class="footer-heart" aria-hidden="true">♥</span>
+          <span>Take your time</span>
+        </footer>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© LITTLE CLUES</span>
+      <span>A SMALL DAILY DELIGHT</span>
+    </footer>
+  </body>
+</html>
