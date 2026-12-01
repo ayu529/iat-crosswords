@@ -21,7 +21,12 @@ const puzzleProgress = document.querySelector("#puzzle-progress");
 const clueProgress = document.querySelector("#clue-progress");
 const gridSize = document.querySelector("#grid-size");
 const winDialog = document.querySelector("#win-dialog");
+const guideDialog = document.querySelector("#guide-dialog");
 const sourceList = document.querySelector("#source-list");
+const codeLanguageOptions = document.querySelectorAll('input[name="code-language"]');
+const supportedCodeLanguages = new Set(["python", "c", "cpp"]);
+const codeLanguageLabels = { python: "Python", c: "C", cpp: "C++" };
+let codeLanguage = "python";
 const northAmericaTimeZone = "America/New_York";
 const dateKeyFormatter = new Intl.DateTimeFormat("en-US", {
   timeZone: northAmericaTimeZone,
@@ -85,7 +90,17 @@ function buildPuzzlePool(data) {
       typeof source.title !== "string" ||
       !source.url?.startsWith("https://en.wikipedia.org/wiki/") ||
       typeof source.clues?.across !== "string" ||
-      typeof source.clues?.down !== "string"
+      typeof source.clues?.down !== "string" ||
+      (source.examples !== undefined &&
+        (!source.examples ||
+          typeof source.examples !== "object" ||
+          Object.entries(source.examples).some(([language, example]) =>
+            !supportedCodeLanguages.has(language) ||
+            !example ||
+            typeof example.code !== "string" ||
+            (example.output !== undefined && typeof example.output !== "string") ||
+            (example.note !== undefined && typeof example.note !== "string")
+          )))
     ) {
       throw new Error(`The crossword data contains an invalid entry for ${answer}.`);
     }
@@ -117,7 +132,7 @@ function buildPuzzlePool(data) {
     pool.push(puzzle);
   });
 
-  if (pool.length < 50) {
+  if (pool.length < 6) {
     throw new Error("The crossword pool is too small to provide a useful finite rotation.");
   }
 
@@ -255,6 +270,7 @@ function buildEntries() {
   entries = [];
   cellEntries = new Map();
   let number = 0;
+  const shownAnswers = new Set();
 
   activePuzzle.rows.forEach((row, rowIndex) => {
     [...row].forEach((value, columnIndex) => {
@@ -264,10 +280,31 @@ function buildEntries() {
       const startsDown = rowIndex === 0 || !isOpenSquare(activePuzzle.rows[rowIndex - 1][columnIndex]);
       if (!startsAcross && !startsDown) return;
 
+      const candidates = [];
+      const cellAnswers = new Set();
+      if (startsAcross) {
+        const answer = collectCells(rowIndex, columnIndex, "across").map((cell) => activePuzzle.rows[cell.row][cell.column]).join("");
+        if (answer.length >= 2 && !shownAnswers.has(answer) && !cellAnswers.has(answer)) {
+          cellAnswers.add(answer);
+          candidates.push(["across", answer]);
+        }
+      }
+      if (startsDown) {
+        const answer = collectCells(rowIndex, columnIndex, "down").map((cell) => activePuzzle.rows[cell.row][cell.column]).join("");
+        if (answer.length >= 2 && !shownAnswers.has(answer) && !cellAnswers.has(answer)) {
+          cellAnswers.add(answer);
+          candidates.push(["down", answer]);
+        }
+      }
+
+      if (candidates.length === 0) return;
+
       number += 1;
       cells[rowIndex][columnIndex].number = number;
-      if (startsAcross) addEntry("across", rowIndex, columnIndex, number);
-      if (startsDown) addEntry("down", rowIndex, columnIndex, number);
+      candidates.forEach(([wordDirection, answer]) => {
+        shownAnswers.add(answer);
+        addEntry(wordDirection, rowIndex, columnIndex, number);
+      });
     });
   });
 }
@@ -324,6 +361,31 @@ function renderClues() {
   downTab.setAttribute("aria-selected", String(direction === "down"));
 }
 
+function createAnswerExample(entry) {
+  const example = entry.source.examples?.[codeLanguage];
+  if (!example) return null;
+
+  const exampleSection = document.createElement("div");
+  exampleSection.className = "answer-example";
+  const label = document.createElement("span");
+  label.className = "answer-example-label";
+  label.textContent = `${codeLanguageLabels[codeLanguage]} example`;
+  const pre = document.createElement("pre");
+  const code = document.createElement("code");
+  code.textContent = example.code;
+  pre.append(code);
+  exampleSection.append(label, pre);
+  if (example.output || example.note) {
+    const explanation = document.createElement("span");
+    explanation.className = "answer-example-output";
+    explanation.textContent = example.output
+      ? `Output: ${example.output}`
+      : `What it does: ${example.note}`;
+    exampleSection.append(explanation);
+  }
+  return exampleSection;
+}
+
 function renderAnswerChoices() {
   const shownEntries = entries.filter((entry) => entry.direction === answerDirection);
   answerList.replaceChildren();
@@ -350,7 +412,8 @@ function renderAnswerChoices() {
     const answer = document.createElement("span");
     answer.className = "answer-value";
     answer.textContent = entry.answer;
-    answer.hidden = !shownAnswers.has(entry.id);
+    const isShown = shownAnswers.has(entry.id);
+    answer.hidden = !isShown;
 
     const toggle = document.createElement("button");
     toggle.type = "button";
@@ -360,16 +423,27 @@ function renderAnswerChoices() {
       toggle.setAttribute("aria-expanded", String(isShown));
       toggle.setAttribute("aria-label", `${isShown ? "Hide" : "Show"} answer for ${entry.direction} ${entry.number}`);
     };
-    updateToggle(shownAnswers.has(entry.id));
+    updateToggle(isShown);
     toggle.addEventListener("click", () => {
       const isShown = !shownAnswers.has(entry.id);
       if (isShown) shownAnswers.add(entry.id);
       else shownAnswers.delete(entry.id);
       answer.hidden = !isShown;
+      const currentExample = item.querySelector(".answer-example");
+      if (isShown && !currentExample) {
+        const exampleSection = createAnswerExample(entry);
+        if (exampleSection) item.append(exampleSection);
+      } else if (!isShown) {
+        currentExample?.remove();
+      }
       updateToggle(isShown);
     });
 
     item.append(copy, toggle, answer);
+    if (isShown) {
+      const exampleSection = createAnswerExample(entry);
+      if (exampleSection) item.append(exampleSection);
+    }
     answerList.append(item);
   });
 }
@@ -706,14 +780,18 @@ answerDownTab.addEventListener("click", () => setAnswerDirection("down"));
 newPuzzleButton.addEventListener("click", advancePuzzle);
 document.querySelector("#win-close-icon").addEventListener("click", () => winDialog.close());
 document.querySelector("#win-done").addEventListener("click", () => winDialog.close());
+document.querySelector("#guide-start").addEventListener("click", () => guideDialog.close());
 winDialog.addEventListener("click", (event) => {
   if (event.target === winDialog) winDialog.close();
 });
+guideDialog.addEventListener("close", () => localStorage.setItem("crossword-guide-seen", "true"));
 
 const settings = document.querySelector(".settings");
 const settingsButton = document.querySelector("#settings-button");
 const settingsPanel = document.querySelector("#settings-panel");
+const guideOpenButton = document.querySelector("#guide-open");
 const themeOptions = document.querySelectorAll('input[name="theme"]');
+const codeLanguages = supportedCodeLanguages;
 const themes = new Set(["original", "deep-sea", "red", "dark"]);
 const savedTheme = localStorage.getItem("crossword-theme");
 const hasThemePreference = localStorage.getItem("crossword-theme-explicit") === "true";
@@ -727,6 +805,18 @@ function setTheme(theme) {
   });
 }
 
+function setCodeLanguage(language) {
+  if (!codeLanguages.has(language)) {
+    throw new Error(`Unsupported code example language: ${language}.`);
+  }
+  codeLanguage = language;
+  localStorage.setItem("crossword-code-language", language);
+  codeLanguageOptions.forEach((option) => {
+    option.checked = option.value === language;
+  });
+  if (!answerPanel.hidden) renderAnswerChoices();
+}
+
 function closeSettings(returnFocus = false) {
   settingsPanel.hidden = true;
   settingsButton.setAttribute("aria-expanded", "false");
@@ -734,6 +824,9 @@ function closeSettings(returnFocus = false) {
 }
 
 setTheme(initialTheme);
+const savedCodeLanguage = localStorage.getItem("crossword-code-language");
+setCodeLanguage(codeLanguages.has(savedCodeLanguage) ? savedCodeLanguage : "python");
+if (localStorage.getItem("crossword-guide-seen") !== "true") guideDialog.showModal();
 
 settingsButton.addEventListener("click", () => {
   const isOpen = !settingsPanel.hidden;
@@ -741,11 +834,20 @@ settingsButton.addEventListener("click", () => {
   settingsButton.setAttribute("aria-expanded", String(!isOpen));
 });
 
+guideOpenButton.addEventListener("click", () => {
+  closeSettings();
+  guideDialog.showModal();
+});
+
 themeOptions.forEach((option) => {
   option.addEventListener("change", () => {
     localStorage.setItem("crossword-theme-explicit", "true");
     setTheme(option.value);
   });
+});
+
+codeLanguageOptions.forEach((option) => {
+  option.addEventListener("change", () => setCodeLanguage(option.value));
 });
 
 document.addEventListener("click", (event) => {

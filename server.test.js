@@ -21,7 +21,14 @@ test("serves the app with restrictive browser security headers", async () => {
   assert.match(response.headers.get("content-security-policy"), /script-src 'self'/);
   assert.equal(response.headers.get("x-content-type-options"), "nosniff");
   assert.equal(response.headers.get("x-frame-options"), "DENY");
-  assert.match(await response.text(), /Daily computer science crossword/);
+  const page = await response.text();
+  assert.match(page, /Daily computer science crossword/);
+  assert.match(page, /How to play/);
+  assert.match(page, /class="guide-header-button" id="guide-open"/);
+  assert.match(page, /Some longer computer science terms are abbreviated/);
+  assert.match(page, /name="code-language" value="python"/);
+  assert.match(page, /name="code-language" value="c"/);
+  assert.match(page, /name="code-language" value="cpp"/);
 });
 
 test("serves the finite puzzle source as JSON without caching", async () => {
@@ -30,8 +37,22 @@ test("serves the finite puzzle source as JSON without caching", async () => {
   assert.equal(response.status, 200);
   assert.equal(response.headers.get("cache-control"), "no-store");
   assert.ok(data.coreSets.length >= 5);
-  assert.equal(data.miniPairs.length, 15);
-  assert.equal(data.layoutTemplates.length, 200);
+  assert.ok(data.miniPairs.length >= 1);
+  assert.equal(data.layoutTemplates.length, 6);
+  assert.equal(data.wordBank.LADY, undefined);
+  assert.equal(data.wordBank.WALL, undefined);
+  assert.equal(data.wordBank.AREA, undefined);
+  assert.equal(data.wordBank.LEAD, undefined);
+  assert.equal(data.wordBank.BALL, undefined);
+  assert.equal(data.wordBank.RO.clues.down, "A two-letter abbreviation for a file permission that allows reading but not modifying.");
+  for (const language of ["python", "c", "cpp"]) {
+    assert.ok(data.wordBank.RUN.examples[language].code);
+    assert.equal(data.wordBank.RUN.examples[language].output, "Hello, world!");
+  }
+  assert.equal(data.wordBank.RUN.examples.python.code, 'print("Hello, world!")');
+  assert.ok(data.wordBank.INPUT.examples.python.code.includes('input("Name: ")'));
+  assert.ok(data.wordBank.INPUT.examples.c.code.includes("scanf"));
+  assert.ok(data.wordBank.INPUT.examples.cpp.code.includes("std::getline"));
   assert.equal(data.wordBank.BOOLEAN.title, "Boolean data type");
   assert.equal(data.wordBank.MODUS.title, "Modus ponens");
   assert.equal(data.wordBank.PONENS.title, "Modus ponens");
@@ -49,19 +70,46 @@ test("serves the finite puzzle source as JSON without caching", async () => {
   assert.ok(data.coreSets.some((core) => core.relatedWords?.includes("PONENS")));
 });
 
-test("serves 200 unique 7 by 7 layouts with English across and down entries", async () => {
+test("serves 6 unique technical 7 by 7 layouts", async () => {
   const response = await fetch(`${origin}/api/puzzle-data`);
   const data = await response.json();
   const layouts = data.layoutTemplates;
   const masks = new Set();
+  let foundReadOnlyDownEntry = false;
 
-  assert.equal(layouts.length, 200);
+  assert.equal(layouts.length, 6);
   layouts.forEach((layout) => {
     assert.equal(layout.rows.length, 7);
     assert.ok(layout.rows.every((row) => /^[A-Z#]{7}$/.test(row)));
     masks.add(layout.rows.map((row) => row.replace(/[A-Z]/g, ".")).join(""));
 
     let entryCount = 0;
+    let numberedCellCount = 0;
+    for (let row = 0; row < 7; row += 1) {
+      for (let column = 0; column < 7; column += 1) {
+        if (layout.rows[row][column] === "#") continue;
+        const startsAcross = column === 0 || layout.rows[row][column - 1] === "#";
+        const startsDown = row === 0 || layout.rows[row - 1][column] === "#";
+        if (!startsAcross && !startsDown) continue;
+
+        let hasEntry = false;
+        for (const direction of ["across", "down"]) {
+          let answer = "";
+          for (let offset = 0; offset < 7; offset += 1) {
+            const currentRow = direction === "down" ? row + offset : row;
+            const currentColumn = direction === "across" ? column + offset : column;
+            if (currentRow >= 7 || currentColumn >= 7 || layout.rows[currentRow][currentColumn] === "#") break;
+            answer += layout.rows[currentRow][currentColumn];
+          }
+          if (startsAcross && direction === "across" && answer.length >= 2) hasEntry = true;
+          if (startsDown && direction === "down" && answer.length >= 2) hasEntry = true;
+        }
+        assert.equal(hasEntry, true, `Numbered square at ${row + 1},${column + 1} in ${layout.id} has no entry`);
+        numberedCellCount += 1;
+      }
+    }
+    assert.ok(numberedCellCount >= 6);
+
     for (const direction of ["across", "down"]) {
       for (let line = 0; line < 7; line += 1) {
         let answer = "";
@@ -78,6 +126,7 @@ test("serves 200 unique 7 by 7 layouts with English across and down entries", as
           if (!answer) continue;
           assert.ok(answer.length >= 2);
           assert.ok(data.wordBank[answer], `Missing source for ${answer}`);
+          if (direction === "down" && answer === "RO") foundReadOnlyDownEntry = true;
           entryCount += 1;
           answer = "";
         }
@@ -88,6 +137,7 @@ test("serves 200 unique 7 by 7 layouts with English across and down entries", as
   });
 
   assert.equal(masks.size, layouts.length);
+  assert.equal(foundReadOnlyDownEntry, true);
 });
 
 test("rejects unsupported methods and unknown paths", async () => {

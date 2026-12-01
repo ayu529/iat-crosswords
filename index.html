@@ -17,6 +17,7 @@
   <body>
     <header class="topbar">
       <span class="edition">A DAILY MOMENT OF CODE</span>
+      <button class="guide-header-button" id="guide-open" type="button">How to play</button>
       <div class="settings">
         <button
           class="settings-button"
@@ -54,6 +55,21 @@
               <input type="radio" name="theme" value="dark" checked />
               <span class="theme-swatch swatch-dark" aria-hidden="true"></span>
               <span>Dark</span>
+            </label>
+          </fieldset>
+          <fieldset class="language-options">
+            <legend>Code examples</legend>
+            <label class="theme-option">
+              <input type="radio" name="code-language" value="python" checked />
+              <span>Python</span>
+            </label>
+            <label class="theme-option">
+              <input type="radio" name="code-language" value="c" />
+              <span>C</span>
+            </label>
+            <label class="theme-option">
+              <input type="radio" name="code-language" value="cpp" />
+              <span>C++</span>
             </label>
           </fieldset>
         </section>
@@ -157,6 +173,21 @@
         <p class="win-message">Keep exploring these ideas with their Wikipedia articles.</p>
         <ul class="source-list" id="source-list"></ul>
         <button class="win-done" id="win-done" type="button">Back to the crossword</button>
+      </div>
+    </dialog>
+
+    <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-title">
+      <div class="guide-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A QUICK GUIDE</p>
+        <h2 id="guide-title">How to play</h2>
+        <ol class="guide-steps">
+          <li>Select a clue or a numbered square to choose an answer.</li>
+          <li>Type one letter per square. Use the arrow keys to move; a crossing square belongs to both answers.</li>
+          <li>Check the letter count beside each clue. Answers fit their grid spaces exactly.</li>
+          <li>Some longer computer science terms are abbreviated to fit the 7 × 7 grid. The clue will say when an answer is an abbreviation.</li>
+          <li>Use <strong>Hint</strong> to reveal answers. Programming answers can include examples; choose Python, C, or C++ in Settings.</li>
+        </ol>
+        <button class="guide-start" id="guide-start" type="button">Start crossword</button>
       </div>
     </dialog>
   </body>
