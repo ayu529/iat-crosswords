@@ -1,0 +1,218 @@
+{
+  "wordBank": {
+    "AI": {
+      "title": "Artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+      "clues": {
+        "across": "A field of computing focused on making machines perform tasks that seem intelligent.",
+        "down": "The study of computer systems that can solve tasks associated with human intelligence."
+      }
+    },
+    "CSS": {
+      "title": "CSS",
+      "url": "https://en.wikipedia.org/wiki/CSS",
+      "clues": {
+        "across": "A style-sheet language used to change a web page's colors and layout.",
+        "down": "The language used to style HTML pages, including fonts, spacing, and layout."
+      }
+    },
+    "CLI": {
+      "title": "Command-line interface",
+      "url": "https://en.wikipedia.org/wiki/Command-line_interface",
+      "clues": {
+        "across": "A text-based interface where users type commands.",
+        "down": "A way to control a computer by entering commands instead of clicking icons."
+      }
+    },
+    "DNS": {
+      "title": "Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+      "clues": {
+        "across": "The system that helps translate website names into network addresses.",
+        "down": "The internet naming system a browser uses to find a domain's network address."
+      }
+    },
+    "DOM": {
+      "title": "Document Object Model",
+      "url": "https://en.wikipedia.org/wiki/Document_Object_Model",
+      "clues": {
+        "across": "A browser's object-based representation of a web page.",
+        "down": "A programming interface that represents a page as a tree of objects."
+      }
+    },
+    "DO": {
+      "title": "Do while loop",
+      "url": "https://en.wikipedia.org/wiki/Do_while_loop",
+      "clues": {
+        "across": "A keyword that starts one kind of loop that checks its condition after running.",
+        "down": "The first word in a loop construct that runs its body before checking a condition."
+      }
+    },
+    "EMAIL": {
+      "title": "Email",
+      "url": "https://en.wikipedia.org/wiki/Email",
+      "clues": {
+        "across": "A message sent electronically over a computer network.",
+        "down": "Electronic mail sent between users over the internet."
+      }
+    },
+    "END": {
+      "title": "End-of-file",
+      "url": "https://en.wikipedia.org/wiki/End-of-file",
+      "clues": {
+        "across": "A simple marker for the point where a file or input stream has no more data.",
+        "down": "A common word used to mark that a program section or input stream has finished."
+      }
+    },
+    "GO": {
+      "title": "Go (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Go_(programming_language)",
+      "clues": {
+        "across": "A programming language developed at Google.",
+        "down": "A programming language whose name is also a short everyday verb."
+      }
+    },
+    "IDE": {
+      "title": "Integrated development environment",
+      "url": "https://en.wikipedia.org/wiki/Integrated_development_environment",
+      "clues": {
+        "across": "A coding program that combines an editor with development tools.",
+        "down": "Software developers use this environment to write, run, and debug code."
+      }
+    },
+    "IN": {
+      "title": "Membership test",
+      "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+      "clues": {
+        "across": "A Python operator used to test whether a value belongs to a collection.",
+        "down": "The two-letter Python keyword used for a membership check."
+      }
+    },
+    "INPUT": {
+      "title": "Input/output",
+      "url": "https://en.wikipedia.org/wiki/Input/output",
+      "clues": {
+        "across": "Data given to a program for processing.",
+        "down": "Information a program receives before it produces output."
+      }
+    },
+    "IO": {
+      "title": "Input/output",
+      "url": "https://en.wikipedia.org/wiki/Input/output",
+      "clues": {
+        "across": "A common abbreviation for input and output.",
+        "down": "The computer activity of receiving data and producing results, shortened to two letters."
+      }
+    },
+    "IP": {
+      "title": "Internet Protocol",
+      "url": "https://en.wikipedia.org/wiki/Internet_Protocol",
+      "clues": {
+        "across": "The network protocol used to address and route data between computers.",
+        "down": "The protocol family that carries packets from one network address to another."
+      }
+    },
+    "LAN": {
+      "title": "Local area network",
+      "url": "https://en.wikipedia.org/wiki/Local_area_network",
+      "clues": {
+        "across": "A network covering a small area, such as a home or office.",
+        "down": "A computer network limited to a home, school, or workplace."
+      }
+    },
+    "LET": {
+      "title": "Let (programming)",
+      "url": "https://en.wikipedia.org/wiki/Let_(programming)",
+      "clues": {
+        "across": "A keyword used in many languages to declare a variable.",
+        "down": "A common programming keyword for creating a named value."
+      }
+    },
+    "NET": {
+      "title": "Computer network",
+      "url": "https://en.wikipedia.org/wiki/Computer_network",
+      "clues": {
+        "across": "A short name for a connected group of computers that share data.",
+        "down": "A connected group of computers is often shortened to this."
+      }
+    },
+    "NO": {
+      "title": "Boolean data type",
+      "url": "https://en.wikipedia.org/wiki/Boolean_data_type",
+      "clues": {
+        "across": "The negative choice in a yes-or-no setting.",
+        "down": "A common negative value for a yes-or-no option in software."
+      }
+    },
+    "ON": {
+      "title": "Event-driven programming",
+      "url": "https://en.wikipedia.org/wiki/Event-driven_programming",
+      "clues": {
+        "across": "A common state for an enabled option or active event handler.",
+        "down": "The state of a setting that has been enabled."
+      }
+    },
+    "OS": {
+      "title": "Operating system",
+      "url": "https://en.wikipedia.org/wiki/Operating_system",
+      "clues": {
+        "across": "The main software that manages a computer's hardware and applications.",
+        "down": "The software layer that manages files, programs, and computer hardware."
+      }
+    },
+    "RUN": {
+      "title": "Program execution",
+      "url": "https://en.wikipedia.org/wiki/Execution_(computing)",
+      "clues": {
+        "across": "To start a program so the computer carries out its instructions.",
+        "down": "What a program does when its instructions are being executed."
+      }
+    },
+    "SET": {
+      "title": "Set (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Set_(abstract_data_type)",
+      "clues": {
+        "across": "A collection in which each value appears once.",
+        "down": "An abstract data type that stores unique values."
+      }
+    },
+    "STORE": {
+      "title": "Load–store architecture",
+      "url": "https://en.wikipedia.org/wiki/Load%E2%80%93store_architecture",
+      "clues": {
+        "across": "The operation that writes a value to computer memory.",
+        "down": "In a load-store design, this operation saves data in memory."
+      }
+    },
+    "TLS": {
+      "title": "Transport Layer Security",
+      "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+      "clues": {
+        "across": "A protocol that encrypts data sent over the internet.",
+        "down": "The security protocol used by many HTTPS connections."
+      }
+    },
+    "URL": {
+      "title": "Uniform Resource Locator",
+      "url": "https://en.wikipedia.org/wiki/URL",
+      "clues": {
+        "across": "The address of a resource on the web.",
+        "down": "The web address typed into a browser to reach a page."
+      }
+    }
+  },
+  "coreSets": [
+    { "title": "Web Styling & Data Structures", "words": ["CSS", "SET", "STORE", "RUN", "END"] },
+    { "title": "Networks & Program Flow", "words": ["DNS", "NET", "STORE", "RUN", "END"] },
+    { "title": "Developer Tools & Internet", "words": ["CLI", "LAN", "INPUT", "URL", "TLS"] },
+    { "title": "Web Pages & Coding Tools", "words": ["IDE", "DOM", "EMAIL", "IDE", "LET"] },
+    { "title": "Programming & Execution", "words": ["TLS", "LET", "STORE", "RUN", "END"] }
+  ],
+  "miniPairs": [
+    ["AI", "IP"],
+    ["IO", "OS"],
+    ["DO", "ON"],
+    ["GO", "ON"],
+    ["IN", "NO"]
+  ]
+}

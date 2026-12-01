@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f6f5f1" />
-    <title>Crossword — A little space to think</title>
+    <meta name="theme-color" content="#1b1b1d" />
+    <title>Code Daily — A computer science crossword</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -16,39 +16,79 @@
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="#" aria-label="Crossword home">
-        <span class="brand-mark" aria-hidden="true">✳</span>
-        <span>little clues</span>
-      </a>
-      <span class="edition">A MOMENT FOR YOURSELF</span>
-      <button class="menu-button" type="button" aria-label="Open menu">
-        <span></span><span></span>
-      </button>
+      <span class="edition">A DAILY MOMENT OF CODE</span>
+      <div class="settings">
+        <button
+          class="settings-button"
+          id="settings-button"
+          type="button"
+          aria-label="Open settings"
+          aria-expanded="false"
+          aria-controls="settings-panel"
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+            <path d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z" />
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.77 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z" />
+          </svg>
+        </button>
+        <section class="settings-panel" id="settings-panel" aria-labelledby="settings-title" hidden>
+          <h2 id="settings-title">Settings</h2>
+          <fieldset class="theme-options">
+            <legend>Themes</legend>
+            <label class="theme-option">
+              <input type="radio" name="theme" value="original" />
+              <span class="theme-swatch swatch-original" aria-hidden="true"></span>
+              <span>Original</span>
+            </label>
+            <label class="theme-option">
+              <input type="radio" name="theme" value="deep-sea" />
+              <span class="theme-swatch swatch-deep-sea" aria-hidden="true"></span>
+              <span>Deep sea</span>
+            </label>
+            <label class="theme-option">
+              <input type="radio" name="theme" value="red" />
+              <span class="theme-swatch swatch-red" aria-hidden="true"></span>
+              <span>Red</span>
+            </label>
+            <label class="theme-option">
+              <input type="radio" name="theme" value="dark" checked />
+              <span class="theme-swatch swatch-dark" aria-hidden="true"></span>
+              <span>Dark</span>
+            </label>
+          </fieldset>
+        </section>
+      </div>
     </header>
 
     <main class="page">
       <section class="intro" aria-labelledby="page-title">
-        <p class="eyebrow"><span class="eyebrow-line"></span> YOUR DAILY PAUSE</p>
-        <h1 id="page-title">A little space<br class="mobile-break" /> to think.</h1>
-        <p class="subtitle">A fresh grid, whenever you’re ready.</p>
+        <p class="eyebrow"><span class="eyebrow-line"></span> A MOMENT OF YOUR TIME</p>
+        <h1 id="page-title">Every great idea begins with code.</h1>
+        <p class="subtitle">Solve today’s little crossword, one clue at a time.</p>
       </section>
 
-      <section class="puzzle" aria-label="Crossword puzzle">
+      <section class="puzzle" aria-label="Daily computer science crossword">
         <div class="puzzle-heading">
           <div>
-            <p class="puzzle-date">MONDAY, NOVEMBER 21</p>
-            <h2>The little crossword <span>·</span> No. 001</h2>
+            <p class="puzzle-date" id="puzzle-date"></p>
+            <h2 id="puzzle-title"></h2>
           </div>
-          <div class="timer" aria-label="Timer">
-            <span class="timer-dot"></span>
-            <span id="timer">00:00</span>
+          <div class="puzzle-actions">
+            <div class="hint-control">
+              <span class="hint-label">Hint</span>
+              <button class="hint-button" id="hint-button" type="button" aria-label="Reveal a letter" title="Reveal a letter">?</button>
+            </div>
+            <div class="timer" aria-label="Timer">
+              <span class="timer-dot"></span>
+              <span id="timer">00:00</span>
+            </div>
           </div>
         </div>
 
         <div class="play-area">
           <div class="grid-wrap">
-            <div class="crossword-grid" role="grid" aria-label="Empty crossword grid"></div>
-            <p class="grid-hint"><span class="keycap">↵</span> Tap a square to begin</p>
+            <div class="crossword-grid" role="grid" aria-label="Daily crossword grid"></div>
+            <p class="grid-hint" id="game-status" role="status" aria-live="polite">Choose a clue or square to begin.</p>
           </div>
 
           <aside class="clues" aria-label="Clues">
@@ -56,29 +96,46 @@
               <button class="clue-tab active" id="across-tab" type="button" role="tab" aria-selected="true">Across</button>
               <button class="clue-tab" id="down-tab" type="button" role="tab" aria-selected="false">Down</button>
             </div>
-            <div class="clue-empty">
-              <span class="clue-spark" aria-hidden="true">✳</span>
-              <p>Your clues will<br />be right here.</p>
-              <span class="clue-note">For now, enjoy the quiet.</span>
-            </div>
+            <ol class="clue-list" id="clue-list" aria-label="Across clues"></ol>
             <div class="clue-footer">
-              <span>13 × 13 GRID</span>
-              <span>NO RUSH</span>
+              <span id="grid-size"></span>
+              <span id="clue-progress"></span>
             </div>
           </aside>
         </div>
 
         <footer class="puzzle-footer">
-          <span>Made for curious minds.</span>
-          <span class="footer-heart" aria-hidden="true">♥</span>
-          <span>Take your time</span>
+          <button class="new-puzzle-button" id="new-puzzle-button" type="button" aria-label="Generate a new crossword" title="Generate a new crossword" disabled>
+            <svg aria-hidden="true" viewBox="0 0 24 24" fill="none">
+              <path d="M20 7v5h-5" />
+              <path d="M4.7 9a7.5 7.5 0 0 1 12.8-2L20 12M4 17v-5h5" />
+              <path d="M19.3 15a7.5 7.5 0 0 1-12.8 2L4 12" />
+            </svg>
+            <span>New crossword</span>
+          </button>
+          <div class="puzzle-footer-note">
+            <span id="puzzle-progress">0 / 18 WORDS SOLVED</span>
+            <span class="footer-heart" aria-hidden="true">♥</span>
+            <span>Take your time</span>
+          </div>
         </footer>
       </section>
     </main>
 
     <footer class="site-footer">
-      <span>© LITTLE CLUES</span>
-      <span>A SMALL DAILY DELIGHT</span>
+      <span>COMPUTING, ONE CLUE AT A TIME</span>
+      <span>CLUES SOURCED FROM WIKIPEDIA</span>
     </footer>
+
+    <dialog class="win-dialog" id="win-dialog" aria-labelledby="win-title">
+      <div class="win-content">
+        <button class="win-close-icon" id="win-close-icon" type="button" aria-label="Close completion screen">×</button>
+        <p class="eyebrow"><span class="eyebrow-line"></span> PUZZLE COMPLETE</p>
+        <h2 id="win-title">You cracked the code!</h2>
+        <p class="win-message">Keep exploring these ideas with their Wikipedia articles.</p>
+        <ul class="source-list" id="source-list"></ul>
+        <button class="win-done" id="win-done" type="button">Back to the crossword</button>
+      </div>
+    </dialog>
   </body>
 </html>
