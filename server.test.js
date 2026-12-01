@@ -25,6 +25,7 @@ test("serves the app with restrictive browser security headers", async () => {
   assert.match(page, /Daily computer science crossword/);
   assert.match(page, /How to play/);
   assert.match(page, /class="guide-header-button" id="guide-open"/);
+  assert.match(page, /id="win-done" type="button">Generate new crossword/);
   assert.match(page, /Some longer computer science terms are abbreviated/);
   assert.match(page, /name="code-language" value="python"/);
   assert.match(page, /name="code-language" value="c"/);

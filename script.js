@@ -21,11 +21,20 @@ const puzzleProgress = document.querySelector("#puzzle-progress");
 const clueProgress = document.querySelector("#clue-progress");
 const gridSize = document.querySelector("#grid-size");
 const winDialog = document.querySelector("#win-dialog");
+const winTitle = document.querySelector("#win-title");
 const guideDialog = document.querySelector("#guide-dialog");
 const sourceList = document.querySelector("#source-list");
 const codeLanguageOptions = document.querySelectorAll('input[name="code-language"]');
 const supportedCodeLanguages = new Set(["python", "c", "cpp"]);
 const codeLanguageLabels = { python: "Python", c: "C", cpp: "C++" };
+const motivationalPhrases = [
+  "Brilliantly solved!",
+  "Your logic is on point!",
+  "Every clue builds your skills.",
+  "Great work—keep exploring!",
+  "Curiosity just paid off!",
+  "One more problem solved!",
+];
 let codeLanguage = "python";
 const northAmericaTimeZone = "America/New_York";
 const dateKeyFormatter = new Intl.DateTimeFormat("en-US", {
@@ -528,6 +537,18 @@ function restoreProgress() {
 }
 
 function showWinScreen() {
+  const phraseIndexKey = "crossword-motivation-index";
+  const savedPhraseIndex = localStorage.getItem(phraseIndexKey);
+  const parsedPhraseIndex = Number(savedPhraseIndex);
+  const phraseIndex = savedPhraseIndex !== null &&
+    Number.isInteger(parsedPhraseIndex) &&
+    parsedPhraseIndex >= 0 &&
+    parsedPhraseIndex < motivationalPhrases.length
+    ? (parsedPhraseIndex + 1) % motivationalPhrases.length
+    : 0;
+  localStorage.setItem(phraseIndexKey, String(phraseIndex));
+  winTitle.textContent = motivationalPhrases[phraseIndex];
+
   sourceList.replaceChildren();
   const answers = [
     ...new Set([
@@ -702,16 +723,27 @@ function loadDailyPuzzle() {
 
   currentDateKey = dailyDate.dateKey;
   dailyOrder = createDailyOrder(dailyDate.dayNumber);
-  const savedPosition = Number(localStorage.getItem(`crossword-position-${dailyDate.dateKey}`));
-  dailyPuzzlePosition = Number.isInteger(savedPosition) && savedPosition >= 0 && savedPosition < dailyOrder.length
-    ? savedPosition
+  const positionKey = `crossword-position-${dailyDate.dateKey}`;
+  const savedPosition = localStorage.getItem(positionKey);
+  const parsedPosition = Number(savedPosition);
+  const previousLayoutId = localStorage.getItem("crossword-last-layout");
+  dailyPuzzlePosition = savedPosition !== null &&
+    Number.isInteger(parsedPosition) &&
+    parsedPosition >= 0 &&
+    parsedPosition < dailyOrder.length
+    ? (parsedPosition + 1) % dailyOrder.length
     : 0;
+  if (puzzlePool[dailyOrder[dailyPuzzlePosition]].id === previousLayoutId) {
+    dailyPuzzlePosition = (dailyPuzzlePosition + 1) % dailyOrder.length;
+  }
+  localStorage.setItem(positionKey, String(dailyPuzzlePosition));
   renderPuzzleAtCurrentPosition(dailyDate);
 }
 
 function renderPuzzleAtCurrentPosition(dailyDate = getDailyDate()) {
   const puzzleIndex = dailyOrder[dailyPuzzlePosition];
   activePuzzle = puzzlePool[puzzleIndex];
+  localStorage.setItem("crossword-last-layout", activePuzzle.id);
   progressKey = `crossword-progress-${dailyDate.dateKey}-${activePuzzle.id}`;
   puzzleDate.textContent = dailyDate.dateLabel;
   puzzleTitle.textContent = activePuzzle.title;
@@ -745,17 +777,11 @@ function renderPuzzleAtCurrentPosition(dailyDate = getDailyDate()) {
   if (winDialog.open) winDialog.close();
   renderProgress();
   gameStatus.textContent = "Choose a clue or square to begin.";
-  newPuzzleButton.disabled = dailyPuzzlePosition >= dailyOrder.length - 1;
+  newPuzzleButton.disabled = false;
 }
 
 function advancePuzzle() {
-  if (dailyPuzzlePosition + 1 >= dailyOrder.length) {
-    newPuzzleButton.disabled = true;
-    gameStatus.textContent = "You have reached the end of today's crossword set. Come back tomorrow.";
-    return;
-  }
-
-  dailyPuzzlePosition += 1;
+  dailyPuzzlePosition = (dailyPuzzlePosition + 1) % dailyOrder.length;
   localStorage.setItem(`crossword-position-${currentDateKey}`, String(dailyPuzzlePosition));
   renderPuzzleAtCurrentPosition();
 }
@@ -779,7 +805,11 @@ answerAcrossTab.addEventListener("click", () => setAnswerDirection("across"));
 answerDownTab.addEventListener("click", () => setAnswerDirection("down"));
 newPuzzleButton.addEventListener("click", advancePuzzle);
 document.querySelector("#win-close-icon").addEventListener("click", () => winDialog.close());
-document.querySelector("#win-done").addEventListener("click", () => winDialog.close());
+document.querySelector("#win-done").addEventListener("click", () => {
+  winDialog.close();
+  advancePuzzle();
+  newPuzzleButton.focus();
+});
 document.querySelector("#guide-start").addEventListener("click", () => guideDialog.close());
 winDialog.addEventListener("click", (event) => {
   if (event.target === winDialog) winDialog.close();
