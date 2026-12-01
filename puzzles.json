@@ -8,6 +8,126 @@
         "down": "The study of computer systems that can solve tasks associated with human intelligence."
       }
     },
+    "AS": {
+      "title": "English conjunction",
+      "url": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+      "clues": {
+        "across": "A short English word used to compare things or introduce a reason.",
+        "down": "A conjunction that can mean 'while' or 'in the role of.'"
+      }
+    },
+    "AT": {
+      "title": "English preposition",
+      "url": "https://en.wikipedia.org/wiki/Preposition",
+      "clues": {
+        "across": "A short preposition used for a place or time, as in '___ home.'",
+        "down": "The missing word in 'meet me ___ noon.'"
+      }
+    },
+    "BALL": {
+      "title": "Ball",
+      "url": "https://en.wikipedia.org/wiki/Ball",
+      "clues": {
+        "across": "A rounded object used in many games.",
+        "down": "A round object that may be thrown, kicked, or hit in a sport."
+      }
+    },
+    "BE": {
+      "title": "English verb",
+      "url": "https://en.wikipedia.org/wiki/Verb",
+      "clues": {
+        "across": "A verb meaning to exist or happen.",
+        "down": "The verb used in 'to ___ or not to ___.'"
+      }
+    },
+    "ER": {
+      "title": "Interjection",
+      "url": "https://en.wikipedia.org/wiki/Interjection",
+      "clues": {
+        "across": "A brief hesitation sound used while thinking.",
+        "down": "A filler sound a speaker may make before continuing."
+      }
+    },
+    "AGO": {
+      "title": "Time",
+      "url": "https://en.wikipedia.org/wiki/Time",
+      "clues": {
+        "across": "A word meaning in the past, as in 'a week ____.'",
+        "down": "This word means that something happened in the past."
+      }
+    },
+    "HE": {
+      "title": "Personal pronoun",
+      "url": "https://en.wikipedia.org/wiki/Personal_pronoun",
+      "clues": {
+        "across": "A pronoun commonly used for a man or boy.",
+        "down": "A third-person singular pronoun."
+      }
+    },
+    "IS": {
+      "title": "English verb",
+      "url": "https://en.wikipedia.org/wiki/Verb",
+      "clues": {
+        "across": "The present-tense form of 'be' used with he, she, or it.",
+        "down": "A verb form meaning exists or happens."
+      }
+    },
+    "IT": {
+      "title": "Personal pronoun",
+      "url": "https://en.wikipedia.org/wiki/Personal_pronoun",
+      "clues": {
+        "across": "A pronoun often used for a thing, animal, or idea.",
+        "down": "A third-person pronoun commonly used for an object."
+      }
+    },
+    "LADY": {
+      "title": "Lady",
+      "url": "https://en.wikipedia.org/wiki/Lady",
+      "clues": {
+        "across": "A polite word or title for a woman.",
+        "down": "A respectful term used for a woman."
+      }
+    },
+    "LEAD": {
+      "title": "Lead",
+      "url": "https://en.wikipedia.org/wiki/Lead",
+      "clues": {
+        "across": "A soft, dense metal with the chemical symbol Pb.",
+        "down": "The metal with atomic number 82."
+      }
+    },
+    "AND": {
+      "title": "Logical conjunction",
+      "url": "https://en.wikipedia.org/wiki/Logical_conjunction",
+      "clues": {
+        "across": "The logical operator that is true only when both inputs are true.",
+        "down": "A word for the conjunction of two statements, written with this operator."
+      }
+    },
+    "AREA": {
+      "title": "Area (geometry)",
+      "url": "https://en.wikipedia.org/wiki/Area",
+      "clues": {
+        "across": "A measure of the amount of flat space inside a shape.",
+        "down": "The size of a surface, measured in square units."
+      }
+    },
+    "BOOLEAN": {
+      "title": "Boolean data type",
+      "url": "https://en.wikipedia.org/wiki/Boolean_data_type",
+      "clues": {
+        "across": "A data type whose values represent true or false.",
+        "down": "A type used to represent one of two truth values."
+      }
+    },
+    "DNA": {
+      "title": "DNA",
+      "url": "https://en.wikipedia.org/wiki/DNA",
+      "clues": {
+        "across": "The molecule in cells that carries genetic information.",
+        "down": "A molecule that carries an organism's genetic instructions."
+      }
+    },
     "CSS": {
       "title": "CSS",
       "url": "https://en.wikipedia.org/wiki/CSS",
@@ -36,8 +156,8 @@
       "title": "Document Object Model",
       "url": "https://en.wikipedia.org/wiki/Document_Object_Model",
       "clues": {
-        "across": "A browser's object-based representation of a web page.",
-        "down": "A programming interface that represents a page as a tree of objects."
+        "across": "A browser's structure for a web page, which code can read or change.",
+        "down": "A browser represents a web page as connected elements using this model."
       }
     },
     "DO": {
@@ -64,6 +184,22 @@
         "down": "A common word used to mark that a program section or input stream has finished."
       }
     },
+    "EOF": {
+      "title": "End-of-file",
+      "url": "https://en.wikipedia.org/wiki/End-of-file",
+      "clues": {
+        "across": "Short for 'end of file'; it tells a program there is no more input.",
+        "down": "This short form marks the point where a file has no more data."
+      }
+    },
+    "FALSE": {
+      "title": "Truth value",
+      "url": "https://en.wikipedia.org/wiki/Truth_value",
+      "clues": {
+        "across": "The truth value opposite to true.",
+        "down": "In classical logic, this value means a proposition is not true."
+      }
+    },
     "GO": {
       "title": "Go (programming language)",
       "url": "https://en.wikipedia.org/wiki/Go_(programming_language)",
@@ -78,6 +214,14 @@
       "clues": {
         "across": "A coding program that combines an editor with development tools.",
         "down": "Software developers use this environment to write, run, and debug code."
+      }
+    },
+    "IFF": {
+      "title": "If and only if",
+      "url": "https://en.wikipedia.org/wiki/If_and_only_if",
+      "clues": {
+        "across": "A three-letter abbreviation for a statement that implies each other in both directions.",
+        "down": "An equivalence may be read as 'if and only if,' shortened to this."
       }
     },
     "IN": {
@@ -120,6 +264,14 @@
         "down": "A computer network limited to a home, school, or workplace."
       }
     },
+    "MODUS": {
+      "title": "Modus ponens",
+      "url": "https://en.wikipedia.org/wiki/Modus_ponens",
+      "clues": {
+        "across": "Complete the name: ____ tollens. If P leads to Q but Q is false, then P must be false.",
+        "down": "Complete the name: ____ ponens. If P leads to Q and P is true, then Q must be true."
+      }
+    },
     "LET": {
       "title": "Let (programming)",
       "url": "https://en.wikipedia.org/wiki/Let_(programming)",
@@ -136,12 +288,36 @@
         "down": "A connected group of computers is often shortened to this."
       }
     },
+    "NAND": {
+      "title": "NAND logic",
+      "url": "https://en.wikipedia.org/wiki/NAND_logic",
+      "clues": {
+        "across": "A logic operation that is false only when both inputs are true.",
+        "down": "A universal logic gate whose name combines NOT with AND."
+      }
+    },
     "NO": {
       "title": "Boolean data type",
       "url": "https://en.wikipedia.org/wiki/Boolean_data_type",
       "clues": {
         "across": "The negative choice in a yes-or-no setting.",
         "down": "A common negative value for a yes-or-no option in software."
+      }
+    },
+    "NOR": {
+      "title": "NOR logic",
+      "url": "https://en.wikipedia.org/wiki/NOR_logic",
+      "clues": {
+        "across": "A logic operation that is true only when neither input is true.",
+        "down": "A universal logic gate formed by negating OR."
+      }
+    },
+    "NOT": {
+      "title": "Negation",
+      "url": "https://en.wikipedia.org/wiki/Negation",
+      "clues": {
+        "across": "The logical operator that reverses a truth value.",
+        "down": "In propositional logic, this operator turns true into false and false into true."
       }
     },
     "ON": {
@@ -152,12 +328,52 @@
         "down": "The state of a setting that has been enabled."
       }
     },
+    "OR": {
+      "title": "Logical disjunction",
+      "url": "https://en.wikipedia.org/wiki/Logical_disjunction",
+      "clues": {
+        "across": "A logical operator that is true when at least one of its statements is true.",
+        "down": "The connective used for a logical disjunction."
+      }
+    },
     "OS": {
       "title": "Operating system",
       "url": "https://en.wikipedia.org/wiki/Operating_system",
       "clues": {
         "across": "The main software that manages a computer's hardware and applications.",
         "down": "The software layer that manages files, programs, and computer hardware."
+      }
+    },
+    "PROOF": {
+      "title": "Mathematical proof",
+      "url": "https://en.wikipedia.org/wiki/Mathematical_proof",
+      "clues": {
+        "across": "A logical argument that establishes a mathematical statement.",
+        "down": "A sequence of justified steps used to show a theorem is true."
+      }
+    },
+    "RAM": {
+      "title": "Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory",
+      "clues": {
+        "across": "A computer's short-term memory for data it is currently using.",
+        "down": "A computer uses this kind of memory to quickly access active data."
+      }
+    },
+    "PONENS": {
+      "title": "Modus ponens",
+      "url": "https://en.wikipedia.org/wiki/Modus_ponens",
+      "clues": {
+        "across": "The final word in modus ____, the rule that concludes Q when P leads to Q and P is true.",
+        "down": "The name of the rule that concludes Q when P leads to Q and P is true."
+      }
+    },
+    "RO": {
+      "title": "File-system permissions",
+      "url": "https://en.wikipedia.org/wiki/File_system_permissions",
+      "clues": {
+        "across": "A common abbreviation for read-only access.",
+        "down": "A file marked this way can be read but not modified."
       }
     },
     "RUN": {
@@ -176,6 +392,30 @@
         "down": "An abstract data type that stores unique values."
       }
     },
+    "SO": {
+      "title": "English conjunction",
+      "url": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+      "clues": {
+        "across": "A short word that can mean 'therefore.'",
+        "down": "A conjunction used to show a result."
+      }
+    },
+    "STATE": {
+      "title": "State (computer science)",
+      "url": "https://en.wikipedia.org/wiki/State_(computer_science)",
+      "clues": {
+        "across": "The stored information that describes a program or system at a point in time.",
+        "down": "A program's variables and current conditions together describe its current ____."
+      }
+    },
+    "SSO": {
+      "title": "Single sign-on",
+      "url": "https://en.wikipedia.org/wiki/Single_sign-on",
+      "clues": {
+        "across": "The short form for 'single sign-on': one login for several apps.",
+        "down": "Sign in once to access several services; the initials for this are ____."
+      }
+    },
     "STORE": {
       "title": "Load–store architecture",
       "url": "https://en.wikipedia.org/wiki/Load%E2%80%93store_architecture",
@@ -192,6 +432,46 @@
         "down": "The security protocol used by many HTTPS connections."
       }
     },
+    "TOLLENS": {
+      "title": "Modus tollens",
+      "url": "https://en.wikipedia.org/wiki/Modus_tollens",
+      "clues": {
+        "across": "The final word in modus ____, the rule that concludes P is false when P leads to Q but Q is false.",
+        "down": "The name of the rule that concludes P is false when P leads to Q but Q is false."
+      }
+    },
+    "TO": {
+      "title": "English preposition",
+      "url": "https://en.wikipedia.org/wiki/Preposition",
+      "clues": {
+        "across": "A short word meaning toward a place or person.",
+        "down": "The word before an infinitive, as in '___ go.'"
+      }
+    },
+    "TRUE": {
+      "title": "Truth value",
+      "url": "https://en.wikipedia.org/wiki/Truth_value",
+      "clues": {
+        "across": "The truth value opposite to false.",
+        "down": "A proposition that holds in classical logic has this truth value."
+      }
+    },
+    "TWO": {
+      "title": "2",
+      "url": "https://en.wikipedia.org/wiki/2",
+      "clues": {
+        "across": "The number of truth values in classical Boolean logic.",
+        "down": "Binary choices offer this many alternatives."
+      }
+    },
+    "UDF": {
+      "title": "User-defined function",
+      "url": "https://en.wikipedia.org/wiki/User-defined_function",
+      "clues": {
+        "across": "The short form for 'user-defined function': one you write yourself.",
+        "down": "A function a programmer creates instead of using one built into the language."
+      }
+    },
     "URL": {
       "title": "Uniform Resource Locator",
       "url": "https://en.wikipedia.org/wiki/URL",
@@ -199,20 +479,287 @@
         "across": "The address of a resource on the web.",
         "down": "The web address typed into a browser to reach a page."
       }
+    },
+    "USE": {
+      "title": "SQL",
+      "url": "https://en.wikipedia.org/wiki/SQL",
+      "clues": {
+        "across": "A SQL command that selects a database to work with.",
+        "down": "In SQL, this command changes the current database."
+      }
+    },
+    "WALL": {
+      "title": "Wall",
+      "url": "https://en.wikipedia.org/wiki/Wall",
+      "clues": {
+        "across": "A solid divider forming the side of a room or building.",
+        "down": "A vertical structure that divides or encloses a space."
+      }
+    },
+    "WE": {
+      "title": "Personal pronoun",
+      "url": "https://en.wikipedia.org/wiki/Personal_pronoun",
+      "clues": {
+        "across": "A pronoun for the speaker and at least one other person.",
+        "down": "This pronoun means 'you and I' or a group including the speaker."
+      }
+    },
+    "URI": {
+      "title": "Uniform Resource Identifier",
+      "url": "https://en.wikipedia.org/wiki/Uniform_Resource_Identifier",
+      "clues": {
+        "across": "A string that identifies a resource, whether or not it gives its location.",
+        "down": "A name for a resource on a network, abbreviated to three letters."
+      }
+    },
+    "XOR": {
+      "title": "Exclusive or",
+      "url": "https://en.wikipedia.org/wiki/Exclusive_or",
+      "clues": {
+        "across": "A logical operator that is true when exactly one input is true.",
+        "down": "The three-letter name for exclusive disjunction."
+      }
     }
   },
+  "layoutTemplates": [
+    {"id":"layout-001","title":"Logic & Everyday Words","rows":["#IT#OR#","#TO#RO#","#######","WALL###","AREA#IS","LEAD#SO","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-002","title":"Logic & Everyday Words","rows":["WE#WALL","ER#AREA","###LEAD","DO#LADY","ON#####","#####OR","#####RO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-003","title":"Logic & Everyday Words","rows":["OR#HE##","RO#ER##","#######","BALL###","AREA#AS","LEAD#SO","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-004","title":"Logic & Everyday Words","rows":["HE#WALL","ER#AREA","###LEAD","###LADY","#######","#IN#WE#","#NO#ER#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-005","title":"Logic & Everyday Words","rows":["WE#####","ER##IN#","####NO#","BALL###","AREA###","LEAD#IT","LADY#TO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-006","title":"Logic & Everyday Words","rows":["IN#####","NO#####","#####BE","BALL#ER","AREA###","LEAD#AS","LADY#SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-007","title":"Logic & Everyday Words","rows":["HE#BALL","ER#AREA","###LEAD","###LADY","#######","TO###IN","ON###NO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-008","title":"Logic & Everyday Words","rows":["#####IT","IT###TO","TO#####","###BALL","AI#AREA","IP#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-009","title":"Logic & Everyday Words","rows":["DO###WE","ON###ER","#######","###WALL","###AREA","IO#LEAD","OS#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-010","title":"Logic & Everyday Words","rows":["#IN##HE","#NO##ER","#######","IN#WALL","NO#AREA","###LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-011","title":"Logic & Everyday Words","rows":["BALL#BE","AREA#ER","LEAD###","LADY###","#######","IN###IO","NO###OS"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-012","title":"Logic & Everyday Words","rows":["WALL###","AREA###","LEAD#DO","LADY#ON","#######","WE##AS#","ER##SO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-013","title":"Logic & Everyday Words","rows":["BALL#AS","AREA#SO","LEAD###","LADY###","#######","##IS###","##SO###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-014","title":"Logic & Everyday Words","rows":["##AI#IN","##IP#NO","NO#####","ON#BALL","###AREA","###LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-015","title":"Logic & Everyday Words","rows":["BALL#WE","AREA#ER","LEAD###","LADY###","####TO#","IT##ON#","TO#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-016","title":"Logic & Everyday Words","rows":["BALL#AS","AREA#SO","LEAD###","LADY#WE","#####ER","###WE##","###ER##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-017","title":"Logic & Everyday Words","rows":["#IS#TO#","#SO#ON#","#######","WALL###","AREA###","LEAD#AI","LADY#IP"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-018","title":"Logic & Everyday Words","rows":["WALL#TO","AREA#ON","LEAD###","LADY###","#####BE","#BE##ER","#ER####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-019","title":"Logic & Everyday Words","rows":["###BALL","###AREA","NO#LEAD","ON#LADY","#######","#IT##ON","#TO##NO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-020","title":"Logic & Everyday Words","rows":["WALL#IO","AREA#OS","LEAD###","LADY###","#####WE","##OR#ER","##RO###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-021","title":"Logic & Everyday Words","rows":["##IO###","##OS#AS","#####SO","BALL###","AREA###","LEAD#IS","LADY#SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-022","title":"Logic & Everyday Words","rows":["###BALL","AS#AREA","SO#LEAD","###LADY","#######","AS##AT#","SO##TO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-023","title":"Logic & Everyday Words","rows":["##ON###","##NO#HE","#####ER","BALL###","AREA#IO","LEAD#OS","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-024","title":"Logic & Everyday Words","rows":["AS##ON#","SO##NO#","#######","BALL###","AREA###","LEAD#IS","LADY#SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-025","title":"Logic & Everyday Words","rows":["BALL###","AREA#AT","LEAD#TO","LADY###","#####WE","#DO##ER","#ON####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-026","title":"Logic & Everyday Words","rows":["#IO#IT#","#OS#TO#","#######","IN#WALL","NO#AREA","###LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-027","title":"Logic & Everyday Words","rows":["###BALL","###AREA","AT#LEAD","TO#LADY","#######","##AT#TO","##TO#ON"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-028","title":"Logic & Everyday Words","rows":["###ON##","IO#NO##","OS#####","###BALL","###AREA","ON#LEAD","NO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-029","title":"Logic & Everyday Words","rows":["###AT##","IO#TO##","OS#####","###BALL","AI#AREA","IP#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-030","title":"Logic & Everyday Words","rows":["##NO#ON","##ON#NO","#######","###BALL","IN#AREA","NO#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-031","title":"Logic & Everyday Words","rows":["###WALL","TO#AREA","ON#LEAD","###LADY","#OR####","#RO##IS","#####SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-032","title":"Logic & Everyday Words","rows":["WE##IN#","ER##NO#","#######","###BALL","WE#AREA","ER#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-033","title":"Logic & Everyday Words","rows":["####IS#","NO##SO#","ON#####","###WALL","TO#AREA","ON#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-034","title":"Logic & Everyday Words","rows":["IS#WALL","SO#AREA","###LEAD","###LADY","#######","#DO##AT","#ON##TO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-035","title":"Logic & Everyday Words","rows":["WALL###","AREA#ON","LEAD#NO","LADY###","#######","HE###ON","ER###NO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-036","title":"Logic & Everyday Words","rows":["#BALL##","#AREA##","#LEAD##","#LADY##","#####BE","#IT##ER","#TO####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-037","title":"Logic & Everyday Words","rows":["HE###WE","ER###ER","#######","BALL###","AREA#AS","LEAD#SO","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-038","title":"Logic & Everyday Words","rows":["##AI###","##IP#IO","#####OS","#BALL##","#AREA##","#LEAD##","#LADY##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-039","title":"Logic & Everyday Words","rows":["#IN##DO","#NO##ON","#######","###BALL","###AREA","WE#LEAD","ER#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-040","title":"Logic & Everyday Words","rows":["WALL#OR","AREA#RO","LEAD###","LADY###","#######","OR#TO##","RO#ON##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-041","title":"Logic & Everyday Words","rows":["#####AI","IN###IP","NO#####","###BALL","###AREA","IS#LEAD","SO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-042","title":"Logic & Everyday Words","rows":["WALL###","AREA#ON","LEAD#NO","LADY###","#######","##ON#DO","##NO#ON"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-043","title":"Logic & Everyday Words","rows":["###WALL","###AREA","###LEAD","AT#LADY","TO#####","###AT##","###TO##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-044","title":"Logic & Everyday Words","rows":["WALL###","AREA###","LEAD#DO","LADY#ON","#######","WE###AT","ER###TO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-045","title":"Logic & Everyday Words","rows":["OR#BALL","RO#AREA","###LEAD","###LADY","NO#####","ON###DO","#####ON"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-046","title":"Logic & Everyday Words","rows":["OR#IO##","RO#OS##","#######","WALL#AS","AREA#SO","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-047","title":"Logic & Everyday Words","rows":["ON##IN#","NO##NO#","#######","###BALL","###AREA","IN#LEAD","NO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-048","title":"Logic & Everyday Words","rows":["TO#WALL","ON#AREA","###LEAD","###LADY","OR#####","RO##BE#","####ER#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-049","title":"Logic & Everyday Words","rows":["####OR#","DO##RO#","ON#####","##BALL#","##AREA#","##LEAD#","##LADY#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-050","title":"Logic & Everyday Words","rows":["#IT####","#TO##IO","#####OS","BALL###","AREA#NO","LEAD#ON","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-051","title":"Logic & Everyday Words","rows":["##AT#WE","##TO#ER","#######","BALL###","AREA###","LEAD#AI","LADY#IP"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-052","title":"Logic & Everyday Words","rows":["#WE#ON#","#ER#NO#","#######","WALL#WE","AREA#ER","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-053","title":"Logic & Everyday Words","rows":["BALL###","AREA#BE","LEAD#ER","LADY###","#######","#WE##ON","#ER##NO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-054","title":"Logic & Everyday Words","rows":["##AI#ON","##IP#NO","#######","###WALL","###AREA","WE#LEAD","ER#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-055","title":"Logic & Everyday Words","rows":["BALL#WE","AREA#ER","LEAD###","LADY###","#######","#HE##NO","#ER##ON"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-056","title":"Logic & Everyday Words","rows":["#BALL##","#AREA##","#LEAD##","#LADY##","#####TO","##TO#ON","##ON###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-057","title":"Logic & Everyday Words","rows":["##OR#DO","##RO#ON","#######","WALL###","AREA#HE","LEAD#ER","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-058","title":"Logic & Everyday Words","rows":["##BE###","##ER###","#####IO","BALL#OS","AREA###","LEAD#AI","LADY#IP"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-059","title":"Logic & Everyday Words","rows":["BALL###","AREA###","LEAD###","LADY#IO","#####OS","IT#AS##","TO#SO##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-060","title":"Logic & Everyday Words","rows":["WALL###","AREA#BE","LEAD#ER","LADY###","#######","WE##IS#","ER##SO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-061","title":"Logic & Everyday Words","rows":["#IO##TO","#OS##ON","#######","BALL###","AREA#WE","LEAD#ER","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-062","title":"Logic & Everyday Words","rows":["####IO#","####OS#","WALL###","AREA###","LEAD#AS","LADY#SO","#######"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-063","title":"Logic & Everyday Words","rows":["###WALL","OR#AREA","RO#LEAD","###LADY","#######","AI#IT##","IP#TO##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-064","title":"Logic & Everyday Words","rows":["###WALL","###AREA","IT#LEAD","TO#LADY","#######","IS#WE##","SO#ER##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-065","title":"Logic & Everyday Words","rows":["##IS#NO","##SO#ON","#######","WALL#IS","AREA#SO","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-066","title":"Logic & Everyday Words","rows":["AT#AT##","TO#TO##","#######","WALL###","AREA###","LEAD#AT","LADY#TO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-067","title":"Logic & Everyday Words","rows":["TO#####","ON###NO","#####ON","BALL###","AREA###","LEAD#IT","LADY#TO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-068","title":"Logic & Everyday Words","rows":["BALL#IO","AREA#OS","LEAD###","LADY###","####IN#","#IT#NO#","#TO####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-069","title":"Logic & Everyday Words","rows":["AI##HE#","IP##ER#","#######","WALL###","AREA#IT","LEAD#TO","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-070","title":"Logic & Everyday Words","rows":["#####AI","#BE##IP","#ER####","###WALL","###AREA","WE#LEAD","ER#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-071","title":"Logic & Everyday Words","rows":["WALL###","AREA###","LEAD###","LADY###","####NO#","IN##ON#","NO#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-072","title":"Logic & Everyday Words","rows":["BALL#DO","AREA#ON","LEAD###","LADY###","#######","##TO#HE","##ON#ER"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-073","title":"Logic & Everyday Words","rows":["#HE#ON#","#ER#NO#","#######","###WALL","###AREA","ON#LEAD","NO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-074","title":"Logic & Everyday Words","rows":["AI#ON##","IP#NO##","#######","IS#WALL","SO#AREA","###LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-075","title":"Logic & Everyday Words","rows":["OR#NO##","RO#ON##","#######","###BALL","IN#AREA","NO#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-076","title":"Logic & Everyday Words","rows":["#####OR","#DO##RO","#ON####","###BALL","###AREA","###LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-077","title":"Logic & Everyday Words","rows":["DO##AI#","ON##IP#","#######","AT#WALL","TO#AREA","###LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-078","title":"Logic & Everyday Words","rows":["#######","DO#####","ON#####","###WALL","IO#AREA","OS#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-079","title":"Logic & Everyday Words","rows":["####IO#","####OS#","BALL###","AREA#IT","LEAD#TO","LADY###","#######"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-080","title":"Logic & Everyday Words","rows":["#IN##AI","#NO##IP","#######","WALL#AI","AREA#IP","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-081","title":"Logic & Everyday Words","rows":["#WE####","#ER#AI#","####IP#","WALL###","AREA#AS","LEAD#SO","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-082","title":"Logic & Everyday Words","rows":["#IN##IS","#NO##SO","#######","###BALL","HE#AREA","ER#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-083","title":"Logic & Everyday Words","rows":["AS#BALL","SO#AREA","###LEAD","###LADY","#######","##BE#IN","##ER#NO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-084","title":"Logic & Everyday Words","rows":["BE#####","ER#####","###BALL","###AREA","###LEAD","IO#LADY","OS#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-085","title":"Logic & Everyday Words","rows":["WALL#WE","AREA#ER","LEAD###","LADY###","#######","ON##IT#","NO##TO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-086","title":"Logic & Everyday Words","rows":["###BALL","###AREA","###LEAD","IN#LADY","NO#####","##AS#NO","##SO#ON"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-087","title":"Logic & Everyday Words","rows":["AS###IS","SO###SO","#######","ON#BALL","NO#AREA","###LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-088","title":"Logic & Everyday Words","rows":["TO##TO#","ON##ON#","#######","BALL#AT","AREA#TO","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-089","title":"Logic & Everyday Words","rows":["###BALL","IO#AREA","OS#LEAD","###LADY","TO#####","ON##NO#","####ON#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-090","title":"Logic & Everyday Words","rows":["####DO#","#BE#ON#","#ER####","###WALL","###AREA","IS#LEAD","SO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-091","title":"Logic & Everyday Words","rows":["BALL#IT","AREA#TO","LEAD###","LADY###","#######","#TO#AT#","#ON#TO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-092","title":"Logic & Everyday Words","rows":["BALL#AS","AREA#SO","LEAD###","LADY###","#####IT","IT###TO","TO#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-093","title":"Logic & Everyday Words","rows":["#AT#IO#","#TO#OS#","#######","###WALL","AI#AREA","IP#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-094","title":"Logic & Everyday Words","rows":["#BE#IN#","#ER#NOR","#####RO","WALL###","AREA###","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-095","title":"Logic & Everyday Words","rows":["#DO####","#ON##IS","#####SO","WALL###","AREA###","LEAD#NO","LADY#ON"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-096","title":"Logic & Everyday Words","rows":["###BALL","AS#AREA","SO#LEAD","###LADY","#AT####","#TO#TO#","####ON#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-097","title":"Logic & Everyday Words","rows":["AS#BALL","SO#AREA","###LEAD","IN#LADY","NO#####","##AS###","##SO###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-098","title":"Logic & Everyday Words","rows":["IT#BALL","TO#AREA","###LEAD","WE#LADY","ER#####","####IT#","####TO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-099","title":"Logic & Everyday Words","rows":["###WALL","IS#AREA","SO#LEAD","###LADY","#######","IT###ON","TO###NO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-100","title":"Logic & Everyday Words","rows":["###BALL","###AREA","BE#LEAD","ER#LADY","#######","#IN#BE#","#NO#ER#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-101","title":"Logic & Everyday Words","rows":["BALL#IN","AREA#NO","LEAD###","LADY#IO","#####OS","BE#####","ER#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-102","title":"Logic & Everyday Words","rows":["###WALL","HE#AREA","ER#LEAD","###LADY","WE#####","ER###HE","#####ER"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-103","title":"Logic & Everyday Words","rows":["###BALL","TO#AREA","ON#LEAD","###LADY","BE#####","ER#BE##","###ER##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-104","title":"Logic & Everyday Words","rows":["WALL###","AREA###","LEAD###","LADY###","#######","#IT##IS","#TO##SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-105","title":"Logic & Everyday Words","rows":["####IN#","####NO#","IS#####","SO#BALL","###AREA","IT#LEAD","TO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-106","title":"Logic & Everyday Words","rows":["NO#BALL","ON#AREA","###LEAD","###LADY","#AS####","#SO#TO#","####ON#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-107","title":"Logic & Everyday Words","rows":["WE#WALL","ER#AREA","###LEAD","###LADY","TO#####","ON#WE##","###ER##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-108","title":"Logic & Everyday Words","rows":["###TO##","###ON##","#######","BALL###","AREA###","LEAD#IT","LADY#TO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-109","title":"Logic & Everyday Words","rows":["IO###IN","OS###NO","#######","###BALL","IT#AREA","TO#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-110","title":"Logic & Everyday Words","rows":["WALL###","AREA###","LEAD#IT","LADY#TO","#######","##IN#DO","##NO#ON"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-111","title":"Logic & Everyday Words","rows":["BALL###","AREA###","LEAD#AI","LADY#IP","#######","#AS#TO#","#SO#ON#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-112","title":"Logic & Everyday Words","rows":["###WALL","HE#AREA","ER#LEAD","###LADY","#######","####OR#","####RO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-113","title":"Logic & Everyday Words","rows":["#BALL##","#AREA##","#LEAD##","#LADY##","#######","##DO#IN","##ON#NO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-114","title":"Logic & Everyday Words","rows":["#BALL##","#AREA##","#LEAD##","#LADY##","#######","DO#AS##","ON#SO##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-115","title":"Logic & Everyday Words","rows":["###NO##","###ON##","#####IO","BALL#OS","AREA###","LEAD#ON","LADY#NO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-116","title":"Logic & Everyday Words","rows":["NO###WE","ON###ER","#######","BALL#WE","AREA#ER","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-117","title":"Logic & Everyday Words","rows":["TO#####","ON###OR","#####RO","#BALL##","#AREA##","#LEAD##","#LADY##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-118","title":"Logic & Everyday Words","rows":["###WALL","###AREA","HE#LEAD","ER#LADY","#######","IT###IS","TO###SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-119","title":"Logic & Everyday Words","rows":["###WE##","###ER##","BE#####","ER#BALL","###AREA","AT#LEAD","TO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-120","title":"Logic & Everyday Words","rows":["###BALL","###AREA","AI#LEAD","IP#LADY","#######","###AI##","###IP##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-121","title":"Logic & Everyday Words","rows":["#######","AT#BALL","TO#AREA","###LEAD","TO#LADY","ON#####","#######"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-122","title":"Logic & Everyday Words","rows":["#######","BALL#AI","AREA#IP","LEAD###","LADY###","####IT#","####TO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-123","title":"Logic & Everyday Words","rows":["WALL###","AREA#HE","LEAD#ER","LADY###","#######","##ON###","##NO###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-124","title":"Logic & Everyday Words","rows":["AI#WALL","IP#AREA","###LEAD","IS#LADY","SO#####","###IN##","###NO##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-125","title":"Logic & Everyday Words","rows":["WALL###","AREA#IT","LEAD#TO","LADY###","#######","IT#IS##","TO#SO##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-126","title":"Logic & Everyday Words","rows":["WALL###","AREA###","LEAD#AT","LADY#TO","#######","####IT#","####TO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-127","title":"Logic & Everyday Words","rows":["OR###NO","RO###ON","#######","WALL###","AREA###","LEAD#IS","LADY#SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-128","title":"Logic & Everyday Words","rows":["###WALL","IN#AREA","NO#LEAD","###LADY","#######","#DO##IS","#ON##SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-129","title":"Logic & Everyday Words","rows":["TO#####","ON##AT#","####TO#","WALL###","AREA#AI","LEAD#IP","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-130","title":"Logic & Everyday Words","rows":["#####IO","#IO##OS","#OS####","###WALL","TO#AREA","ON#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-131","title":"Logic & Everyday Words","rows":["WALL#IS","AREA#SO","LEAD###","LADY#AT","#####TO","##DO###","##ON###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-132","title":"Logic & Everyday Words","rows":["#####AS","#####SO","AI#####","IP#BALL","###AREA","BE#LEAD","ER#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-133","title":"Logic & Everyday Words","rows":["BALL#ON","AREA#NO","LEAD###","LADY#IT","#####TO","#IT####","#TO####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-134","title":"Logic & Everyday Words","rows":["####TO#","WE##ON#","ER#####","###BALL","###AREA","AS#LEAD","SO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-135","title":"Logic & Everyday Words","rows":["#ON####","#NO####","#######","WALL#IO","AREA#OS","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-136","title":"Logic & Everyday Words","rows":["##BALL#","##AREA#","##LEAD#","##LADY#","#######","AT#IN##","TO#NO##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-137","title":"Logic & Everyday Words","rows":["AT#WALL","TO#AREA","###LEAD","###LADY","#DO####","#ON##NO","#####ON"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-138","title":"Logic & Everyday Words","rows":["#NO####","#ON####","#######","BALL###","AREA###","LEAD#IO","LADY#OS"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-139","title":"Logic & Everyday Words","rows":["ON#####","NO#WALL","###AREA","###LEAD","IO#LADY","OS#####","#######"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-140","title":"Logic & Everyday Words","rows":["BALL###","AREA###","LEAD#BE","LADY#ER","#######","IS#NO##","SO#ON##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-141","title":"Logic & Everyday Words","rows":["#IO####","#OS#AS#","####SO#","WALL###","AREA###","LEAD#AS","LADY#SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-142","title":"Logic & Everyday Words","rows":["#ON#IS#","#NO#SO#","#######","##BALL#","##AREA#","##LEAD#","##LADY#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-143","title":"Logic & Everyday Words","rows":["WALL###","AREA#WE","LEAD#ER","LADY###","####HE#","IS##ER#","SO#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-144","title":"Logic & Everyday Words","rows":["BALL###","AREA#IN","LEAD#NO","LADY###","#######","#IO#WE#","#OS#ER#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-145","title":"Logic & Everyday Words","rows":["####ON#","####NO#","BALL###","AREA###","LEAD###","LADY#IN","#####NO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-146","title":"Logic & Everyday Words","rows":["##IN###","##NO###","#######","###BALL","###AREA","IT#LEAD","TO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-147","title":"Logic & Everyday Words","rows":["#WE#ON#","#ER#NO#","#######","WALL###","AREA###","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-148","title":"Logic & Everyday Words","rows":["#AT#TO#","#TO#ON#","#######","###WALL","###AREA","###LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-149","title":"Logic & Everyday Words","rows":["#IO####","#OS#NO#","####ON#","BALL###","AREA###","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-150","title":"Logic & Everyday Words","rows":["AT#WALL","TO#AREA","###LEAD","###LADY","#######","####HE#","####ER#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-151","title":"Logic & Everyday Words","rows":["BALL###","AREA###","LEAD#IS","LADY#SO","#######","#HE##IT","#ER##TO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-152","title":"Logic & Everyday Words","rows":["WALL###","AREA#IS","LEAD#SO","LADY###","#####IT","TO###TO","ON#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-153","title":"Logic & Everyday Words","rows":["####IN#","####NO#","#######","WALL###","AREA#IN","LEAD#NO","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-154","title":"Logic & Everyday Words","rows":["#DO####","#ON####","###BALL","###AREA","###LEAD","BE#LADY","ER#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-155","title":"Logic & Everyday Words","rows":["##HE#AS","##ER#SO","#######","WALL###","AREA###","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-156","title":"Logic & Everyday Words","rows":["#####ON","#####NO","#######","WALL###","AREA#NO","LEAD#ON","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-157","title":"Logic & Everyday Words","rows":["#####IS","#####SO","#######","BALL###","AREA###","LEAD#HE","LADY#ER"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-158","title":"Logic & Everyday Words","rows":["####IO#","IS##OS#","SO#####","###BALL","###AREA","###LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-159","title":"Logic & Everyday Words","rows":["WALL###","AREA#AS","LEAD#SO","LADY###","#####TO","##IT#ON","##TO###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-160","title":"Logic & Everyday Words","rows":["HE#BALL","ER#AREA","###LEAD","###LADY","#######","DO##DO#","ON##ON#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-161","title":"Logic & Everyday Words","rows":["###BALL","BE#AREA","ER#LEAD","###LADY","#######","#HE####","#ER####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-162","title":"Logic & Everyday Words","rows":["BE#AT##","ER#TO##","#####IO","WALL#OS","AREA###","LEAD###","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-163","title":"Logic & Everyday Words","rows":["WE#####","ER###IS","#####SO","WALL###","AREA#ON","LEAD#NO","LADY###"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-164","title":"Logic & Everyday Words","rows":["#IS####","#SO####","#######","###BALL","IS#AREA","SO#LEAD","###LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-165","title":"Logic & Everyday Words","rows":["###WALL","DO#AREA","ON#LEAD","###LADY","#######","##NO#WE","##ON#ER"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-166","title":"Logic & Everyday Words","rows":["###WALL","###AREA","###LEAD","###LADY","#######","IT##BE#","TO##ER#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-167","title":"Logic & Everyday Words","rows":["AS#TO##","SO#ON##","#######","###WALL","###AREA","WE#LEAD","ER#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-168","title":"Logic & Everyday Words","rows":["IN#WALL","NO#AREA","###LEAD","###LADY","#######","OR#IS##","RO#SO##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-169","title":"Logic & Everyday Words","rows":["#DO##OR","#ON##RO","#######","WALL###","AREA###","LEAD#AS","LADY#SO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-170","title":"Logic & Everyday Words","rows":["###BALL","###AREA","AT#LEAD","TO#LADY","#######","WE##IS#","ER##SO#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-171","title":"Logic & Everyday Words","rows":["###BALL","###AREA","###LEAD","###LADY","#######","#BE##NO","#ER##ON"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-172","title":"Logic & Everyday Words","rows":["###DO##","###ON##","#######","###BALL","###AREA","NO#LEAD","ON#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-173","title":"Logic & Everyday Words","rows":["###BALL","###AREA","###LEAD","###LADY","#######","#NO#IO#","#ON#OS#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-174","title":"Logic & Everyday Words","rows":["##AT###","##TO###","TO#####","ON#BALL","###AREA","IT#LEAD","TO#LADY"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-175","title":"Logic & Everyday Words","rows":["BALL###","AREA#IS","LEAD#SO","LADY###","####AT#","#OR#TO#","#RO####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PROOF"]},
+    {"id":"layout-176","title":"Developer Tools & Internet","rows":["##CLI##","##LAN##","##INPUT","OR##URL","RO##TLS","##IN###","##NO###"],"relatedWords":[]},
+    {"id":"layout-177","title":"Programming & Execution","rows":["TLS##IN","LET##NO","STORE##","##RUN##","##END##","#####IS","#####SO"],"relatedWords":[]},
+    {"id":"layout-178","title":"Logic & Basic Computing","rows":["RAM####","AGO####","MODUS##","##USE##","##SET##","WE###OR","ER###RO"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PONENS","TOLLENS","PROOF"]},
+    {"id":"layout-179","title":"Programming & Boolean Logic","rows":["###HE##","###ER##","UDF##IO","DNA##OS","FALSE##","##SSO##","##EOF##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","MODUS","PONENS","TOLLENS"]},
+    {"id":"layout-180","title":"Logic & Basic Computing","rows":["RAM##HE","AGO##ER","MODUS##","##USE##","##SET##","NO#####","ON#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PONENS","TOLLENS","PROOF"]},
+    {"id":"layout-181","title":"Discrete Logic & Program State","rows":["#####ON","DNS##NO","NOT####","STATE##","##TWO##","##EOF##","#######"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","XOR","MODUS","PONENS","TOLLENS","PROOF"]},
+    {"id":"layout-182","title":"Networks & Program Flow","rows":["#####AT","#####TO","##DNS##","##NET##","##STORE","OR##RUN","RO##END"],"relatedWords":[]},
+    {"id":"layout-183","title":"Developer Tools & Internet","rows":["TO#####","ON#####","##CLI##","##LAN##","##INPUT","TO##URL","ON##TLS"],"relatedWords":[]},
+    {"id":"layout-184","title":"Logic & Basic Computing","rows":["AT###IN","TO###NO","##RAM##","##AGO##","##MODUS","####USE","####SET"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PONENS","TOLLENS","PROOF"]},
+    {"id":"layout-185","title":"Discrete Logic & Program State","rows":["#####IN","#DNS#NO","#NOT###","#STATE#","###TWO#","AI#EOF#","IP#####"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","XOR","MODUS","PONENS","TOLLENS","PROOF"]},
+    {"id":"layout-186","title":"Programming & Execution","rows":["#####OR","#####RO","#TLS###","#LET###","#STORE#","###RUN#","###END#"],"relatedWords":[]},
+    {"id":"layout-187","title":"Programming & Boolean Logic","rows":["#######","#######","UDF##IT","DNA##TO","FALSE##","##SSO##","##EOF##"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","MODUS","PONENS","TOLLENS"]},
+    {"id":"layout-188","title":"Networks & Program Flow","rows":["#####OR","#####RO","DNS####","NET####","STORE##","##RUN##","##END##"],"relatedWords":[]},
+    {"id":"layout-189","title":"Logic & Basic Computing","rows":["#####IN","#####NO","##RAM##","##AGO##","##MODUS","####USE","####SET"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PONENS","TOLLENS","PROOF"]},
+    {"id":"layout-190","title":"Web Styling & Data Structures","rows":["##CSS##","##SET##","##STORE","####RUN","####END","##WE###","##ER###"],"relatedWords":[]},
+    {"id":"layout-191","title":"Programming & Boolean Logic","rows":["####IN#","####NOR","#UDF#RO","#DNA###","#FALSE#","###SSO#","###EOF#"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","MODUS","PONENS","TOLLENS"]},
+    {"id":"layout-192","title":"Programming & Execution","rows":["#######","####IO#","TLS#OS#","LET####","STORE##","##RUN##","##END##"],"relatedWords":[]},
+    {"id":"layout-193","title":"Developer Tools & Internet","rows":["CLI####","LAN####","INPUT##","##URL##","##TLS##","AS#####","SO#####"],"relatedWords":[]},
+    {"id":"layout-194","title":"Web Pages & Coding Tools","rows":["#IDE###","#DOM###","#EMAIL#","###IDE#","ON#LET#","NOR####","#RO####"],"relatedWords":[]},
+    {"id":"layout-195","title":"Developer Tools & Internet","rows":["####AS#","####SO#","CLI####","LAN####","INPUT##","##URL##","##TLS##"],"relatedWords":[]},
+    {"id":"layout-196","title":"Web Styling & Data Structures","rows":["#######","####IN#","CSS#NOR","SET##RO","STORE##","##RUN##","##END##"],"relatedWords":[]},
+    {"id":"layout-197","title":"Web Styling & Data Structures","rows":["####ON#","####NO#","#CSS###","#SET###","#STORE#","###RUN#","###END#"],"relatedWords":[]},
+    {"id":"layout-198","title":"Developer Tools & Internet","rows":["#######","#####TO","CLI##ON","LAN####","INPUT##","##URL##","##TLS##"],"relatedWords":[]},
+    {"id":"layout-199","title":"Logic & Basic Computing","rows":["####HE#","RAM#ER#","AGO####","MODUS##","##USE##","##SET##","#######"],"relatedWords":["BOOLEAN","TRUE","FALSE","AND","OR","NOT","XOR","PONENS","TOLLENS","PROOF"]},
+    {"id":"layout-200","title":"Developer Tools & Internet","rows":["CLI####","LAN####","INPUT##","##URL##","##TLS##","#####IO","#####OS"],"relatedWords":[]}
+  ],
   "coreSets": [
     { "title": "Web Styling & Data Structures", "words": ["CSS", "SET", "STORE", "RUN", "END"] },
     { "title": "Networks & Program Flow", "words": ["DNS", "NET", "STORE", "RUN", "END"] },
     { "title": "Developer Tools & Internet", "words": ["CLI", "LAN", "INPUT", "URL", "TLS"] },
     { "title": "Web Pages & Coding Tools", "words": ["IDE", "DOM", "EMAIL", "IDE", "LET"] },
-    { "title": "Programming & Execution", "words": ["TLS", "LET", "STORE", "RUN", "END"] }
+    { "title": "Programming & Execution", "words": ["TLS", "LET", "STORE", "RUN", "END"] },
+    {
+      "title": "Discrete Logic & Program State",
+      "words": ["DNS", "NOT", "STATE", "TWO", "EOF"],
+      "relatedWords": ["BOOLEAN", "TRUE", "FALSE", "AND", "OR", "XOR", "MODUS", "PONENS", "TOLLENS", "PROOF"]
+    },
+    {
+      "title": "Programming & Boolean Logic",
+      "words": ["UDF", "DNA", "FALSE", "SSO", "EOF"],
+      "relatedWords": ["BOOLEAN", "TRUE", "FALSE", "AND", "OR", "NOT", "XOR", "MODUS", "PONENS", "TOLLENS"]
+    },
+    {
+      "title": "Logic & Basic Computing",
+      "words": ["RAM", "AGO", "MODUS", "USE", "SET"],
+      "relatedWords": ["BOOLEAN", "TRUE", "FALSE", "AND", "OR", "NOT", "XOR", "PONENS", "TOLLENS", "PROOF"]
+    }
   ],
   "miniPairs": [
     ["AI", "IP"],
     ["IO", "OS"],
     ["DO", "ON"],
-    ["GO", "ON"],
-    ["IN", "NO"]
+    ["OR", "RO"],
+    ["IN", "NO"],
+    ["AT", "TO"],
+    ["NO", "ON"],
+    ["ON", "NO"],
+    ["TO", "ON"],
+    ["BE", "ER"],
+    ["AS", "SO"],
+    ["IS", "SO"],
+    ["WE", "ER"],
+    ["HE", "ER"],
+    ["IT", "TO"]
   ]
 }

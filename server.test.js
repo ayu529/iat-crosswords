@@ -29,8 +29,65 @@ test("serves the finite puzzle source as JSON without caching", async () => {
   const data = await response.json();
   assert.equal(response.status, 200);
   assert.equal(response.headers.get("cache-control"), "no-store");
-  assert.equal(data.coreSets.length, 5);
-  assert.equal(data.miniPairs.length, 5);
+  assert.ok(data.coreSets.length >= 5);
+  assert.equal(data.miniPairs.length, 15);
+  assert.equal(data.layoutTemplates.length, 200);
+  assert.equal(data.wordBank.BOOLEAN.title, "Boolean data type");
+  assert.equal(data.wordBank.MODUS.title, "Modus ponens");
+  assert.equal(data.wordBank.PONENS.title, "Modus ponens");
+  assert.match(data.wordBank.MODUS.clues.across, /____ tollens.*Q is false/);
+  assert.match(data.wordBank.MODUS.clues.down, /____ ponens.*P is true/);
+  assert.match(data.wordBank.PONENS.clues.across, /concludes Q when P leads to Q and P is true/);
+  assert.match(data.wordBank.UDF.clues.across, /user-defined function.*write yourself/);
+  assert.match(data.wordBank.SSO.clues.across, /single sign-on.*one login/);
+  assert.ok(data.coreSets.some((core) => core.words.includes("FALSE")));
+  assert.ok(data.coreSets.some((core) => core.words.includes("MODUS")));
+  assert.ok(data.coreSets.some((core) => core.words.includes("RAM") && core.words.includes("AGO")));
+  assert.equal(data.wordBank.VIM, undefined);
+  assert.equal(data.wordBank.ISO, undefined);
+  assert.ok(data.coreSets.some((core) => core.relatedWords?.includes("TOLLENS")));
+  assert.ok(data.coreSets.some((core) => core.relatedWords?.includes("PONENS")));
+});
+
+test("serves 200 unique 7 by 7 layouts with English across and down entries", async () => {
+  const response = await fetch(`${origin}/api/puzzle-data`);
+  const data = await response.json();
+  const layouts = data.layoutTemplates;
+  const masks = new Set();
+
+  assert.equal(layouts.length, 200);
+  layouts.forEach((layout) => {
+    assert.equal(layout.rows.length, 7);
+    assert.ok(layout.rows.every((row) => /^[A-Z#]{7}$/.test(row)));
+    masks.add(layout.rows.map((row) => row.replace(/[A-Z]/g, ".")).join(""));
+
+    let entryCount = 0;
+    for (const direction of ["across", "down"]) {
+      for (let line = 0; line < 7; line += 1) {
+        let answer = "";
+        for (let offset = 0; offset <= 7; offset += 1) {
+          const value = offset === 7
+            ? "#"
+            : direction === "across"
+              ? layout.rows[line][offset]
+              : layout.rows[offset][line];
+          if (value !== "#") {
+            answer += value;
+            continue;
+          }
+          if (!answer) continue;
+          assert.ok(answer.length >= 2);
+          assert.ok(data.wordBank[answer], `Missing source for ${answer}`);
+          entryCount += 1;
+          answer = "";
+        }
+      }
+    }
+
+    assert.ok(entryCount >= 14 && entryCount <= 20);
+  });
+
+  assert.equal(masks.size, layouts.length);
 });
 
 test("rejects unsupported methods and unknown paths", async () => {

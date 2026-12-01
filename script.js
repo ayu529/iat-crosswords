@@ -6,6 +6,12 @@ const clueList = document.querySelector("#clue-list");
 const acrossTab = document.querySelector("#across-tab");
 const downTab = document.querySelector("#down-tab");
 const hintButton = document.querySelector("#hint-button");
+const answerPanel = document.querySelector("#answer-panel");
+const answerControl = hintButton.closest(".hint-control");
+const answerCloseButton = document.querySelector("#answer-close");
+const answerAcrossTab = document.querySelector("#answer-across-tab");
+const answerDownTab = document.querySelector("#answer-down-tab");
+const answerList = document.querySelector("#answer-list");
 const newPuzzleButton = document.querySelector("#new-puzzle-button");
 const gameStatus = document.querySelector("#game-status");
 const timerDisplay = document.querySelector("#timer");
@@ -37,6 +43,8 @@ let activePuzzle;
 let activeWord;
 let selectedCell;
 let direction = "across";
+let answerDirection = "across";
+let shownAnswers = new Set();
 let currentDateKey = "";
 let progressKey = "";
 let dailyOrder = [];
@@ -66,7 +74,7 @@ function getDailyDate() {
 }
 
 function buildPuzzlePool(data) {
-  if (!data || typeof data !== "object" || !data.wordBank || !Array.isArray(data.coreSets) || !Array.isArray(data.miniPairs)) {
+  if (!data || typeof data !== "object" || !data.wordBank || !Array.isArray(data.layoutTemplates)) {
     throw new Error("The crossword data has an invalid shape.");
   }
 
@@ -83,59 +91,30 @@ function buildPuzzlePool(data) {
     }
   });
 
-  const miniPairs = data.miniPairs.map((pair) => {
-    if (
-      !Array.isArray(pair) ||
-      pair.length !== 2 ||
-      pair.some((answer) => typeof answer !== "string" || answer.length !== 2 || !data.wordBank[answer]) ||
-      pair[0][1] !== pair[1][0]
-    ) {
-      throw new Error("The crossword data contains an invalid two-letter word square.");
-    }
-    return pair;
-  });
-
   const pool = [];
-  data.coreSets.forEach((core, coreIndex) => {
+  data.layoutTemplates.forEach((template, templateIndex) => {
     if (
-      typeof core.title !== "string" ||
-      !Array.isArray(core.words) ||
-      core.words.length !== 5 ||
-      core.words.some((answer, index) => {
-        return !data.wordBank[answer] || answer.length !== [3, 3, 5, 3, 3][index];
-      })
+      !template ||
+      typeof template.id !== "string" ||
+      typeof template.title !== "string" ||
+      !Array.isArray(template.rows) ||
+      template.rows.length !== 7 ||
+      template.rows.some((row) => typeof row !== "string" || !/^[A-Z#]{7}$/.test(row)) ||
+      (template.relatedWords !== undefined &&
+        (!Array.isArray(template.relatedWords) || template.relatedWords.some((answer) => !data.wordBank[answer])))
     ) {
-      throw new Error(`The crossword data contains an invalid word set at index ${coreIndex}.`);
+      throw new Error(`The crossword data contains an invalid layout template at index ${templateIndex}.`);
     }
 
-    miniPairs.forEach((topPair, topIndex) => {
-      miniPairs.forEach((bottomPair, bottomIndex) => {
-        const [first, second, center, fourth, fifth] = core.words;
-        const puzzleId = `${coreIndex}-${topIndex}-${bottomIndex}`;
-        const rows = [
-          `#####${topPair[0]}`,
-          `#${first}#${topPair[1]}`,
-          `#${second}###`,
-          `#${center}#`,
-          `###${fourth}#`,
-          `${bottomPair[0]}#${fifth}#`,
-          `${bottomPair[1]}#####`,
-        ];
-        const visibleBlackSquares = chooseVisibleBlackSquares(rows, puzzleId);
-        const miniWords = [...topPair, ...bottomPair];
-        const hasPythonAndBoolean = miniWords.includes("IN") && miniWords.includes("NO");
-        const puzzle = {
-          id: puzzleId,
-          title: hasPythonAndBoolean ? `${core.title} · Python & Boolean Logic` : core.title,
-          rows: rows.map((row, rowIndex) => [...row].map((value, columnIndex) => {
-            if (value !== "#" || visibleBlackSquares.has(positionKey(rowIndex, columnIndex))) return value;
-            return ".";
-          }).join("")),
-        };
-        validatePuzzle(puzzle, data.wordBank);
-        pool.push(puzzle);
-      });
-    });
+    const puzzleId = template.id;
+    const puzzle = {
+      id: puzzleId,
+      title: template.title,
+      relatedWords: template.relatedWords ?? [],
+      rows: [...template.rows],
+    };
+    validatePuzzle(puzzle, data.wordBank);
+    pool.push(puzzle);
   });
 
   if (pool.length < 50) {
@@ -146,59 +125,6 @@ function buildPuzzlePool(data) {
   return pool;
 }
 
-function chooseVisibleBlackSquares(rows, puzzleId) {
-  const candidates = rows.flatMap((row, rowIndex) => [...row].flatMap((value, columnIndex) => {
-    return value === "#" ? [positionKey(rowIndex, columnIndex)] : [];
-  }));
-  let state = 2_166_136_261;
-
-  for (const character of puzzleId) {
-    state = Math.imul(state ^ character.charCodeAt(0), 16_777_619) >>> 0;
-  }
-
-  const random = () => {
-    state = (Math.imul(state, 1_664_525) + 1_013_904_223) >>> 0;
-    return state / 0x1_0000_0000;
-  };
-  const targetCount = 6 + Math.floor(random() * 3);
-
-  for (let attempt = 0; attempt < 100; attempt += 1) {
-    const shuffled = [...candidates];
-    for (let index = shuffled.length - 1; index > 0; index -= 1) {
-      const swapIndex = Math.floor(random() * (index + 1));
-      [shuffled[index], shuffled[swapIndex]] = [shuffled[swapIndex], shuffled[index]];
-    }
-
-    const selected = new Set();
-    const rowCounts = new Map();
-    const columnCounts = new Map();
-    for (const position of shuffled) {
-      const [row, column] = position.split(",").map(Number);
-      if (
-        rowCounts.get(row) >= 2 ||
-        columnCounts.get(column) >= 2 ||
-        selected.has(positionKey(row - 1, column)) ||
-        selected.has(positionKey(row + 1, column)) ||
-        selected.has(positionKey(row, column - 1)) ||
-        selected.has(positionKey(row, column + 1))
-      ) {
-        continue;
-      }
-
-      selected.add(position);
-      rowCounts.set(row, (rowCounts.get(row) ?? 0) + 1);
-      columnCounts.set(column, (columnCounts.get(column) ?? 0) + 1);
-      if (selected.size === targetCount) break;
-    }
-
-    if (selected.size === targetCount && rowCounts.size >= 5 && columnCounts.size >= 4) {
-      return selected;
-    }
-  }
-
-  throw new Error(`Could not create a scattered block layout for puzzle ${puzzleId}.`);
-}
-
 function isOpenSquare(value) {
   return typeof value === "string" && value !== "#" && value !== ".";
 }
@@ -206,22 +132,6 @@ function isOpenSquare(value) {
 function validatePuzzle(puzzle, sources) {
   if (puzzle.rows.length !== 7 || puzzle.rows.some((row) => row.length !== 7)) {
     throw new Error(`Puzzle ${puzzle.id} is not a 7 by 7 grid.`);
-  }
-
-  const blackSquares = [];
-  puzzle.rows.forEach((row, rowIndex) => {
-    [...row].forEach((value, columnIndex) => {
-      if (value !== "#") return;
-      blackSquares.push(positionKey(rowIndex, columnIndex));
-      if (row[columnIndex + 1] === "#" || puzzle.rows[rowIndex + 1]?.[columnIndex] === "#") {
-        throw new Error(`Puzzle ${puzzle.id} has touching black squares.`);
-      }
-    });
-  });
-  const blackRows = new Set(blackSquares.map((position) => Number(position.split(",")[0])));
-  const blackColumns = new Set(blackSquares.map((position) => Number(position.split(",")[1])));
-  if (blackSquares.length < 6 || blackSquares.length > 8 || blackRows.size < 5 || blackColumns.size < 4) {
-    throw new Error(`Puzzle ${puzzle.id} does not have a scattered block layout.`);
   }
 
   for (const direction of ["across", "down"]) {
@@ -414,6 +324,77 @@ function renderClues() {
   downTab.setAttribute("aria-selected", String(direction === "down"));
 }
 
+function renderAnswerChoices() {
+  const shownEntries = entries.filter((entry) => entry.direction === answerDirection);
+  answerList.replaceChildren();
+  answerList.setAttribute("aria-label", `${answerDirection} answers`);
+  answerAcrossTab.classList.toggle("active", answerDirection === "across");
+  answerAcrossTab.setAttribute("aria-selected", String(answerDirection === "across"));
+  answerDownTab.classList.toggle("active", answerDirection === "down");
+  answerDownTab.setAttribute("aria-selected", String(answerDirection === "down"));
+
+  shownEntries.forEach((entry) => {
+    const item = document.createElement("li");
+    item.className = "answer-item";
+
+    const copy = document.createElement("div");
+    copy.className = "answer-copy";
+    const number = document.createElement("span");
+    number.className = "answer-number";
+    number.textContent = `${entry.direction} ${entry.number}`;
+    const clue = document.createElement("span");
+    clue.className = "answer-clue";
+    clue.textContent = entry.clue;
+    copy.append(number, clue);
+
+    const answer = document.createElement("span");
+    answer.className = "answer-value";
+    answer.textContent = entry.answer;
+    answer.hidden = !shownAnswers.has(entry.id);
+
+    const toggle = document.createElement("button");
+    toggle.type = "button";
+    toggle.className = "answer-toggle";
+    const updateToggle = (isShown) => {
+      toggle.textContent = isShown ? "Hide answer" : "Show answer";
+      toggle.setAttribute("aria-expanded", String(isShown));
+      toggle.setAttribute("aria-label", `${isShown ? "Hide" : "Show"} answer for ${entry.direction} ${entry.number}`);
+    };
+    updateToggle(shownAnswers.has(entry.id));
+    toggle.addEventListener("click", () => {
+      const isShown = !shownAnswers.has(entry.id);
+      if (isShown) shownAnswers.add(entry.id);
+      else shownAnswers.delete(entry.id);
+      answer.hidden = !isShown;
+      updateToggle(isShown);
+    });
+
+    item.append(copy, toggle, answer);
+    answerList.append(item);
+  });
+}
+
+function setAnswerDirection(nextDirection) {
+  answerDirection = nextDirection;
+  renderAnswerChoices();
+}
+
+function closeAnswerPanel(returnFocus = false) {
+  answerPanel.hidden = true;
+  hintButton.setAttribute("aria-expanded", "false");
+  if (returnFocus) hintButton.focus();
+}
+
+function toggleAnswerPanel() {
+  const isOpening = answerPanel.hidden;
+  answerPanel.hidden = !isOpening;
+  hintButton.setAttribute("aria-expanded", String(isOpening));
+  if (isOpening) {
+    answerDirection = activeWord?.direction ?? direction;
+    renderAnswerChoices();
+  }
+}
+
 function renderSelection() {
   cells.flat().filter(Boolean).forEach((cell) => {
     const isInActiveWord = activeWord?.cells.includes(cell) ?? false;
@@ -474,10 +455,18 @@ function restoreProgress() {
 
 function showWinScreen() {
   sourceList.replaceChildren();
-  const answers = [...new Set(entries.filter((entry) => entry.direction === "across").map((entry) => entry.answer))];
-
-  answers.forEach((answer) => {
+  const answers = [
+    ...new Set([
+      ...entries.filter((entry) => entry.direction === "across").map((entry) => entry.answer),
+      ...activePuzzle.relatedWords,
+    ]),
+  ];
+  const sources = new Map(answers.map((answer) => {
     const source = wordBank[answer];
+    return [source.url, source];
+  }));
+
+  sources.forEach((source) => {
     const item = document.createElement("li");
     const link = document.createElement("a");
     link.href = source.url;
@@ -578,26 +567,6 @@ function moveInGrid(rowStep, columnStep) {
   if (target) selectCell(target);
 }
 
-function revealLetter() {
-  if (!activeWord) {
-    const firstAcross = entries.find((entry) => entry.direction === "across");
-    if (firstAcross) setActiveWord(firstAcross);
-  }
-
-  if (!activeWord) return;
-  const index = activeWord.cells.findIndex((cell, letterIndex) => cell.letter !== activeWord.answer[letterIndex]);
-  if (index < 0) {
-    gameStatus.textContent = `${direction === "across" ? "Across" : "Down"} ${activeWord.number} is already correct.`;
-    return;
-  }
-
-  const cell = activeWord.cells[index];
-  selectedCell = cell;
-  writeLetter(cell, activeWord.answer[index], true);
-  cell.element.focus({ preventScroll: true });
-  gameStatus.textContent = `A letter was revealed in ${direction === "across" ? "Across" : "Down"} ${activeWord.number}.`;
-}
-
 function handleGridKeydown(event) {
   if (!selectedCell || !activeWord) return;
 
@@ -684,6 +653,8 @@ function renderPuzzleAtCurrentPosition(dailyDate = getDailyDate()) {
   });
 
   buildEntries();
+  shownAnswers = new Set();
+  closeAnswerPanel();
   cells.flat().filter(Boolean).forEach(renderCell);
   restoreProgress();
   entries.forEach((entry) => {
@@ -728,7 +699,10 @@ downTab.addEventListener("click", () => {
     ?.find((item) => item.direction === direction);
   setActiveWord(entry ?? entries.find((item) => item.direction === direction));
 });
-hintButton.addEventListener("click", revealLetter);
+hintButton.addEventListener("click", toggleAnswerPanel);
+answerCloseButton.addEventListener("click", () => closeAnswerPanel(true));
+answerAcrossTab.addEventListener("click", () => setAnswerDirection("across"));
+answerDownTab.addEventListener("click", () => setAnswerDirection("down"));
 newPuzzleButton.addEventListener("click", advancePuzzle);
 document.querySelector("#win-close-icon").addEventListener("click", () => winDialog.close());
 document.querySelector("#win-done").addEventListener("click", () => winDialog.close());
@@ -776,6 +750,11 @@ themeOptions.forEach((option) => {
 
 document.addEventListener("click", (event) => {
   if (!settings.contains(event.target)) closeSettings();
+  if (!answerControl.contains(event.target)) closeAnswerPanel();
+});
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && !answerPanel.hidden) closeAnswerPanel(true);
 });
 
 newPuzzleButton.disabled = true;

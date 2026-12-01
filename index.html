@@ -76,7 +76,29 @@
           <div class="puzzle-actions">
             <div class="hint-control">
               <span class="hint-label">Hint</span>
-              <button class="hint-button" id="hint-button" type="button" aria-label="Reveal a letter" title="Reveal a letter">?</button>
+              <button
+                class="hint-button"
+                id="hint-button"
+                type="button"
+                aria-label="Show answers"
+                aria-haspopup="true"
+                aria-expanded="false"
+                aria-controls="answer-panel"
+                title="Show answers"
+              >
+                ?
+              </button>
+              <section class="answer-panel" id="answer-panel" aria-label="Show answers" hidden>
+                <div class="answer-panel-heading">
+                  <h3>Show an answer</h3>
+                  <button class="answer-close" id="answer-close" type="button" aria-label="Close answers">×</button>
+                </div>
+                <div class="answer-tabs" role="tablist" aria-label="Answer direction">
+                  <button class="answer-tab active" id="answer-across-tab" type="button" role="tab" aria-selected="true">Across</button>
+                  <button class="answer-tab" id="answer-down-tab" type="button" role="tab" aria-selected="false">Down</button>
+                </div>
+                <ol class="answer-list" id="answer-list" aria-label="Across answers"></ol>
+              </section>
             </div>
             <div class="timer" aria-label="Timer">
               <span class="timer-dot"></span>
