@@ -1,0 +1,57 @@
+{
+  "name": "Java Strings & Streams",
+  "entries": [
+    {
+      "clue": "Java: `s.___()` returns the number of characters",
+      "answer": "LENGTH"
+    },
+    {
+      "clue": "Java: `s.___(0)` returns the first character",
+      "answer": "CHARAT"
+    },
+    {
+      "clue": "Java: `s.___(1, 4)` extracts characters 1 through 3",
+      "answer": "SUBSTRING"
+    },
+    {
+      "clue": "Java: `a.___(b)` compares string contents, unlike ==",
+      "answer": "EQUALS"
+    },
+    {
+      "clue": "Java: mutable class with append() for building text in loops",
+      "answer": "STRINGBUILDER"
+    },
+    {
+      "clue": "Java: `list.___().filter(x -> x > 0)` starts a pipeline",
+      "answer": "STREAM"
+    },
+    {
+      "clue": "Java: `.___(x -> x * 2)` transforms each element of a stream",
+      "answer": "MAP"
+    },
+    {
+      "clue": "Java: `.___(x -> x > 0)` keeps only matching stream elements",
+      "answer": "FILTER"
+    },
+    {
+      "clue": "Java: `.___(Collectors.toList())` gathers results into a container",
+      "answer": "COLLECT"
+    },
+    {
+      "clue": "Java: `.___(0, Integer::sum)` folds a stream into one value",
+      "answer": "REDUCE"
+    },
+    {
+      "clue": "Java: `.for___(System.out::println)` prints every stream element",
+      "answer": "EACH"
+    },
+    {
+      "clue": "Java: `String.___(\"%d items\", n)` builds text from a template",
+      "answer": "FORMAT"
+    },
+    {
+      "clue": "Java: `Optional.empty()` represents a value that is ___",
+      "answer": "ABSENT"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Computer Networks",
+  "entries": [
+    {
+      "clue": "Reliable, ordered, connection-oriented transport (acronym)",
+      "answer": "TCP"
+    },
+    {
+      "clue": "Connectionless, low-overhead transport used for games and video (acronym)",
+      "answer": "UDP"
+    },
+    {
+      "clue": "System that turns example.com into an IP address (acronym)",
+      "answer": "DNS"
+    },
+    {
+      "clue": "Protocol that hands out IP addresses automatically (acronym)",
+      "answer": "DHCP"
+    },
+    {
+      "clue": "Device that forwards packets between networks",
+      "answer": "ROUTER"
+    },
+    {
+      "clue": "Number like 443 or 22 that identifies a service on a host",
+      "answer": "PORT"
+    },
+    {
+      "clue": "SYN, SYN-ACK, ACK: the three-way ___",
+      "answer": "HANDSHAKE"
+    },
+    {
+      "clue": "Unit of data at the network layer",
+      "answer": "PACKET"
+    },
+    {
+      "clue": "Maximum data rate of a link",
+      "answer": "BANDWIDTH"
+    },
+    {
+      "clue": "Delay before data starts to arrive",
+      "answer": "LATENCY"
+    },
+    {
+      "clue": "Filters traffic according to rules",
+      "answer": "FIREWALL"
+    },
+    {
+      "clue": "Encryption layer behind the S in HTTPS (acronym)",
+      "answer": "TLS"
+    },
+    {
+      "clue": "Resolves IP addresses to MAC addresses on a LAN (acronym)",
+      "answer": "ARP"
+    },
+    {
+      "clue": "Seven-layer reference model (acronym)",
+      "answer": "OSI"
+    }
+  ]
+}

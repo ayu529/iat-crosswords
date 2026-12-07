@@ -1,0 +1,57 @@
+{
+  "name": "C Basics",
+  "entries": [
+    {
+      "clue": "C: `#___ <stdio.h>` pulls in a header",
+      "answer": "INCLUDE"
+    },
+    {
+      "clue": "C: `___(\"%d items\", n);` prints formatted output",
+      "answer": "PRINTF"
+    },
+    {
+      "clue": "C: `___(\"%d\", &n);` reads formatted input",
+      "answer": "SCANF"
+    },
+    {
+      "clue": "C: `int ___(void) { return 0; }` — where execution begins",
+      "answer": "MAIN"
+    },
+    {
+      "clue": "C: `#___ PI 3.14159` creates a preprocessor macro",
+      "answer": "DEFINE"
+    },
+    {
+      "clue": "C: `___ Point { int x; int y; };` groups fields together",
+      "answer": "STRUCT"
+    },
+    {
+      "clue": "C: `___ unsigned long ulong;` creates a type alias",
+      "answer": "TYPEDEF"
+    },
+    {
+      "clue": "C: `___(int)` yields how many bytes an int occupies",
+      "answer": "SIZEOF"
+    },
+    {
+      "clue": "C: `___ (c) { case 'a': ... }` multi-way branch",
+      "answer": "SWITCH"
+    },
+    {
+      "clue": "C: `do { ... } ___ (x > 0);` checks after each pass",
+      "answer": "WHILE"
+    },
+    {
+      "clue": "C: `___ letter = 'a';` one-byte character type",
+      "answer": "CHAR"
+    },
+    {
+      "clue": "C: `___ int calls = 0;` inside a function keeps its value between calls",
+      "answer": "STATIC"
+    },
+    {
+      "clue": "C: `___ int limit = 10;` can't be modified after initialization",
+      "answer": "CONST"
+    }
+  ]
+}

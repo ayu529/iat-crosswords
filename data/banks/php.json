@@ -1,0 +1,57 @@
+{
+  "name": "PHP",
+  "entries": [
+    {
+      "clue": "PHP: `___ \"Hello\";` outputs text",
+      "answer": "ECHO"
+    },
+    {
+      "clue": "PHP: `___ 'config.php';` includes a file and halts if it's missing",
+      "answer": "REQUIRE"
+    },
+    {
+      "clue": "PHP: `___($arr)` returns how many elements an array has",
+      "answer": "COUNT"
+    },
+    {
+      "clue": "PHP: `___ ($arr as $item) { }`",
+      "answer": "FOREACH"
+    },
+    {
+      "clue": "PHP: `$____['email']` reads a field from a submitted form",
+      "answer": "POST"
+    },
+    {
+      "clue": "PHP: `public ___ __construct()` declares a method",
+      "answer": "FUNCTION"
+    },
+    {
+      "clue": "PHP: `$____['user']` keeps data across requests for one visitor",
+      "answer": "SESSION"
+    },
+    {
+      "clue": "PHP: `___($str)` returns a string's length in bytes",
+      "answer": "STRLEN"
+    },
+    {
+      "clue": "PHP: `___(',', $str)` splits a string into an array",
+      "answer": "EXPLODE"
+    },
+    {
+      "clue": "PHP: `___(',', $arr)` joins an array into a string",
+      "answer": "IMPLODE"
+    },
+    {
+      "clue": "PHP: `___($x)` is true when a variable exists and isn't null",
+      "answer": "ISSET"
+    },
+    {
+      "clue": "PHP: `$db = ___ PDO($dsn);` creates an object",
+      "answer": "NEW"
+    },
+    {
+      "clue": "PHP: `$pdo->___($sql)` creates a statement that guards against injection",
+      "answer": "PREPARE"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "SQL Schema & Transactions",
+  "entries": [
+    {
+      "clue": "SQL: `___ TABLE users (...)` defines a new table",
+      "answer": "CREATE"
+    },
+    {
+      "clue": "SQL: `id INT ___ KEY` uniquely identifies each row",
+      "answer": "PRIMARY"
+    },
+    {
+      "clue": "SQL: `FOREIGN KEY (user_id) ___ users(id)`",
+      "answer": "REFERENCES"
+    },
+    {
+      "clue": "SQL: `___ INTO users (name) VALUES ('Ada');`",
+      "answer": "INSERT"
+    },
+    {
+      "clue": "SQL: `___ users SET name = 'Bo' WHERE id = 1;`",
+      "answer": "UPDATE"
+    },
+    {
+      "clue": "SQL: `___ FROM users WHERE id = 1;` removes rows",
+      "answer": "DELETE"
+    },
+    {
+      "clue": "SQL: `___ TABLE temp;` removes the whole table and its data",
+      "answer": "DROP"
+    },
+    {
+      "clue": "SQL: `___ TABLE users ADD COLUMN age INT;`",
+      "answer": "ALTER"
+    },
+    {
+      "clue": "SQL: `email TEXT ___` forbids repeated values",
+      "answer": "UNIQUE"
+    },
+    {
+      "clue": "SQL: `CREATE ___ idx_email ON users(email);` speeds up lookups",
+      "answer": "INDEX"
+    },
+    {
+      "clue": "SQL: `name TEXT NOT ___` makes a column required",
+      "answer": "NULL"
+    },
+    {
+      "clue": "SQL: `___;` makes a transaction's changes permanent",
+      "answer": "COMMIT"
+    },
+    {
+      "clue": "SQL: `___;` undoes an uncommitted transaction",
+      "answer": "ROLLBACK"
+    },
+    {
+      "clue": "SQL: `CREATE ___ active AS SELECT ...` a stored, named query",
+      "answer": "VIEW"
+    }
+  ]
+}

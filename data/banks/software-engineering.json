@@ -1,0 +1,65 @@
+{
+  "name": "Software Engineering & Testing",
+  "entries": [
+    {
+      "clue": "___ test: checks one function in isolation",
+      "answer": "UNIT"
+    },
+    {
+      "clue": "Fake dependency that records how it was called",
+      "answer": "MOCK"
+    },
+    {
+      "clue": "Restructuring code without changing its behavior",
+      "answer": "REFACTOR"
+    },
+    {
+      "clue": "Write a failing test first, then the code (acronym)",
+      "answer": "TDD"
+    },
+    {
+      "clue": "Iterative methodology from a 2001 manifesto",
+      "answer": "AGILE"
+    },
+    {
+      "clue": "Framework with sprints and daily stand-ups",
+      "answer": "SCRUM"
+    },
+    {
+      "clue": "Merging and testing every change automatically (acronym)",
+      "answer": "CI"
+    },
+    {
+      "clue": "___ versioning: MAJOR.MINOR.PATCH",
+      "answer": "SEMANTIC"
+    },
+    {
+      "clue": "Code ___: teammates examine a pull request",
+      "answer": "REVIEW"
+    },
+    {
+      "clue": "Static analysis tool that flags suspicious code and style issues",
+      "answer": "LINTER"
+    },
+    {
+      "clue": "Defect, famously once a moth in a relay",
+      "answer": "BUG"
+    },
+    {
+      "clue": "Don't repeat yourself (acronym)",
+      "answer": "DRY"
+    },
+    {
+      "clue": "Keep it simple (acronym)",
+      "answer": "KISS"
+    },
+    {
+      "clue": "Sequential methodology: requirements, design, build, test",
+      "answer": "WATERFALL"
+    },
+    {
+      "clue": "___ test: makes sure a fixed bug stays fixed",
+      "answer": "REGRESSION"
+    }
+  ]
+}

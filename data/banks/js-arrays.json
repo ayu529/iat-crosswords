@@ -1,0 +1,57 @@
+{
+  "name": "JavaScript Arrays",
+  "entries": [
+    {
+      "clue": "JavaScript: `arr.___(4)` adds to the end",
+      "answer": "PUSH"
+    },
+    {
+      "clue": "JavaScript: `arr.___()` removes and returns the last item",
+      "answer": "POP"
+    },
+    {
+      "clue": "JavaScript: `arr.___()` removes and returns the first item",
+      "answer": "SHIFT"
+    },
+    {
+      "clue": "JavaScript: `arr.___(0)` inserts at the front",
+      "answer": "UNSHIFT"
+    },
+    {
+      "clue": "JavaScript: `arr.___(x => x * 2)` returns a transformed copy",
+      "answer": "MAP"
+    },
+    {
+      "clue": "JavaScript: `arr.___(x => x > 0)` returns only matching items",
+      "answer": "FILTER"
+    },
+    {
+      "clue": "JavaScript: `arr.___((sum, x) => sum + x, 0)` folds to one value",
+      "answer": "REDUCE"
+    },
+    {
+      "clue": "JavaScript: `arr.___(u => u.id === 7)` returns the first match",
+      "answer": "FIND"
+    },
+    {
+      "clue": "JavaScript: `arr.___(3)` is true if 3 is present",
+      "answer": "INCLUDES"
+    },
+    {
+      "clue": "JavaScript: `arr.___(1, 3)` copies a portion without changing arr",
+      "answer": "SLICE"
+    },
+    {
+      "clue": "JavaScript: `arr.___(1, 2)` removes two items in place from index 1",
+      "answer": "SPLICE"
+    },
+    {
+      "clue": "JavaScript: `Array.___(x)` is the reliable array check",
+      "answer": "ISARRAY"
+    },
+    {
+      "clue": "JavaScript: `[[1], [2]].___()` gives [1, 2]",
+      "answer": "FLAT"
+    }
+  ]
+}

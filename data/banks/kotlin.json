@@ -1,0 +1,57 @@
+{
+  "name": "Kotlin",
+  "entries": [
+    {
+      "clue": "Kotlin: `___ x = 5` read-only variable",
+      "answer": "VAL"
+    },
+    {
+      "clue": "Kotlin: `___ count = 0` mutable variable",
+      "answer": "VAR"
+    },
+    {
+      "clue": "Kotlin: `___ greet(name: String) { }`",
+      "answer": "FUN"
+    },
+    {
+      "clue": "Kotlin: `___ (x) { 1 -> ...; else -> ... }` replaces switch",
+      "answer": "WHEN"
+    },
+    {
+      "clue": "Kotlin: `___ class User(val name: String)` gets equals, hashCode and copy for free",
+      "answer": "DATA"
+    },
+    {
+      "clue": "Kotlin: `String?` marks a type as ___",
+      "answer": "NULLABLE"
+    },
+    {
+      "clue": "Kotlin: `___ class Shape` permits subclassing, since classes are final by default",
+      "answer": "OPEN"
+    },
+    {
+      "clue": "Kotlin: `___ Config { }` declares a singleton",
+      "answer": "OBJECT"
+    },
+    {
+      "clue": "Kotlin: `val total by ___ { compute() }` initializes on first access",
+      "answer": "LAZY"
+    },
+    {
+      "clue": "Kotlin: `___ fun load()` can pause a coroutine without blocking a thread",
+      "answer": "SUSPEND"
+    },
+    {
+      "clue": "Kotlin: `list.___ { it > 0 }` keeps matching items",
+      "answer": "FILTER"
+    },
+    {
+      "clue": "Kotlin: `\"Hi, $name\"` is a string ___",
+      "answer": "TEMPLATE"
+    },
+    {
+      "clue": "Kotlin: `___ class Result` restricts its subclasses to a closed set",
+      "answer": "SEALED"
+    }
+  ]
+}

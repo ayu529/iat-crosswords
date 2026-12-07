@@ -1,0 +1,57 @@
+{
+  "name": "Sorting & Searching",
+  "entries": [
+    {
+      "clue": "___ sort: repeatedly swaps adjacent out-of-order pairs",
+      "answer": "BUBBLE"
+    },
+    {
+      "clue": "___ sort: split in half, sort each half, then combine",
+      "answer": "MERGE"
+    },
+    {
+      "clue": "___ sort: partition around a pivot, average O(n log n)",
+      "answer": "QUICK"
+    },
+    {
+      "clue": "___ sort: grows a sorted prefix; great on nearly-sorted data",
+      "answer": "INSERTION"
+    },
+    {
+      "clue": "___ sort: repeatedly picks the minimum of the unsorted part",
+      "answer": "SELECTION"
+    },
+    {
+      "clue": "___ sort: digit-by-digit, no comparisons",
+      "answer": "RADIX"
+    },
+    {
+      "clue": "___ search: halves a sorted range each step",
+      "answer": "BINARY"
+    },
+    {
+      "clue": "___ search: checks elements one by one",
+      "answer": "LINEAR"
+    },
+    {
+      "clue": "A sort is ___ if equal keys keep their original order",
+      "answer": "STABLE"
+    },
+    {
+      "clue": "Hybrid of merge and insertion sort used by Python and Java",
+      "answer": "TIMSORT"
+    },
+    {
+      "clue": "___ sort: tallies each key, O(n + k) for small integer ranges",
+      "answer": "COUNTING"
+    },
+    {
+      "clue": "The element quicksort partitions around",
+      "answer": "PIVOT"
+    },
+    {
+      "clue": "___ sort: repeatedly extracts the max from a tree-shaped array, O(n log n) in place",
+      "answer": "HEAP"
+    }
+  ]
+}

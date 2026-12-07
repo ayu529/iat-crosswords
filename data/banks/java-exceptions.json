@@ -1,0 +1,57 @@
+{
+  "name": "Java Exceptions",
+  "entries": [
+    {
+      "clue": "Java: `___ { riskyCall(); }` opens a guarded block",
+      "answer": "TRY"
+    },
+    {
+      "clue": "Java: `___ (IOException e) { ... }` handles a failure",
+      "answer": "CATCH"
+    },
+    {
+      "clue": "Java: block that always runs after try, for cleanup",
+      "answer": "FINALLY"
+    },
+    {
+      "clue": "Java: `___ new IllegalStateException();` raises an error now",
+      "answer": "THROW"
+    },
+    {
+      "clue": "Java: `void read() ___ IOException` declares what may go wrong",
+      "answer": "THROWS"
+    },
+    {
+      "clue": "Java: calling a method on null raises a NullPointer___",
+      "answer": "EXCEPTION"
+    },
+    {
+      "clue": "Java: `arr[10]` on a 5-element array: ArrayIndexOutOf___Exception",
+      "answer": "BOUNDS"
+    },
+    {
+      "clue": "Java: IOException must be caught or declared, so it's a ___ exception",
+      "answer": "CHECKED"
+    },
+    {
+      "clue": "Java: RuntimeException subclasses need no declaration, so they're ___",
+      "answer": "UNCHECKED"
+    },
+    {
+      "clue": "Java: `e.get___()` returns the error's description",
+      "answer": "MESSAGE"
+    },
+    {
+      "clue": "Java: `class AppException ___ Exception` defines a custom error",
+      "answer": "EXTENDS"
+    },
+    {
+      "clue": "Java: StackOverflow___ is serious and not meant to be caught",
+      "answer": "ERROR"
+    },
+    {
+      "clue": "Java: try-with-___ closes `try (var in = new FileReader(f))` automatically",
+      "answer": "RESOURCES"
+    }
+  ]
+}

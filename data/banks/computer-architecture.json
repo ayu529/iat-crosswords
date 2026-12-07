@@ -1,0 +1,61 @@
+{
+  "name": "Computer Architecture",
+  "entries": [
+    {
+      "clue": "Small, fast memory between the CPU and RAM",
+      "answer": "CACHE"
+    },
+    {
+      "clue": "Smallest unit of information: 0 or 1",
+      "answer": "BIT"
+    },
+    {
+      "clue": "Eight of the previous answer",
+      "answer": "BYTE"
+    },
+    {
+      "clue": "Tiny, fastest storage location inside the CPU",
+      "answer": "REGISTER"
+    },
+    {
+      "clue": "Overlapping fetch, decode and execute stages",
+      "answer": "PIPELINE"
+    },
+    {
+      "clue": "Volatile main memory (acronym)",
+      "answer": "RAM"
+    },
+    {
+      "clue": "Reduced instruction set computer (acronym)",
+      "answer": "RISC"
+    },
+    {
+      "clue": "CPU part that does arithmetic and logic (acronym)",
+      "answer": "ALU"
+    },
+    {
+      "clue": "Signal that diverts the CPU to handle an event",
+      "answer": "INTERRUPT"
+    },
+    {
+      "clue": "Big-___: most significant byte stored first",
+      "answer": "ENDIAN"
+    },
+    {
+      "clue": "Clock speed unit: a billion cycles per second",
+      "answer": "GIGAHERTZ"
+    },
+    {
+      "clue": "Von ___ architecture: programs and data share one memory",
+      "answer": "NEUMANN"
+    },
+    {
+      "clue": "Base-16 number system",
+      "answer": "HEXADECIMAL"
+    },
+    {
+      "clue": "Non-volatile chip holding firmware (acronym)",
+      "answer": "ROM"
+    }
+  ]
+}

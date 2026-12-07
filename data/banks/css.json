@@ -1,0 +1,61 @@
+{
+  "name": "CSS",
+  "entries": [
+    {
+      "clue": "CSS: `display: ___;` one-dimensional row or column layout",
+      "answer": "FLEX"
+    },
+    {
+      "clue": "CSS: `display: ___;` two-dimensional rows-and-columns layout",
+      "answer": "GRID"
+    },
+    {
+      "clue": "CSS: `___: 1rem;` space between content and border",
+      "answer": "PADDING"
+    },
+    {
+      "clue": "CSS: `___: 1rem;` space outside the border",
+      "answer": "MARGIN"
+    },
+    {
+      "clue": "CSS: `justify-content: ___;` puts flex items in the middle",
+      "answer": "CENTER"
+    },
+    {
+      "clue": "CSS: `position: ___;` placed relative to the nearest positioned ancestor",
+      "answer": "ABSOLUTE"
+    },
+    {
+      "clue": "CSS: `z-___: 10;` controls stacking order",
+      "answer": "INDEX"
+    },
+    {
+      "clue": "CSS: `@___ (max-width: 600px) { }` responsive breakpoint",
+      "answer": "MEDIA"
+    },
+    {
+      "clue": "CSS: `a:___ { }` styles while the pointer is over a link",
+      "answer": "HOVER"
+    },
+    {
+      "clue": "CSS: `box-sizing: ___-box;` counts padding inside the width",
+      "answer": "BORDER"
+    },
+    {
+      "clue": "CSS: `font-___: 700;` makes text bold",
+      "answer": "WEIGHT"
+    },
+    {
+      "clue": "CSS: `--brand: #36f;` declares a custom ___",
+      "answer": "PROPERTY"
+    },
+    {
+      "clue": "CSS: `transition: ___ 0.3s;` animates every changing property",
+      "answer": "ALL"
+    },
+    {
+      "clue": "CSS: the scoring that decides why `#id` beats `.class`",
+      "answer": "SPECIFICITY"
+    }
+  ]
+}

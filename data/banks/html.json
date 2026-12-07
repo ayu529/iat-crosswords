@@ -1,0 +1,61 @@
+{
+  "name": "HTML",
+  "entries": [
+    {
+      "clue": "HTML: `<!___ html>` very first line of a modern page",
+      "answer": "DOCTYPE"
+    },
+    {
+      "clue": "HTML: `<a ___=\"/about\">About</a>` link destination",
+      "answer": "HREF"
+    },
+    {
+      "clue": "HTML: `<img ___=\"cat.png\">` image location",
+      "answer": "SRC"
+    },
+    {
+      "clue": "HTML: `<img src=\"cat.png\" ___=\"A sleeping cat\">` text for screen readers",
+      "answer": "ALT"
+    },
+    {
+      "clue": "HTML: `<___ action=\"/login\" method=\"post\">` wraps inputs to submit",
+      "answer": "FORM"
+    },
+    {
+      "clue": "HTML: multi-line text input element",
+      "answer": "TEXTAREA"
+    },
+    {
+      "clue": "HTML: `<ul>` contains `<___>` children",
+      "answer": "LI"
+    },
+    {
+      "clue": "HTML: `<___>` section holding title, meta tags and stylesheets",
+      "answer": "HEAD"
+    },
+    {
+      "clue": "HTML: `<___ charset=\"UTF-8\">` declares page metadata",
+      "answer": "META"
+    },
+    {
+      "clue": "HTML: `<___ rel=\"stylesheet\" href=\"style.css\">`",
+      "answer": "LINK"
+    },
+    {
+      "clue": "HTML: each table row is a `<___>`",
+      "answer": "TR"
+    },
+    {
+      "clue": "HTML: `<button ___>` boolean attribute that makes it unclickable",
+      "answer": "DISABLED"
+    },
+    {
+      "clue": "HTML: semantic element for the main site menu",
+      "answer": "NAV"
+    },
+    {
+      "clue": "HTML: `<label ___=\"email\">` ties a label to an input id",
+      "answer": "FOR"
+    }
+  ]
+}

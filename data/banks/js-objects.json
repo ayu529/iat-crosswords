@@ -1,0 +1,57 @@
+{
+  "name": "JavaScript Objects & Classes",
+  "entries": [
+    {
+      "clue": "JavaScript: `Object.___(obj)` returns an array of property names",
+      "answer": "KEYS"
+    },
+    {
+      "clue": "JavaScript: `Object.___(obj)` returns [key, value] pairs",
+      "answer": "ENTRIES"
+    },
+    {
+      "clue": "JavaScript: `Object.___(obj)` makes it shallowly read-only",
+      "answer": "FREEZE"
+    },
+    {
+      "clue": "JavaScript: `class Cat ___ Animal { }`",
+      "answer": "EXTENDS"
+    },
+    {
+      "clue": "JavaScript: special class method that runs on `new`",
+      "answer": "CONSTRUCTOR"
+    },
+    {
+      "clue": "JavaScript: `___ area() { return this.w * this.h; }` computed accessor",
+      "answer": "GET"
+    },
+    {
+      "clue": "JavaScript: `const { a, b } = obj;` is called ___",
+      "answer": "DESTRUCTURING"
+    },
+    {
+      "clue": "JavaScript: `{ ...obj }` copies properties with the ___ syntax",
+      "answer": "SPREAD"
+    },
+    {
+      "clue": "JavaScript: `JSON.___(obj)` serializes to text",
+      "answer": "STRINGIFY"
+    },
+    {
+      "clue": "JavaScript: `JSON.___(text)` turns text back into an object",
+      "answer": "PARSE"
+    },
+    {
+      "clue": "JavaScript: `obj?.user?.name` uses optional ___",
+      "answer": "CHAINING"
+    },
+    {
+      "clue": "JavaScript: objects inherit through their ___ chain",
+      "answer": "PROTOTYPE"
+    },
+    {
+      "clue": "JavaScript: `___ count = 0;` in a class body belongs to the class itself",
+      "answer": "STATIC"
+    }
+  ]
+}

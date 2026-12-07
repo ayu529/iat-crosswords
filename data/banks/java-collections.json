@@ -1,0 +1,57 @@
+{
+  "name": "Java Collections",
+  "entries": [
+    {
+      "clue": "Java: `List<String> xs = new ___<>();` resizable array-backed list",
+      "answer": "ARRAYLIST"
+    },
+    {
+      "clue": "Java: `Map<String, Integer> m = new ___<>();` unordered key-value store",
+      "answer": "HASHMAP"
+    },
+    {
+      "clue": "Java: `Set<Integer> s = new ___<>();` unordered unique values",
+      "answer": "HASHSET"
+    },
+    {
+      "clue": "Java: `m.___(\"a\", 1);` stores a key-value pair",
+      "answer": "PUT"
+    },
+    {
+      "clue": "Java: `xs.___(\"x\");` appends to a list",
+      "answer": "ADD"
+    },
+    {
+      "clue": "Java: `xs.___()` reports how many elements a collection holds",
+      "answer": "SIZE"
+    },
+    {
+      "clue": "Java: `m.___Key(\"a\")` checks whether a key is present",
+      "answer": "CONTAINS"
+    },
+    {
+      "clue": "Java: `Collections.___(xs);` puts a list in natural order",
+      "answer": "SORT"
+    },
+    {
+      "clue": "Java: `List<Integer> xs = new ___<>();` doubly linked, cheap inserts at both ends",
+      "answer": "LINKEDLIST"
+    },
+    {
+      "clue": "Java: `q.___()` removes the head of a queue, or returns null if empty",
+      "answer": "POLL"
+    },
+    {
+      "clue": "Java: heap-based queue that always yields the smallest element first",
+      "answer": "PRIORITYQUEUE"
+    },
+    {
+      "clue": "Java: object with `hasNext()` and `next()` behind every for-each loop",
+      "answer": "ITERATOR"
+    },
+    {
+      "clue": "Java: `Map<String, Integer> m = new ___<>();` keeps keys sorted",
+      "answer": "TREEMAP"
+    }
+  ]
+}

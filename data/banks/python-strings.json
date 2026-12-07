@@ -1,0 +1,57 @@
+{
+  "name": "Python Strings",
+  "entries": [
+    {
+      "clue": "Python: `'a,b,c'.___(',')` gives ['a', 'b', 'c']",
+      "answer": "SPLIT"
+    },
+    {
+      "clue": "Python: `', '.___(words)` glues a list of strings together",
+      "answer": "JOIN"
+    },
+    {
+      "clue": "Python: `'  hi  '.___()` trims whitespace from both ends",
+      "answer": "STRIP"
+    },
+    {
+      "clue": "Python: `'hi'.___()` returns 'HI'",
+      "answer": "UPPER"
+    },
+    {
+      "clue": "Python: `'HI'.___()` returns 'hi'",
+      "answer": "LOWER"
+    },
+    {
+      "clue": "Python: `'cat'.___('c', 'b')` returns 'bat'",
+      "answer": "REPLACE"
+    },
+    {
+      "clue": "Python: `'hello'.___('ll')` returns 2, or -1 when missing",
+      "answer": "FIND"
+    },
+    {
+      "clue": "Python: `url.___('https')` checks how a string begins",
+      "answer": "STARTSWITH"
+    },
+    {
+      "clue": "Python: `'{} + {}'.___(1, 2)` fills in curly-brace placeholders",
+      "answer": "FORMAT"
+    },
+    {
+      "clue": "Python: `'banana'.___('a')` returns 3",
+      "answer": "COUNT"
+    },
+    {
+      "clue": "Python: `'2024'.___()` is True because every character is 0-9",
+      "answer": "ISDIGIT"
+    },
+    {
+      "clue": "Python: `'hello world'.___()` returns 'Hello World'",
+      "answer": "TITLE"
+    },
+    {
+      "clue": "Python: strings can't be changed in place because they are ___",
+      "answer": "IMMUTABLE"
+    }
+  ]
+}

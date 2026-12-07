@@ -1,0 +1,61 @@
+{
+  "name": "Compilers & Languages",
+  "entries": [
+    {
+      "clue": "Turns source text into tokens",
+      "answer": "LEXER"
+    },
+    {
+      "clue": "Builds a syntax tree from tokens",
+      "answer": "PARSER"
+    },
+    {
+      "clue": "Tree form of a program's structure (acronym)",
+      "answer": "AST"
+    },
+    {
+      "clue": "Runs source code directly without producing a native binary",
+      "answer": "INTERPRETER"
+    },
+    {
+      "clue": "Compilation that happens at runtime (acronym)",
+      "answer": "JIT"
+    },
+    {
+      "clue": "Portable instructions executed by a virtual machine",
+      "answer": "BYTECODE"
+    },
+    {
+      "clue": "Combines object files into one executable",
+      "answer": "LINKER"
+    },
+    {
+      "clue": "Garbage ___: automatically reclaims unused memory",
+      "answer": "COLLECTOR"
+    },
+    {
+      "clue": "What code means, as opposed to how it's written",
+      "answer": "SEMANTICS"
+    },
+    {
+      "clue": "Grammar rules a program must follow",
+      "answer": "SYNTAX"
+    },
+    {
+      "clue": "Smallest meaningful unit, like a keyword or identifier",
+      "answer": "TOKEN"
+    },
+    {
+      "clue": "Region of code where a name is visible",
+      "answer": "SCOPE"
+    },
+    {
+      "clue": "___ typing: types checked at compile time",
+      "answer": "STATIC"
+    },
+    {
+      "clue": "___ typing: types checked at run time",
+      "answer": "DYNAMIC"
+    }
+  ]
+}

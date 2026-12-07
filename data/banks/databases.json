@@ -1,0 +1,61 @@
+{
+  "name": "Database Concepts",
+  "entries": [
+    {
+      "clue": "Atomicity, Consistency, Isolation, Durability",
+      "answer": "ACID"
+    },
+    {
+      "clue": "Splitting tables to eliminate redundancy (1NF, 2NF, 3NF...)",
+      "answer": "NORMALIZATION"
+    },
+    {
+      "clue": "Primary ___: the column that uniquely identifies a row",
+      "answer": "KEY"
+    },
+    {
+      "clue": "All-or-nothing unit of database work",
+      "answer": "TRANSACTION"
+    },
+    {
+      "clue": "Structure that speeds up reads at the cost of slower writes",
+      "answer": "INDEX"
+    },
+    {
+      "clue": "Combining rows from two tables on a shared column",
+      "answer": "JOIN"
+    },
+    {
+      "clue": "Blueprint of tables, columns and constraints",
+      "answer": "SCHEMA"
+    },
+    {
+      "clue": "Umbrella term for document, key-value and graph databases",
+      "answer": "NOSQL"
+    },
+    {
+      "clue": "Keeping copies of data on several servers",
+      "answer": "REPLICATION"
+    },
+    {
+      "clue": "Splitting rows across servers by a key",
+      "answer": "SHARDING"
+    },
+    {
+      "clue": "Library that maps objects to tables (acronym)",
+      "answer": "ORM"
+    },
+    {
+      "clue": "SQL ___: attack via unsanitized input",
+      "answer": "INJECTION"
+    },
+    {
+      "clue": "Theorem: consistency, availability, partition tolerance — pick two",
+      "answer": "CAP"
+    },
+    {
+      "clue": "Popular in-memory key-value store",
+      "answer": "REDIS"
+    }
+  ]
+}

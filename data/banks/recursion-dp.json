@@ -1,0 +1,61 @@
+{
+  "name": "Recursion & Dynamic Programming",
+  "entries": [
+    {
+      "clue": "Python: `if n == 0: return 1` — the ___ case stops recursion",
+      "answer": "BASE"
+    },
+    {
+      "clue": "Python: `return n * ___(n - 1)` computes n!",
+      "answer": "FACTORIAL"
+    },
+    {
+      "clue": "Python: `return fib(n - 1) + fib(n - ___)` (spell the number)",
+      "answer": "TWO"
+    },
+    {
+      "clue": "Caching results of earlier calls to avoid recomputing them",
+      "answer": "MEMOIZATION"
+    },
+    {
+      "clue": "Python: `@functools.___` remembers every result (3.9+)",
+      "answer": "CACHE"
+    },
+    {
+      "clue": "Bottom-up DP: filling a table from the smallest subproblems",
+      "answer": "TABULATION"
+    },
+    {
+      "clue": "Recursing too deep exhausts the call stack: stack ___",
+      "answer": "OVERFLOW"
+    },
+    {
+      "clue": "Python: `sys.setrecursion___(5000)` raises the depth cap",
+      "answer": "LIMIT"
+    },
+    {
+      "clue": "Strategy that always takes the locally best option",
+      "answer": "GREEDY"
+    },
+    {
+      "clue": "Try a choice, recurse, undo it if it fails",
+      "answer": "BACKTRACKING"
+    },
+    {
+      "clue": "Split, solve each part, combine: divide and ___",
+      "answer": "CONQUER"
+    },
+    {
+      "clue": "Classic DP: maximize value under a weight limit",
+      "answer": "KNAPSACK"
+    },
+    {
+      "clue": "When the recursive call is the very last action: ___ recursion",
+      "answer": "TAIL"
+    },
+    {
+      "clue": "Classic DP: longest common ___ of two strings (order kept, gaps allowed)",
+      "answer": "SUBSEQUENCE"
+    }
+  ]
+}

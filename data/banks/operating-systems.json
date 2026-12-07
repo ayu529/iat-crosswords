@@ -1,0 +1,61 @@
+{
+  "name": "Operating Systems",
+  "entries": [
+    {
+      "clue": "A program in execution, with its own address space",
+      "answer": "PROCESS"
+    },
+    {
+      "clue": "Lightweight unit of execution sharing its parent's memory",
+      "answer": "THREAD"
+    },
+    {
+      "clue": "Core of the OS that runs in privileged mode",
+      "answer": "KERNEL"
+    },
+    {
+      "clue": "Two tasks each waiting forever for the other's lock",
+      "answer": "DEADLOCK"
+    },
+    {
+      "clue": "Lock that admits one thread to a critical section at a time",
+      "answer": "MUTEX"
+    },
+    {
+      "clue": "Counter-based synchronization primitive introduced by Dijkstra",
+      "answer": "SEMAPHORE"
+    },
+    {
+      "clue": "Fixed-size block of virtual memory",
+      "answer": "PAGE"
+    },
+    {
+      "clue": "Touching a page that isn't in RAM triggers a page ___",
+      "answer": "FAULT"
+    },
+    {
+      "clue": "Saving one task's state to run another: context ___",
+      "answer": "SWITCH"
+    },
+    {
+      "clue": "OS component that decides what runs next",
+      "answer": "SCHEDULER"
+    },
+    {
+      "clue": "A program asks the kernel for service via a system ___",
+      "answer": "CALL"
+    },
+    {
+      "clue": "Bug where the outcome depends on timing: ___ condition",
+      "answer": "RACE"
+    },
+    {
+      "clue": "Exited process whose parent hasn't collected its status yet",
+      "answer": "ZOMBIE"
+    },
+    {
+      "clue": "Unix call that duplicates the calling process",
+      "answer": "FORK"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "JavaScript Basics",
+  "entries": [
+    {
+      "clue": "JavaScript: `___ x = 1;` block-scoped binding you can reassign",
+      "answer": "LET"
+    },
+    {
+      "clue": "JavaScript: `___ PI = 3.14;` block-scoped binding you can't reassign",
+      "answer": "CONST"
+    },
+    {
+      "clue": "JavaScript: `console.___('hi')` writes to the developer console",
+      "answer": "LOG"
+    },
+    {
+      "clue": "JavaScript: `___ greet(name) { }` classic declaration of reusable code",
+      "answer": "FUNCTION"
+    },
+    {
+      "clue": "JavaScript: `___ 42` evaluates to 'number'",
+      "answer": "TYPEOF"
+    },
+    {
+      "clue": "JavaScript: value of a declared variable that was never assigned",
+      "answer": "UNDEFINED"
+    },
+    {
+      "clue": "JavaScript: `0 / 0` evaluates to this 'not a number' value",
+      "answer": "NAN"
+    },
+    {
+      "clue": "JavaScript: `___('3.5')` turns text into a decimal number",
+      "answer": "PARSEFLOAT"
+    },
+    {
+      "clue": "JavaScript: `(a, b) => a + b` is an ___ function",
+      "answer": "ARROW"
+    },
+    {
+      "clue": "JavaScript: backtick strings with ${...} placeholders are ___ literals",
+      "answer": "TEMPLATE"
+    },
+    {
+      "clue": "JavaScript: `'use ___';` opts a file into safer semantics",
+      "answer": "STRICT"
+    },
+    {
+      "clue": "JavaScript: old function-scoped way to declare a variable",
+      "answer": "VAR"
+    },
+    {
+      "clue": "JavaScript: `Math.___(-4.2)` returns -5",
+      "answer": "FLOOR"
+    }
+  ]
+}

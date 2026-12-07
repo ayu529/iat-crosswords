@@ -1,0 +1,53 @@
+{
+  "name": "Python Functions",
+  "entries": [
+    {
+      "clue": "Python: `___ greet(name):` begins a function definition",
+      "answer": "DEF"
+    },
+    {
+      "clue": "Python: `___ a + b` hands a value back to the caller",
+      "answer": "RETURN"
+    },
+    {
+      "clue": "Python: `square = ___ x: x * x` — an anonymous function named after a Greek letter",
+      "answer": "LAMBDA"
+    },
+    {
+      "clue": "Python: `def f(*___):` conventional name that gathers extra positional arguments",
+      "answer": "ARGS"
+    },
+    {
+      "clue": "Python: `def f(**___):` conventional name that gathers extra keyword arguments",
+      "answer": "KWARGS"
+    },
+    {
+      "clue": "Python: `___ count` inside a function lets it rebind a module-level name",
+      "answer": "GLOBAL"
+    },
+    {
+      "clue": "Python: lets an inner function rebind a variable of its enclosing function",
+      "answer": "NONLOCAL"
+    },
+    {
+      "clue": "Python: `___ x` inside a function turns it into a generator",
+      "answer": "YIELD"
+    },
+    {
+      "clue": "Python: the `@something` line placed above a `def` to wrap it",
+      "answer": "DECORATOR"
+    },
+    {
+      "clue": "Python: `___(f, nums)` lazily applies f to every item",
+      "answer": "MAP"
+    },
+    {
+      "clue": "Python: `___(is_even, nums)` keeps only the items that pass a test",
+      "answer": "FILTER"
+    },
+    {
+      "clue": "Python: a triple-quoted string as a function's first statement",
+      "answer": "DOCSTRING"
+    }
+  ]
+}

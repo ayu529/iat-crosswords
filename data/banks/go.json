@@ -1,0 +1,61 @@
+{
+  "name": "Go",
+  "entries": [
+    {
+      "clue": "Golang: `___ main` first line of every executable program",
+      "answer": "PACKAGE"
+    },
+    {
+      "clue": "Golang: `___ add(a, b int) int { }`",
+      "answer": "FUNC"
+    },
+    {
+      "clue": "Golang: `fmt.___(\"Hi\")` prints with a trailing newline",
+      "answer": "PRINTLN"
+    },
+    {
+      "clue": "Golang: `___ worker()` launches a goroutine",
+      "answer": "GO"
+    },
+    {
+      "clue": "Golang: `ch := make(___ int)` typed pipe between goroutines",
+      "answer": "CHAN"
+    },
+    {
+      "clue": "Golang: `___ f.Close()` runs when the surrounding function returns",
+      "answer": "DEFER"
+    },
+    {
+      "clue": "Golang: `nums = ___(nums, 4)` grows a slice",
+      "answer": "APPEND"
+    },
+    {
+      "clue": "Golang: `m := ___(map[string]int)` initializes maps, slices and channels",
+      "answer": "MAKE"
+    },
+    {
+      "clue": "Golang: `___ i, v := range nums` — the language's only loop keyword",
+      "answer": "FOR"
+    },
+    {
+      "clue": "Golang: `type Shape ___ { Area() float64 }` satisfied implicitly",
+      "answer": "INTERFACE"
+    },
+    {
+      "clue": "Golang: `if err != ___ { return err }`",
+      "answer": "NIL"
+    },
+    {
+      "clue": "Golang: `___ { case msg := <-ch: ... }` waits on several channels",
+      "answer": "SELECT"
+    },
+    {
+      "clue": "Golang: `type Point ___ { X, Y int }`",
+      "answer": "STRUCT"
+    },
+    {
+      "clue": "Golang: `___(\"unrecoverable\")` unwinds the stack; recover can stop it",
+      "answer": "PANIC"
+    }
+  ]
+}

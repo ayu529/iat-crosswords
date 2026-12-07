@@ -1,0 +1,57 @@
+{
+  "name": "JavaScript & the DOM",
+  "entries": [
+    {
+      "clue": "JavaScript: `document.___('#app')` returns the first CSS-selector match",
+      "answer": "QUERYSELECTOR"
+    },
+    {
+      "clue": "JavaScript: `document.get___ById('app')`",
+      "answer": "ELEMENT"
+    },
+    {
+      "clue": "JavaScript: `btn.addEvent___('click', fn)`",
+      "answer": "LISTENER"
+    },
+    {
+      "clue": "JavaScript: `el.___.add('active')` adds a CSS class",
+      "answer": "CLASSLIST"
+    },
+    {
+      "clue": "JavaScript: `el.text___ = 'Hi'` sets plain text safely",
+      "answer": "CONTENT"
+    },
+    {
+      "clue": "JavaScript: `parent.___Child(el)` attaches an element at the end",
+      "answer": "APPEND"
+    },
+    {
+      "clue": "JavaScript: `el.___()` detaches an element from the page",
+      "answer": "REMOVE"
+    },
+    {
+      "clue": "JavaScript: `e.___Default()` stops the browser's built-in action",
+      "answer": "PREVENT"
+    },
+    {
+      "clue": "JavaScript: `e.stop___()` keeps an event from bubbling up",
+      "answer": "PROPAGATION"
+    },
+    {
+      "clue": "JavaScript: `el.___.color = 'red'` sets an inline CSS value",
+      "answer": "STYLE"
+    },
+    {
+      "clue": "JavaScript: `el.set___('aria-label', 'Close')`",
+      "answer": "ATTRIBUTE"
+    },
+    {
+      "clue": "JavaScript: `local___.setItem('k', 'v')` persists data in the browser",
+      "answer": "STORAGE"
+    },
+    {
+      "clue": "JavaScript: `e.___` is the element that dispatched the event",
+      "answer": "TARGET"
+    }
+  ]
+}

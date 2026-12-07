@@ -1,0 +1,57 @@
+{
+  "name": "TypeScript",
+  "entries": [
+    {
+      "clue": "TypeScript: `let n: ___ = 5;` covers integers and floats alike",
+      "answer": "NUMBER"
+    },
+    {
+      "clue": "TypeScript: `___ User { name: string }` declares an extendable object shape",
+      "answer": "INTERFACE"
+    },
+    {
+      "clue": "TypeScript: `___ ID = string | number;` creates an alias",
+      "answer": "TYPE"
+    },
+    {
+      "clue": "TypeScript: `let x: ___;` switches off type checking entirely",
+      "answer": "ANY"
+    },
+    {
+      "clue": "TypeScript: `let x: ___;` the type-safe top type you must narrow before use",
+      "answer": "UNKNOWN"
+    },
+    {
+      "clue": "TypeScript: return type of a function that always throws",
+      "answer": "NEVER"
+    },
+    {
+      "clue": "TypeScript: `function first<T>(xs: T[]): T` is a ___ function",
+      "answer": "GENERIC"
+    },
+    {
+      "clue": "TypeScript: `___ Color { Red, Green }` named numeric constants",
+      "answer": "ENUM"
+    },
+    {
+      "clue": "TypeScript: `___<User>` makes every property optional",
+      "answer": "PARTIAL"
+    },
+    {
+      "clue": "TypeScript: `___ id: number;` property that can't be reassigned",
+      "answer": "READONLY"
+    },
+    {
+      "clue": "TypeScript: `value ___ string` asserts a type to the compiler",
+      "answer": "AS"
+    },
+    {
+      "clue": "TypeScript: `Record<string, ___>` for true/false flags",
+      "answer": "BOOLEAN"
+    },
+    {
+      "clue": "TypeScript: `tsc` reads compiler settings from `tsconfig.___`",
+      "answer": "JSON"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Python Errors & Exceptions",
+  "entries": [
+    {
+      "clue": "Python: `___:` opens a block that might fail",
+      "answer": "TRY"
+    },
+    {
+      "clue": "Python: `___ ValueError:` handles one specific kind of failure",
+      "answer": "EXCEPT"
+    },
+    {
+      "clue": "Python: block that runs whether or not anything went wrong",
+      "answer": "FINALLY"
+    },
+    {
+      "clue": "Python: `___ ValueError('bad input')` signals a problem",
+      "answer": "RAISE"
+    },
+    {
+      "clue": "Python: `___ x > 0, 'must be positive'` — a sanity check that can be disabled with -O",
+      "answer": "ASSERT"
+    },
+    {
+      "clue": "Python: `___ open('f.txt') as f:` closes the file automatically",
+      "answer": "WITH"
+    },
+    {
+      "clue": "Python: `int('abc')` raises a ___Error",
+      "answer": "VALUE"
+    },
+    {
+      "clue": "Python: `{}['missing']` raises a ___Error",
+      "answer": "KEY"
+    },
+    {
+      "clue": "Python: `[1, 2][5]` raises an ___Error",
+      "answer": "INDEX"
+    },
+    {
+      "clue": "Python: `'a' + 1` raises a ___Error",
+      "answer": "TYPE"
+    },
+    {
+      "clue": "Python: `except OSError ___ e:` binds the exception to a name",
+      "answer": "AS"
+    },
+    {
+      "clue": "Python: the stack report printed when a program crashes",
+      "answer": "TRACEBACK"
+    },
+    {
+      "clue": "Python: `try: ... except: ... ___: ...` runs only if nothing was raised",
+      "answer": "ELSE"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Swift",
+  "entries": [
+    {
+      "clue": "Swift: `___ name = \"Ada\"` declares a constant",
+      "answer": "LET"
+    },
+    {
+      "clue": "Swift: `___ score = 0` declares a variable",
+      "answer": "VAR"
+    },
+    {
+      "clue": "Swift: `___ greet() -> String { }`",
+      "answer": "FUNC"
+    },
+    {
+      "clue": "Swift: `___ let user else { return }` exits early when nil",
+      "answer": "GUARD"
+    },
+    {
+      "clue": "Swift: `String?` is an ___ type",
+      "answer": "OPTIONAL"
+    },
+    {
+      "clue": "Swift: `___ Point { var x: Int }` copied on assignment",
+      "answer": "STRUCT"
+    },
+    {
+      "clue": "Swift: `___ Drawable { func draw() }` like an interface",
+      "answer": "PROTOCOL"
+    },
+    {
+      "clue": "Swift: `___ Int { func doubled() -> Int }` adds methods to an existing type",
+      "answer": "EXTENSION"
+    },
+    {
+      "clue": "Swift: `___ x { case 1: ... default: ... }`",
+      "answer": "SWITCH"
+    },
+    {
+      "clue": "Swift: `[1, 2].___ { $0 * 2 }`",
+      "answer": "MAP"
+    },
+    {
+      "clue": "Swift: `___ Direction { case north, south }`",
+      "answer": "ENUM"
+    },
+    {
+      "clue": "Swift: `func load() ___ -> Data` may report errors",
+      "answer": "THROWS"
+    },
+    {
+      "clue": "Swift: `try?` yields ___ when the call fails",
+      "answer": "NIL"
+    },
+    {
+      "clue": "Swift: `___ var cache = load()` initializes on first use",
+      "answer": "LAZY"
+    }
+  ]
+}

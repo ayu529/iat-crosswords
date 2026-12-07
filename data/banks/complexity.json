@@ -1,0 +1,57 @@
+{
+  "name": "Big-O & Complexity",
+  "entries": [
+    {
+      "clue": "O(1): ___ time",
+      "answer": "CONSTANT"
+    },
+    {
+      "clue": "O(n): ___ time",
+      "answer": "LINEAR"
+    },
+    {
+      "clue": "O(n²), typical of two nested loops: ___ time",
+      "answer": "QUADRATIC"
+    },
+    {
+      "clue": "O(log n), like binary search: ___ time",
+      "answer": "LOGARITHMIC"
+    },
+    {
+      "clue": "O(2ⁿ), like enumerating every subset: ___ time",
+      "answer": "EXPONENTIAL"
+    },
+    {
+      "clue": "O(n!), like trying every ordering: ___ time",
+      "answer": "FACTORIAL"
+    },
+    {
+      "clue": "Big-O gives an upper ___ on growth",
+      "answer": "BOUND"
+    },
+    {
+      "clue": "Big-Ω is a lower bound; Big-___ is a tight one",
+      "answer": "THETA"
+    },
+    {
+      "clue": "Averaged cost per operation over a long sequence, as with dynamic-array appends",
+      "answer": "AMORTIZED"
+    },
+    {
+      "clue": "Extra memory an algorithm needs: ___ complexity",
+      "answer": "SPACE"
+    },
+    {
+      "clue": "Quicksort's O(n²) shows up only in the ___ case",
+      "answer": "WORST"
+    },
+    {
+      "clue": "Class of problems whose solutions can be verified in polynomial time",
+      "answer": "NP"
+    },
+    {
+      "clue": "Hardest problems in NP, such as SAT: NP-___",
+      "answer": "COMPLETE"
+    }
+  ]
+}

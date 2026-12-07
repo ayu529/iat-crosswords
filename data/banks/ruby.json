@@ -1,0 +1,57 @@
+{
+  "name": "Ruby",
+  "entries": [
+    {
+      "clue": "Ruby: `___ \"Hello\"` prints with a newline",
+      "answer": "PUTS"
+    },
+    {
+      "clue": "Ruby: `___ greet(name) ... end`",
+      "answer": "DEF"
+    },
+    {
+      "clue": "Ruby: keyword that closes methods, classes and blocks",
+      "answer": "END"
+    },
+    {
+      "clue": "Ruby: `[1, 2, 3].___ { |x| puts x }`",
+      "answer": "EACH"
+    },
+    {
+      "clue": "Ruby: `[1, 2].___ { |x| x * 2 }` returns a transformed array",
+      "answer": "MAP"
+    },
+    {
+      "clue": "Ruby: `___ logged_in` — the negated form of if",
+      "answer": "UNLESS"
+    },
+    {
+      "clue": "Ruby: `attr____ :name` creates both getter and setter",
+      "answer": "ACCESSOR"
+    },
+    {
+      "clue": "Ruby: `:name` — an immutable, interned identifier",
+      "answer": "SYMBOL"
+    },
+    {
+      "clue": "Ruby: `Dog.___('Rex')` calls initialize behind the scenes",
+      "answer": "NEW"
+    },
+    {
+      "clue": "Ruby: keyword inside a method that invokes the block it was given",
+      "answer": "YIELD"
+    },
+    {
+      "clue": "Ruby: `x.___?` asks whether x is nothing at all",
+      "answer": "NIL"
+    },
+    {
+      "clue": "Ruby: `___ Comparable` mixes a module into a class",
+      "answer": "INCLUDE"
+    },
+    {
+      "clue": "Ruby: `begin ... ___ => e ... end` handles exceptions",
+      "answer": "RESCUE"
+    }
+  ]
+}

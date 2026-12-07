@@ -1,0 +1,61 @@
+{
+  "name": "Git",
+  "entries": [
+    {
+      "clue": "Git: `git ___` turns a folder into a new repository",
+      "answer": "INIT"
+    },
+    {
+      "clue": "Git: `git ___ <url>` copies a remote repository",
+      "answer": "CLONE"
+    },
+    {
+      "clue": "Git: `git ___ .` stages changes",
+      "answer": "ADD"
+    },
+    {
+      "clue": "Git: `git ___ -m 'msg'` records staged changes",
+      "answer": "COMMIT"
+    },
+    {
+      "clue": "Git: `git ___ origin main` uploads local commits",
+      "answer": "PUSH"
+    },
+    {
+      "clue": "Git: `git ___` fetches and integrates remote changes",
+      "answer": "PULL"
+    },
+    {
+      "clue": "Git: `git ___ -b feature` older way to create and switch branches",
+      "answer": "CHECKOUT"
+    },
+    {
+      "clue": "Git: `git ___ feature` joins another branch's history, often with a new commit",
+      "answer": "MERGE"
+    },
+    {
+      "clue": "Git: `git ___ main` replays your commits on top of another branch",
+      "answer": "REBASE"
+    },
+    {
+      "clue": "Git: `git ___` shelves uncommitted work temporarily",
+      "answer": "STASH"
+    },
+    {
+      "clue": "Git: `git ___ --oneline` shows history compactly",
+      "answer": "LOG"
+    },
+    {
+      "clue": "Git: `git ___` shows modified and staged files",
+      "answer": "STATUS"
+    },
+    {
+      "clue": "Git: `git ___` shows line-by-line changes",
+      "answer": "DIFF"
+    },
+    {
+      "clue": "Git: `git ___ -c feature` newer command to create and change branches",
+      "answer": "SWITCH"
+    }
+  ]
+}

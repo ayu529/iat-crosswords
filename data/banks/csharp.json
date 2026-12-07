@@ -1,0 +1,57 @@
+{
+  "name": "C# Basics",
+  "entries": [
+    {
+      "clue": "C#: `Console.___(\"Hi\");` prints text and a newline",
+      "answer": "WRITELINE"
+    },
+    {
+      "clue": "C#: `___ System.Linq;` at the top of a file imports a namespace",
+      "answer": "USING"
+    },
+    {
+      "clue": "C#: `___ x = 5;` lets the compiler infer the type",
+      "answer": "VAR"
+    },
+    {
+      "clue": "C#: `public string Name { ___; set; }` the read accessor",
+      "answer": "GET"
+    },
+    {
+      "clue": "C#: `___ MyApp.Models { }` groups related types",
+      "answer": "NAMESPACE"
+    },
+    {
+      "clue": "C#: `nums.___(n => n % 2 == 0)` LINQ filtering",
+      "answer": "WHERE"
+    },
+    {
+      "clue": "C#: `nums.___(n => n * 2)` LINQ projection",
+      "answer": "SELECT"
+    },
+    {
+      "clue": "C#: `public ___ Task LoadAsync()` allows await inside",
+      "answer": "ASYNC"
+    },
+    {
+      "clue": "C#: `foreach (var x ___ items)`",
+      "answer": "IN"
+    },
+    {
+      "clue": "C#: `public ___ Point { public int X; }` value type",
+      "answer": "STRUCT"
+    },
+    {
+      "clue": "C#: `string?` marks a reference as ___",
+      "answer": "NULLABLE"
+    },
+    {
+      "clue": "C#: `public ___ int Count;` belongs to the type, not instances",
+      "answer": "STATIC"
+    },
+    {
+      "clue": "C#: `public ___ void Speak()` replaces a virtual method",
+      "answer": "OVERRIDE"
+    }
+  ]
+}

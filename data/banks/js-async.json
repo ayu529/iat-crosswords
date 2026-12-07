@@ -1,0 +1,57 @@
+{
+  "name": "JavaScript Async",
+  "entries": [
+    {
+      "clue": "JavaScript: `___ function load() { }` allows await inside",
+      "answer": "ASYNC"
+    },
+    {
+      "clue": "JavaScript: `const res = ___ fetch(url);` pauses until it settles",
+      "answer": "AWAIT"
+    },
+    {
+      "clue": "JavaScript: `new ___((resolve, reject) => { })`",
+      "answer": "PROMISE"
+    },
+    {
+      "clue": "JavaScript: `p.___(value => ...)` runs on success",
+      "answer": "THEN"
+    },
+    {
+      "clue": "JavaScript: `p.___(err => ...)` handles a rejection",
+      "answer": "CATCH"
+    },
+    {
+      "clue": "JavaScript: `p.___(() => hideSpinner())` runs either way",
+      "answer": "FINALLY"
+    },
+    {
+      "clue": "JavaScript: `___(url)` makes an HTTP request and returns a promise",
+      "answer": "FETCH"
+    },
+    {
+      "clue": "JavaScript: `set___(fn, 1000)` runs fn once after a delay",
+      "answer": "TIMEOUT"
+    },
+    {
+      "clue": "JavaScript: `clear___(id)` stops a repeating timer",
+      "answer": "INTERVAL"
+    },
+    {
+      "clue": "JavaScript: `Promise.___([a, b])` waits for every promise to fulfil",
+      "answer": "ALL"
+    },
+    {
+      "clue": "JavaScript: `Promise.___([a, b])` settles with whichever finishes first",
+      "answer": "RACE"
+    },
+    {
+      "clue": "JavaScript: `await res.___()` parses a response body into an object",
+      "answer": "JSON"
+    },
+    {
+      "clue": "JavaScript: the event ___ runs queued callbacks when the stack is empty",
+      "answer": "LOOP"
+    }
+  ]
+}

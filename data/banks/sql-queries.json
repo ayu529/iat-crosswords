@@ -1,0 +1,61 @@
+{
+  "name": "SQL Queries",
+  "entries": [
+    {
+      "clue": "SQL: `___ name FROM users;` chooses columns to return",
+      "answer": "SELECT"
+    },
+    {
+      "clue": "SQL: `SELECT * ___ orders;` names the source table",
+      "answer": "FROM"
+    },
+    {
+      "clue": "SQL: `SELECT * FROM users ___ age > 18;` filters rows",
+      "answer": "WHERE"
+    },
+    {
+      "clue": "SQL: `ORDER ___ created_at DESC`",
+      "answer": "BY"
+    },
+    {
+      "clue": "SQL: `SELECT ___(*) FROM users;` tallies rows",
+      "answer": "COUNT"
+    },
+    {
+      "clue": "SQL: `GROUP BY city ___ COUNT(*) > 10` filters whole groups",
+      "answer": "HAVING"
+    },
+    {
+      "clue": "SQL: `SELECT ___ city FROM users;` drops duplicate rows",
+      "answer": "DISTINCT"
+    },
+    {
+      "clue": "SQL: `a ___ JOIN b ON ...` keeps only rows matched on both sides",
+      "answer": "INNER"
+    },
+    {
+      "clue": "SQL: `a ___ JOIN b ON ...` keeps every row of a, matched or not",
+      "answer": "LEFT"
+    },
+    {
+      "clue": "SQL: `SELECT * FROM logs ___ 10;` caps the result size (Postgres/MySQL)",
+      "answer": "LIMIT"
+    },
+    {
+      "clue": "SQL: `WHERE name ___ 'A%'` wildcard pattern match",
+      "answer": "LIKE"
+    },
+    {
+      "clue": "SQL: `WHERE price ___ 10 AND 20` inclusive range",
+      "answer": "BETWEEN"
+    },
+    {
+      "clue": "SQL: `WHERE email IS ___` finds missing values",
+      "answer": "NULL"
+    },
+    {
+      "clue": "SQL: `SELECT ___(price) FROM items;` arithmetic mean",
+      "answer": "AVG"
+    }
+  ]
+}

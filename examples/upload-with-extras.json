@@ -1,0 +1,37 @@
+{
+  "name": "Python Built-ins",
+  "entries": [
+    {
+      "clue": "Writes text to the screen: `___('hi')`",
+      "answer": "print",
+      "title": "Print statement",
+      "url": "https://en.wikipedia.org/wiki/Print_statement",
+      "examples": {
+        "python": {
+          "code": "print('hi')",
+          "output": "hi"
+        }
+      }
+    },
+    {
+      "clue": "Counts items: `___(xs)`",
+      "answer": "len"
+    },
+    {
+      "clue": "Reads a line typed by the user",
+      "answer": "input"
+    },
+    {
+      "clue": "Pairs up two lists",
+      "answer": "zip"
+    },
+    {
+      "clue": "Ordered copy of a list",
+      "answer": "sorted"
+    },
+    {
+      "clue": "Adds up numbers",
+      "answer": "sum"
+    }
+  ]
+}

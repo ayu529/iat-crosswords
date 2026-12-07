@@ -1,0 +1,57 @@
+{
+  "name": "Python Standard Library",
+  "entries": [
+    {
+      "clue": "Python: `___.randint(1, 6)` rolls a die",
+      "answer": "RANDOM"
+    },
+    {
+      "clue": "Python: `___.sqrt(16)` and `___.pi` live in this module",
+      "answer": "MATH"
+    },
+    {
+      "clue": "Python: `___.dumps(data)` serializes to the format web APIs love",
+      "answer": "JSON"
+    },
+    {
+      "clue": "Python: `___.sleep(1)` pauses the program for a second",
+      "answer": "TIME"
+    },
+    {
+      "clue": "Python: `from ___ import Path` for object-oriented filesystem paths",
+      "answer": "PATHLIB"
+    },
+    {
+      "clue": "Python: `___.argv` holds the command-line arguments",
+      "answer": "SYS"
+    },
+    {
+      "clue": "Python: `___.environ` maps environment variables",
+      "answer": "OS"
+    },
+    {
+      "clue": "Python: `collections.___('banana')` tallies how often each letter appears",
+      "answer": "COUNTER"
+    },
+    {
+      "clue": "Python: `___.findall(pattern, text)` returns every regex match",
+      "answer": "RE"
+    },
+    {
+      "clue": "Python: class with `.now()` and `.strptime()`, imported from the module of the same name",
+      "answer": "DATETIME"
+    },
+    {
+      "clue": "Python: `___.reader(f)` parses comma-separated rows",
+      "answer": "CSV"
+    },
+    {
+      "clue": "Python: `___.info('started')` records a message at INFO level",
+      "answer": "LOGGING"
+    },
+    {
+      "clue": "Python: `___.deepcopy(obj)` duplicates nested structures",
+      "answer": "COPY"
+    }
+  ]
+}

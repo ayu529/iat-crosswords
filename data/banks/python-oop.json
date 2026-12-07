@@ -1,0 +1,53 @@
+{
+  "name": "Python Classes",
+  "entries": [
+    {
+      "clue": "Python: `___ Dog:` begins a new type definition",
+      "answer": "CLASS"
+    },
+    {
+      "clue": "Python: `def __init__(___, name):` conventional name for the instance parameter",
+      "answer": "SELF"
+    },
+    {
+      "clue": "Python: `___().__init__(name)` calls the parent's initializer",
+      "answer": "SUPER"
+    },
+    {
+      "clue": "Python: decorator that lets a method be read like an attribute",
+      "answer": "PROPERTY"
+    },
+    {
+      "clue": "Python: decorator whose method receives `cls` instead of an instance",
+      "answer": "CLASSMETHOD"
+    },
+    {
+      "clue": "Python: decorator whose method receives neither `self` nor `cls`",
+      "answer": "STATICMETHOD"
+    },
+    {
+      "clue": "Python: `___(d, Dog)` is True for a Dog or any subclass of it",
+      "answer": "ISINSTANCE"
+    },
+    {
+      "clue": "Python: slang for double-underscore methods like `__len__`",
+      "answer": "DUNDER"
+    },
+    {
+      "clue": "Python: `___(obj, 'name')` checks whether an attribute exists",
+      "answer": "HASATTR"
+    },
+    {
+      "clue": "Python: decorator from the standard library that writes __init__ and __repr__ for you",
+      "answer": "DATACLASS"
+    },
+    {
+      "clue": "Python: `rex = Dog('Rex')` — rex is an ___ of Dog",
+      "answer": "INSTANCE"
+    },
+    {
+      "clue": "Python: a function defined inside a class body",
+      "answer": "METHOD"
+    }
+  ]
+}

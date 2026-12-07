@@ -1,0 +1,61 @@
+{
+  "name": "Security & Cryptography",
+  "entries": [
+    {
+      "clue": "One-way function used to store passwords",
+      "answer": "HASH"
+    },
+    {
+      "clue": "Random value mixed into a password before hashing",
+      "answer": "SALT"
+    },
+    {
+      "clue": "Encryption where one shared key both locks and unlocks",
+      "answer": "SYMMETRIC"
+    },
+    {
+      "clue": "Encryption with a public and a private key",
+      "answer": "ASYMMETRIC"
+    },
+    {
+      "clue": "Widely used symmetric block cipher (acronym)",
+      "answer": "AES"
+    },
+    {
+      "clue": "Public-key algorithm named for Rivest, Shamir and Adleman",
+      "answer": "RSA"
+    },
+    {
+      "clue": "Deceptive emails that trick users into giving up credentials",
+      "answer": "PHISHING"
+    },
+    {
+      "clue": "Injecting scripts into pages other users view (acronym)",
+      "answer": "XSS"
+    },
+    {
+      "clue": "Forged requests that ride on a victim's logged-in session (acronym)",
+      "answer": "CSRF"
+    },
+    {
+      "clue": "Malware that encrypts files and demands payment",
+      "answer": "RANSOMWARE"
+    },
+    {
+      "clue": "Two-___ authentication: something you know plus something you have",
+      "answer": "FACTOR"
+    },
+    {
+      "clue": "Deciding what an identified user is allowed to do",
+      "answer": "AUTHORIZATION"
+    },
+    {
+      "clue": "Flood of traffic from many machines (acronym)",
+      "answer": "DDOS"
+    },
+    {
+      "clue": "Buffer ___: writing past the end of allocated memory",
+      "answer": "OVERFLOW"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Graph Algorithms",
+  "entries": [
+    {
+      "clue": "Explores level by level with a queue (acronym)",
+      "answer": "BFS"
+    },
+    {
+      "clue": "Goes as deep as possible before backtracking (acronym)",
+      "answer": "DFS"
+    },
+    {
+      "clue": "Shortest paths with non-negative weights via a priority queue",
+      "answer": "DIJKSTRA"
+    },
+    {
+      "clue": "Bellman-___: shortest paths that tolerate negative edges",
+      "answer": "FORD"
+    },
+    {
+      "clue": "___ sort: orders a DAG so every edge points forward",
+      "answer": "TOPOLOGICAL"
+    },
+    {
+      "clue": "MST algorithm that sorts edges and uses union-find",
+      "answer": "KRUSKAL"
+    },
+    {
+      "clue": "MST algorithm that grows one tree from a starting vertex",
+      "answer": "PRIM"
+    },
+    {
+      "clue": "A-___: best-first search guided by a heuristic",
+      "answer": "STAR"
+    },
+    {
+      "clue": "A graph whose edges have a direction is ___",
+      "answer": "DIRECTED"
+    },
+    {
+      "clue": "Connected acyclic graph",
+      "answer": "TREE"
+    },
+    {
+      "clue": "Number of edges touching a vertex",
+      "answer": "DEGREE"
+    },
+    {
+      "clue": "___ matrix: V×V grid marking which vertices connect",
+      "answer": "ADJACENCY"
+    },
+    {
+      "clue": "Path that returns to its starting vertex",
+      "answer": "CYCLE"
+    },
+    {
+      "clue": "Floyd-___: all-pairs shortest paths in O(V³)",
+      "answer": "WARSHALL"
+    }
+  ]
+}

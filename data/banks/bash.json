@@ -1,0 +1,61 @@
+{
+  "name": "Bash & the Shell",
+  "entries": [
+    {
+      "clue": "Bash: `___ -la` lists a directory in detail",
+      "answer": "LS"
+    },
+    {
+      "clue": "Bash: `___ /tmp` changes the working directory",
+      "answer": "CD"
+    },
+    {
+      "clue": "Bash: `___ -rn 'TODO' src/` searches inside files",
+      "answer": "GREP"
+    },
+    {
+      "clue": "Bash: `___ +x run.sh` makes a script executable",
+      "answer": "CHMOD"
+    },
+    {
+      "clue": "Bash: `___ -rf build/` deletes recursively (careful!)",
+      "answer": "RM"
+    },
+    {
+      "clue": "Bash: `___ -p a/b/c` creates nested directories",
+      "answer": "MKDIR"
+    },
+    {
+      "clue": "Bash: `___ \"$HOME\"` prints its arguments",
+      "answer": "ECHO"
+    },
+    {
+      "clue": "Bash: `___ PATH=$PATH:~/bin` passes a variable to child processes",
+      "answer": "EXPORT"
+    },
+    {
+      "clue": "Bash: `___ . -name '*.log'` locates files by name",
+      "answer": "FIND"
+    },
+    {
+      "clue": "Bash: `___ -f app.log` follows the end of a growing file",
+      "answer": "TAIL"
+    },
+    {
+      "clue": "Bash: keyword that closes an if block (it's if, backwards)",
+      "answer": "FI"
+    },
+    {
+      "clue": "Bash: `___ 1234` sends a signal (SIGTERM by default)",
+      "answer": "KILL"
+    },
+    {
+      "clue": "Bash: `cat words | ___ | uniq -c` orders lines first",
+      "answer": "SORT"
+    },
+    {
+      "clue": "Bash: the `#!/bin/bash` first line is called the ___",
+      "answer": "SHEBANG"
+    }
+  ]
+}

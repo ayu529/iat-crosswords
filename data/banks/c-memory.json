@@ -1,0 +1,57 @@
+{
+  "name": "C Pointers & Memory",
+  "entries": [
+    {
+      "clue": "C: `int *p = ___(10 * sizeof(int));` grabs uninitialized heap memory",
+      "answer": "MALLOC"
+    },
+    {
+      "clue": "C: `___(p);` gives heap memory back",
+      "answer": "FREE"
+    },
+    {
+      "clue": "C: `___(n, sizeof(int))` allocates and zero-fills",
+      "answer": "CALLOC"
+    },
+    {
+      "clue": "C: `p = ___(p, 20 * sizeof(int));` resizes an allocation",
+      "answer": "REALLOC"
+    },
+    {
+      "clue": "C: `int *p = ___;` points nowhere",
+      "answer": "NULL"
+    },
+    {
+      "clue": "C: using `*p` to reach the value a pointer refers to",
+      "answer": "DEREFERENCING"
+    },
+    {
+      "clue": "C: `&x` yields the ___ of x in memory",
+      "answer": "ADDRESS"
+    },
+    {
+      "clue": "C: `___(dest, src, n);` copies n raw bytes",
+      "answer": "MEMCPY"
+    },
+    {
+      "clue": "C: `___(buf, 0, n);` fills a buffer with one byte value",
+      "answer": "MEMSET"
+    },
+    {
+      "clue": "C: `___(dest, src);` copies a null-terminated string",
+      "answer": "STRCPY"
+    },
+    {
+      "clue": "C: `___(s)` counts characters up to the terminator",
+      "answer": "STRLEN"
+    },
+    {
+      "clue": "C: allocated memory that is never released is a memory ___",
+      "answer": "LEAK"
+    },
+    {
+      "clue": "C: a pointer to memory that was already freed is ___",
+      "answer": "DANGLING"
+    }
+  ]
+}

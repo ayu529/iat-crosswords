@@ -1,0 +1,53 @@
+{
+  "name": "Python Basics",
+  "entries": [
+    {
+      "clue": "Python: `___('Hello, world!')` sends text to standard output",
+      "answer": "PRINT"
+    },
+    {
+      "clue": "Python: `name = ___('Your name? ')` waits for the user to type a line",
+      "answer": "INPUT"
+    },
+    {
+      "clue": "Python: `n = ___('42')` turns text into a whole number",
+      "answer": "INT"
+    },
+    {
+      "clue": "Python: `___(my_list)` tells you how many items it holds",
+      "answer": "LEN"
+    },
+    {
+      "clue": "Python: `___(3.7)` gives 4, the nearest whole number",
+      "answer": "ROUND"
+    },
+    {
+      "clue": "Python: the singleton that means 'no value here' (Python's null)",
+      "answer": "NONE"
+    },
+    {
+      "clue": "Python: `___(x)` reveals the class of any object",
+      "answer": "TYPE"
+    },
+    {
+      "clue": "Python: `if a > 0 ___ b > 0:` is true only when both conditions hold",
+      "answer": "AND"
+    },
+    {
+      "clue": "Python: `if ___ done:` runs when done is False",
+      "answer": "NOT"
+    },
+    {
+      "clue": "Python: `___ math` makes another module's code available",
+      "answer": "IMPORT"
+    },
+    {
+      "clue": "Python: `s = ___(3.14)` turns a number into text",
+      "answer": "STR"
+    },
+    {
+      "clue": "Python: a line starting with `#` that the interpreter ignores",
+      "answer": "COMMENT"
+    }
+  ]
+}

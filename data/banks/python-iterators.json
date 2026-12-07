@@ -1,0 +1,57 @@
+{
+  "name": "Python Comprehensions & Iterators",
+  "entries": [
+    {
+      "clue": "Python: `[x * 2 ___ x in nums]`",
+      "answer": "FOR"
+    },
+    {
+      "clue": "Python: `[x for x in nums ___ x > 0]` keeps only positives",
+      "answer": "IF"
+    },
+    {
+      "clue": "Python: `it = ___(nums)` gets an iterator from a list",
+      "answer": "ITER"
+    },
+    {
+      "clue": "Python: `___(it)` advances an iterator by one item",
+      "answer": "NEXT"
+    },
+    {
+      "clue": "Python: `___(x > 0 for x in nums)` is True if at least one is positive",
+      "answer": "ANY"
+    },
+    {
+      "clue": "Python: `___(x > 0 for x in nums)` is True only if every one is positive",
+      "answer": "ALL"
+    },
+    {
+      "clue": "Python: `___(x * x for x in nums)` totals the squares",
+      "answer": "SUM"
+    },
+    {
+      "clue": "Python: `___(words, key=len)` returns a new ordered list",
+      "answer": "SORTED"
+    },
+    {
+      "clue": "Python: `(x for x in nums)` in parentheses builds a lazy ___",
+      "answer": "GENERATOR"
+    },
+    {
+      "clue": "Python: an exhausted iterator raises Stop___",
+      "answer": "ITERATION"
+    },
+    {
+      "clue": "Python: `{k: v for k, v in pairs}` is a ___ comprehension",
+      "answer": "DICT"
+    },
+    {
+      "clue": "Python: `for x in ___(nums):` walks back to front without copying",
+      "answer": "REVERSED"
+    },
+    {
+      "clue": "Python: `itertools.___('ab')` yields a, b, a, b, ... forever",
+      "answer": "CYCLE"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Java Basics",
+  "entries": [
+    {
+      "clue": "Java: `public static ___ main(String[] args)` — main returns nothing",
+      "answer": "VOID"
+    },
+    {
+      "clue": "Java: `System.out.___(\"Hi\");` prints text followed by a newline",
+      "answer": "PRINTLN"
+    },
+    {
+      "clue": "Java: `___ x = 5;` declares a 32-bit whole number",
+      "answer": "INT"
+    },
+    {
+      "clue": "Java: `___ done = false;` declares a true/false variable",
+      "answer": "BOOLEAN"
+    },
+    {
+      "clue": "Java: `___ name = \"Ada\";` — a class, so it starts with a capital",
+      "answer": "STRING"
+    },
+    {
+      "clue": "Java: `___ double PI = 3.14159;` blocks reassignment",
+      "answer": "FINAL"
+    },
+    {
+      "clue": "Java: `public ___ Main { ... }` wraps all code in a type",
+      "answer": "CLASS"
+    },
+    {
+      "clue": "Java: `___ java.util.List;` brings in a type from another package",
+      "answer": "IMPORT"
+    },
+    {
+      "clue": "Java: `Scanner sc = ___ Scanner(System.in);` allocates an object",
+      "answer": "NEW"
+    },
+    {
+      "clue": "Java: `switch (day) { ___ 1: ... }` labels one branch",
+      "answer": "CASE"
+    },
+    {
+      "clue": "Java: `(___) sum / n` casts to 64-bit floating point to avoid integer division",
+      "answer": "DOUBLE"
+    },
+    {
+      "clue": "Java: `___ big = 10L;` declares a 64-bit whole number",
+      "answer": "LONG"
+    },
+    {
+      "clue": "Java: first line `___ com.example;` declares a file's namespace",
+      "answer": "PACKAGE"
+    }
+  ]
+}

@@ -1,0 +1,699 @@
+{
+  "wordBank": {
+    "AI": {
+      "title": "Artificial intelligence",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+      "clues": {
+        "across": "A field of computing focused on making machines perform tasks that seem intelligent.",
+        "down": "The study of computer systems that can solve tasks associated with human intelligence."
+      }
+    },
+    "AND": {
+      "title": "Logical conjunction",
+      "url": "https://en.wikipedia.org/wiki/Logical_conjunction",
+      "clues": {
+        "across": "The logical operator that is true only when both inputs are true.",
+        "down": "A word for the conjunction of two statements, written with this operator."
+      }
+    },
+    "BOOLEAN": {
+      "title": "Boolean data type",
+      "url": "https://en.wikipedia.org/wiki/Boolean_data_type",
+      "clues": {
+        "across": "A data type whose values represent true or false.",
+        "down": "A type used to represent one of two truth values."
+      }
+    },
+    "DNA": {
+      "title": "DNA",
+      "url": "https://en.wikipedia.org/wiki/DNA",
+      "clues": {
+        "across": "The molecule in cells that carries genetic information.",
+        "down": "A molecule that carries an organism's genetic instructions."
+      }
+    },
+    "CSS": {
+      "title": "CSS",
+      "url": "https://en.wikipedia.org/wiki/CSS",
+      "clues": {
+        "across": "A style-sheet language used to change a web page's colors and layout.",
+        "down": "The language used to style HTML pages, including fonts, spacing, and layout."
+      }
+    },
+    "CLI": {
+      "title": "Command-line interface",
+      "url": "https://en.wikipedia.org/wiki/Command-line_interface",
+      "clues": {
+        "across": "A text-based interface where users type commands.",
+        "down": "A way to control a computer by entering commands instead of clicking icons."
+      }
+    },
+    "DNS": {
+      "title": "Domain Name System",
+      "url": "https://en.wikipedia.org/wiki/Domain_Name_System",
+      "clues": {
+        "across": "The system that helps translate website names into network addresses.",
+        "down": "The internet naming system a browser uses to find a domain's network address."
+      }
+    },
+    "DOM": {
+      "title": "Document Object Model",
+      "url": "https://en.wikipedia.org/wiki/Document_Object_Model",
+      "clues": {
+        "across": "A browser's structure for a web page, which code can read or change.",
+        "down": "A browser represents a web page as connected elements using this model."
+      }
+    },
+    "DO": {
+      "title": "Do while loop",
+      "url": "https://en.wikipedia.org/wiki/Do_while_loop",
+      "clues": {
+        "across": "A keyword that starts one kind of loop that checks its condition after running.",
+        "down": "The first word in a loop construct that runs its body before checking a condition."
+      }
+    },
+    "EMAIL": {
+      "title": "Email",
+      "url": "https://en.wikipedia.org/wiki/Email",
+      "clues": {
+        "across": "A message sent electronically over a computer network.",
+        "down": "Electronic mail sent between users over the internet."
+      }
+    },
+    "END": {
+      "title": "End-of-file",
+      "url": "https://en.wikipedia.org/wiki/End-of-file",
+      "clues": {
+        "across": "A simple marker for the point where a file or input stream has no more data.",
+        "down": "A common word used to mark that a program section or input stream has finished."
+      }
+    },
+    "EOF": {
+      "title": "End-of-file",
+      "url": "https://en.wikipedia.org/wiki/End-of-file",
+      "clues": {
+        "across": "Short for 'end of file'; it tells a program there is no more input.",
+        "down": "This short form marks the point where a file has no more data."
+      }
+    },
+    "FALSE": {
+      "title": "Truth value",
+      "url": "https://en.wikipedia.org/wiki/Truth_value",
+      "clues": {
+        "across": "The truth value opposite to true.",
+        "down": "In classical logic, this value means a proposition is not true."
+      }
+    },
+    "GO": {
+      "title": "Go (programming language)",
+      "url": "https://en.wikipedia.org/wiki/Go_(programming_language)",
+      "clues": {
+        "across": "A programming language developed at Google.",
+        "down": "A programming language whose name is also a short everyday verb."
+      }
+    },
+    "IDE": {
+      "title": "Integrated development environment",
+      "url": "https://en.wikipedia.org/wiki/Integrated_development_environment",
+      "clues": {
+        "across": "A coding program that combines an editor with development tools.",
+        "down": "Software developers use this environment to write, run, and debug code."
+      }
+    },
+    "IFF": {
+      "title": "If and only if",
+      "url": "https://en.wikipedia.org/wiki/If_and_only_if",
+      "clues": {
+        "across": "A three-letter abbreviation for a statement that implies each other in both directions.",
+        "down": "An equivalence may be read as 'if and only if,' shortened to this."
+      }
+    },
+    "IN": {
+      "title": "Membership test",
+      "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+      "clues": {
+        "across": "A Python operator used to test whether a value belongs to a collection.",
+        "down": "The two-letter Python keyword used for a membership check."
+      }
+    },
+    "INPUT": {
+      "title": "Input/output",
+      "url": "https://en.wikipedia.org/wiki/Input/output",
+      "clues": {
+        "across": "Data given to a program for processing.",
+        "down": "Information a program receives before it produces output."
+      },
+      "examples": {
+        "python": {
+          "code": "name = input(\"Name: \")",
+          "note": "Prompts the user and stores their response in name."
+        },
+        "c": {
+          "code": "#include <stdio.h>\n\nint main(void) {\n    char name[32];\n    scanf(\"%31s\", name);\n    return 0;\n}",
+          "note": "Reads a word typed by the user into name."
+        },
+        "cpp": {
+          "code": "#include <iostream>\n#include <string>\n\nint main() {\n    std::string name;\n    std::getline(std::cin, name);\n    return 0;\n}",
+          "note": "Reads a line typed by the user into name."
+        }
+      }
+    },
+    "IO": {
+      "title": "Input/output",
+      "url": "https://en.wikipedia.org/wiki/Input/output",
+      "clues": {
+        "across": "A common abbreviation for input and output.",
+        "down": "The computer activity of receiving data and producing results, shortened to two letters."
+      }
+    },
+    "IP": {
+      "title": "Internet Protocol",
+      "url": "https://en.wikipedia.org/wiki/Internet_Protocol",
+      "clues": {
+        "across": "The network protocol used to address and route data between computers.",
+        "down": "The protocol family that carries packets from one network address to another."
+      }
+    },
+    "LAN": {
+      "title": "Local area network",
+      "url": "https://en.wikipedia.org/wiki/Local_area_network",
+      "clues": {
+        "across": "A network covering a small area, such as a home or office.",
+        "down": "A computer network limited to a home, school, or workplace."
+      }
+    },
+    "MODUS": {
+      "title": "Modus ponens",
+      "url": "https://en.wikipedia.org/wiki/Modus_ponens",
+      "clues": {
+        "across": "Complete the name: ____ tollens. If P leads to Q but Q is false, then P must be false.",
+        "down": "Complete the name: ____ ponens. If P leads to Q and P is true, then Q must be true."
+      }
+    },
+    "LET": {
+      "title": "Let (programming)",
+      "url": "https://en.wikipedia.org/wiki/Let_(programming)",
+      "clues": {
+        "across": "A keyword used in many languages to declare a variable.",
+        "down": "A common programming keyword for creating a named value."
+      },
+      "examples": {
+        "python": {
+          "code": "message = \"Hello, world!\"",
+          "note": "Assigns the text to the variable message."
+        },
+        "c": {
+          "code": "const char *message = \"Hello, world!\";",
+          "note": "Declares a variable that points to the message text."
+        },
+        "cpp": {
+          "code": "#include <string>\n\nstd::string message = \"Hello, world!\";",
+          "note": "Declares a string variable containing the message."
+        }
+      }
+    },
+    "NET": {
+      "title": "Computer network",
+      "url": "https://en.wikipedia.org/wiki/Computer_network",
+      "clues": {
+        "across": "A short name for a connected group of computers that share data.",
+        "down": "A connected group of computers is often shortened to this."
+      }
+    },
+    "NAND": {
+      "title": "NAND logic",
+      "url": "https://en.wikipedia.org/wiki/NAND_logic",
+      "clues": {
+        "across": "A logic operation that is false only when both inputs are true.",
+        "down": "A universal logic gate whose name combines NOT with AND."
+      }
+    },
+    "NOR": {
+      "title": "NOR logic",
+      "url": "https://en.wikipedia.org/wiki/NOR_logic",
+      "clues": {
+        "across": "A logic operation that is true only when neither input is true.",
+        "down": "A universal logic gate formed by negating OR."
+      }
+    },
+    "NOT": {
+      "title": "Negation",
+      "url": "https://en.wikipedia.org/wiki/Negation",
+      "clues": {
+        "across": "The logical operator that reverses a truth value.",
+        "down": "In propositional logic, this operator turns true into false and false into true."
+      }
+    },
+    "OR": {
+      "title": "Logical disjunction",
+      "url": "https://en.wikipedia.org/wiki/Logical_disjunction",
+      "clues": {
+        "across": "A logical operator that is true when at least one of its statements is true.",
+        "down": "The connective used for a logical disjunction."
+      }
+    },
+    "OS": {
+      "title": "Operating system",
+      "url": "https://en.wikipedia.org/wiki/Operating_system",
+      "clues": {
+        "across": "The main software that manages a computer's hardware and applications.",
+        "down": "The software layer that manages files, programs, and computer hardware."
+      }
+    },
+    "PROOF": {
+      "title": "Mathematical proof",
+      "url": "https://en.wikipedia.org/wiki/Mathematical_proof",
+      "clues": {
+        "across": "A logical argument that establishes a mathematical statement.",
+        "down": "A sequence of justified steps used to show a theorem is true."
+      }
+    },
+    "RAM": {
+      "title": "Random-access memory",
+      "url": "https://en.wikipedia.org/wiki/Random-access_memory",
+      "clues": {
+        "across": "A computer's short-term memory for data it is currently using.",
+        "down": "A computer uses this kind of memory to quickly access active data."
+      }
+    },
+    "PONENS": {
+      "title": "Modus ponens",
+      "url": "https://en.wikipedia.org/wiki/Modus_ponens",
+      "clues": {
+        "across": "The final word in modus ____, the rule that concludes Q when P leads to Q and P is true.",
+        "down": "The name of the rule that concludes Q when P leads to Q and P is true."
+      }
+    },
+    "RO": {
+      "title": "File-system permissions",
+      "url": "https://en.wikipedia.org/wiki/File_system_permissions",
+      "clues": {
+        "across": "A two-letter abbreviation for read-only access.",
+        "down": "A two-letter abbreviation for a file permission that allows reading but not modifying."
+      }
+    },
+    "RUN": {
+      "title": "Program execution",
+      "url": "https://en.wikipedia.org/wiki/Execution_(computing)",
+      "clues": {
+        "across": "To start a program so the computer carries out its instructions.",
+        "down": "What a program does when its instructions are being executed."
+      },
+      "examples": {
+        "python": {
+          "code": "print(\"Hello, world!\")",
+          "output": "Hello, world!"
+        },
+        "c": {
+          "code": "#include <stdio.h>\n\nint main(void) {\n    printf(\"Hello, world!\\n\");\n    return 0;\n}",
+          "output": "Hello, world!"
+        },
+        "cpp": {
+          "code": "#include <iostream>\n\nint main() {\n    std::cout << \"Hello, world!\" << std::endl;\n    return 0;\n}",
+          "output": "Hello, world!"
+        }
+      }
+    },
+    "SET": {
+      "title": "Set (abstract data type)",
+      "url": "https://en.wikipedia.org/wiki/Set_(abstract_data_type)",
+      "clues": {
+        "across": "A collection in which each value appears once.",
+        "down": "An abstract data type that stores unique values."
+      }
+    },
+    "STATE": {
+      "title": "State (computer science)",
+      "url": "https://en.wikipedia.org/wiki/State_(computer_science)",
+      "clues": {
+        "across": "The stored information that describes a program or system at a point in time.",
+        "down": "A program's variables and current conditions together describe its current ____."
+      }
+    },
+    "SSO": {
+      "title": "Single sign-on",
+      "url": "https://en.wikipedia.org/wiki/Single_sign-on",
+      "clues": {
+        "across": "The short form for 'single sign-on': one login for several apps.",
+        "down": "Sign in once to access several services; the initials for this are ____."
+      }
+    },
+    "STORE": {
+      "title": "Load–store architecture",
+      "url": "https://en.wikipedia.org/wiki/Load%E2%80%93store_architecture",
+      "clues": {
+        "across": "The operation that writes a value to computer memory.",
+        "down": "In a load-store design, this operation saves data in memory."
+      }
+    },
+    "TLS": {
+      "title": "Transport Layer Security",
+      "url": "https://en.wikipedia.org/wiki/Transport_Layer_Security",
+      "clues": {
+        "across": "A protocol that encrypts data sent over the internet.",
+        "down": "The security protocol used by many HTTPS connections."
+      }
+    },
+    "TOLLENS": {
+      "title": "Modus tollens",
+      "url": "https://en.wikipedia.org/wiki/Modus_tollens",
+      "clues": {
+        "across": "The final word in modus ____, the rule that concludes P is false when P leads to Q but Q is false.",
+        "down": "The name of the rule that concludes P is false when P leads to Q but Q is false."
+      }
+    },
+    "TRUE": {
+      "title": "Truth value",
+      "url": "https://en.wikipedia.org/wiki/Truth_value",
+      "clues": {
+        "across": "The truth value opposite to false.",
+        "down": "A proposition that holds in classical logic has this truth value."
+      }
+    },
+    "TWO": {
+      "title": "2",
+      "url": "https://en.wikipedia.org/wiki/2",
+      "clues": {
+        "across": "The number of truth values in classical Boolean logic.",
+        "down": "Binary choices offer this many alternatives."
+      }
+    },
+    "UDF": {
+      "title": "User-defined function",
+      "url": "https://en.wikipedia.org/wiki/User-defined_function",
+      "clues": {
+        "across": "The short form for 'user-defined function': one you write yourself.",
+        "down": "A function a programmer creates instead of using one built into the language."
+      }
+    },
+    "URL": {
+      "title": "Uniform Resource Locator",
+      "url": "https://en.wikipedia.org/wiki/URL",
+      "clues": {
+        "across": "The address of a resource on the web.",
+        "down": "The web address typed into a browser to reach a page."
+      }
+    },
+    "USE": {
+      "title": "SQL",
+      "url": "https://en.wikipedia.org/wiki/SQL",
+      "clues": {
+        "across": "A SQL command that selects a database to work with.",
+        "down": "In SQL, this command changes the current database."
+      }
+    },
+    "URI": {
+      "title": "Uniform Resource Identifier",
+      "url": "https://en.wikipedia.org/wiki/Uniform_Resource_Identifier",
+      "clues": {
+        "across": "A string that identifies a resource, whether or not it gives its location.",
+        "down": "A name for a resource on a network, abbreviated to three letters."
+      }
+    },
+    "XOR": {
+      "title": "Exclusive or",
+      "url": "https://en.wikipedia.org/wiki/Exclusive_or",
+      "clues": {
+        "across": "A logical operator that is true when exactly one input is true.",
+        "down": "The three-letter name for exclusive disjunction."
+      }
+    }
+  },
+  "layoutTemplates": [
+    {
+      "id": "layout-186",
+      "title": "Programming & Execution",
+      "rows": [
+        "#####OR",
+        "#####RO",
+        "#TLS###",
+        "#LET###",
+        "#STORE#",
+        "###RUN#",
+        "###END#"
+      ],
+      "relatedWords": []
+    },
+    {
+      "id": "layout-188",
+      "title": "Networks & Program Flow",
+      "rows": [
+        "#####OR",
+        "#####RO",
+        "DNS####",
+        "NET####",
+        "STORE##",
+        "##RUN##",
+        "##END##"
+      ],
+      "relatedWords": []
+    },
+    {
+      "id": "layout-191",
+      "title": "Programming & Boolean Logic",
+      "rows": [
+        "####IN#",
+        "####NOR",
+        "#UDF#RO",
+        "#DNA###",
+        "#FALSE#",
+        "###SSO#",
+        "###EOF#"
+      ],
+      "relatedWords": [
+        "BOOLEAN",
+        "TRUE",
+        "FALSE",
+        "AND",
+        "OR",
+        "NOT",
+        "XOR",
+        "MODUS",
+        "PONENS",
+        "TOLLENS"
+      ]
+    },
+    {
+      "id": "layout-192",
+      "title": "Programming & Execution",
+      "rows": [
+        "#######",
+        "####IO#",
+        "TLS#OS#",
+        "LET####",
+        "STORE##",
+        "##RUN##",
+        "##END##"
+      ],
+      "relatedWords": []
+    },
+    {
+      "id": "layout-196",
+      "title": "Web Styling & Data Structures",
+      "rows": [
+        "#######",
+        "####IN#",
+        "CSS#NOR",
+        "SET##RO",
+        "STORE##",
+        "##RUN##",
+        "##END##"
+      ],
+      "relatedWords": []
+    },
+    {
+      "id": "layout-200",
+      "title": "Developer Tools & Internet",
+      "rows": [
+        "CLI####",
+        "LAN####",
+        "INPUT##",
+        "##URL##",
+        "##TLS##",
+        "#####IO",
+        "#####OS"
+      ],
+      "relatedWords": []
+    }
+  ],
+  "coreSets": [
+    {
+      "title": "Web Styling & Data Structures",
+      "words": [
+        "CSS",
+        "SET",
+        "STORE",
+        "RUN",
+        "END"
+      ]
+    },
+    {
+      "title": "Networks & Program Flow",
+      "words": [
+        "DNS",
+        "NET",
+        "STORE",
+        "RUN",
+        "END"
+      ]
+    },
+    {
+      "title": "Developer Tools & Internet",
+      "words": [
+        "CLI",
+        "LAN",
+        "INPUT",
+        "URL",
+        "TLS"
+      ]
+    },
+    {
+      "title": "Web Pages & Coding Tools",
+      "words": [
+        "IDE",
+        "DOM",
+        "EMAIL",
+        "IDE",
+        "LET"
+      ]
+    },
+    {
+      "title": "Programming & Execution",
+      "words": [
+        "TLS",
+        "LET",
+        "STORE",
+        "RUN",
+        "END"
+      ]
+    },
+    {
+      "title": "Discrete Logic & Program State",
+      "words": [
+        "DNS",
+        "NOT",
+        "STATE",
+        "TWO",
+        "EOF"
+      ],
+      "relatedWords": [
+        "BOOLEAN",
+        "TRUE",
+        "FALSE",
+        "AND",
+        "OR",
+        "XOR",
+        "MODUS",
+        "PONENS",
+        "TOLLENS",
+        "PROOF"
+      ]
+    },
+    {
+      "title": "Programming & Boolean Logic",
+      "words": [
+        "UDF",
+        "DNA",
+        "FALSE",
+        "SSO",
+        "EOF"
+      ],
+      "relatedWords": [
+        "BOOLEAN",
+        "TRUE",
+        "FALSE",
+        "AND",
+        "OR",
+        "NOT",
+        "XOR",
+        "MODUS",
+        "PONENS",
+        "TOLLENS"
+      ]
+    },
+    {
+      "title": "Logic & Basic Computing",
+      "words": [
+        "RAM",
+        "AGO",
+        "MODUS",
+        "USE",
+        "SET"
+      ],
+      "relatedWords": [
+        "BOOLEAN",
+        "TRUE",
+        "FALSE",
+        "AND",
+        "OR",
+        "NOT",
+        "XOR",
+        "PONENS",
+        "TOLLENS",
+        "PROOF"
+      ]
+    }
+  ],
+  "miniPairs": [
+    [
+      "AI",
+      "IP"
+    ],
+    [
+      "IO",
+      "OS"
+    ],
+    [
+      "DO",
+      "ON"
+    ],
+    [
+      "OR",
+      "RO"
+    ],
+    [
+      "IN",
+      "NO"
+    ],
+    [
+      "AT",
+      "TO"
+    ],
+    [
+      "NO",
+      "ON"
+    ],
+    [
+      "ON",
+      "NO"
+    ],
+    [
+      "TO",
+      "ON"
+    ],
+    [
+      "BE",
+      "ER"
+    ],
+    [
+      "AS",
+      "SO"
+    ],
+    [
+      "IS",
+      "SO"
+    ],
+    [
+      "WE",
+      "ER"
+    ],
+    [
+      "HE",
+      "ER"
+    ],
+    [
+      "IT",
+      "TO"
+    ]
+  ]
+}

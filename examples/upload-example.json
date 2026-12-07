@@ -1,0 +1,53 @@
+{
+  "name": "Space",
+  "entries": [
+    {
+      "clue": "Natural satellite of Earth",
+      "answer": "MOON"
+    },
+    {
+      "clue": "Largest planet in our solar system",
+      "answer": "JUPITER"
+    },
+    {
+      "clue": "Planet with famous rings",
+      "answer": "SATURN"
+    },
+    {
+      "clue": "Our galaxy, the ___ Way",
+      "answer": "MILKY"
+    },
+    {
+      "clue": "Person who travels into space",
+      "answer": "ASTRONAUT"
+    },
+    {
+      "clue": "Exploding star",
+      "answer": "SUPERNOVA"
+    },
+    {
+      "clue": "Icy body with a glowing tail",
+      "answer": "COMET"
+    },
+    {
+      "clue": "Region of space nothing escapes from",
+      "answer": "BLACK HOLE"
+    },
+    {
+      "clue": "Closest planet to the Sun",
+      "answer": "MERCURY"
+    },
+    {
+      "clue": "Space agency of the USA",
+      "answer": "NASA"
+    },
+    {
+      "clue": "Telescope named after Edwin Hubble",
+      "answer": "HUBBLE"
+    },
+    {
+      "clue": "Rocky body orbiting between Mars and Jupiter",
+      "answer": "ASTEROID"
+    }
+  ]
+}

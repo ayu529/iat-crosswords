@@ -1,0 +1,61 @@
+{
+  "name": "Web, HTTP & APIs",
+  "entries": [
+    {
+      "clue": "HTTP method that retrieves a resource",
+      "answer": "GET"
+    },
+    {
+      "clue": "HTTP method usually used to create a resource",
+      "answer": "POST"
+    },
+    {
+      "clue": "HTTP method that replaces a resource entirely",
+      "answer": "PUT"
+    },
+    {
+      "clue": "HTTP method that removes a resource",
+      "answer": "DELETE"
+    },
+    {
+      "clue": "HTTP 404: Not ___",
+      "answer": "FOUND"
+    },
+    {
+      "clue": "Resource-oriented API style from Roy Fielding's dissertation",
+      "answer": "REST"
+    },
+    {
+      "clue": "Small piece of data the server asks the browser to keep",
+      "answer": "COOKIE"
+    },
+    {
+      "clue": "Browser mechanism that relaxes the same-origin policy (acronym)",
+      "answer": "CORS"
+    },
+    {
+      "clue": "API query language where clients ask for exactly the fields they need",
+      "answer": "GRAPHQL"
+    },
+    {
+      "clue": "Persistent two-way browser-server connection",
+      "answer": "WEBSOCKET"
+    },
+    {
+      "clue": "Compact signed token: header.payload.signature (acronym)",
+      "answer": "JWT"
+    },
+    {
+      "clue": "Name-value metadata sent before the body",
+      "answer": "HEADER"
+    },
+    {
+      "clue": "HTTP 500: Internal Server ___",
+      "answer": "ERROR"
+    },
+    {
+      "clue": "Delegated authorization standard behind 'Sign in with...' buttons",
+      "answer": "OAUTH"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "C++ Essentials",
+  "entries": [
+    {
+      "clue": "C++: `std::___ << \"Hi\";` writes to standard output",
+      "answer": "COUT"
+    },
+    {
+      "clue": "C++: `std::___ >> n;` reads from standard input",
+      "answer": "CIN"
+    },
+    {
+      "clue": "C++: `std::___<int> v;` dynamic array from the STL",
+      "answer": "VECTOR"
+    },
+    {
+      "clue": "C++: `v.___()` reports how many elements a container holds",
+      "answer": "SIZE"
+    },
+    {
+      "clue": "C++: `___ namespace std;` lets you drop the std:: prefix",
+      "answer": "USING"
+    },
+    {
+      "clue": "C++: `___ x = 3.5;` lets the compiler deduce the type",
+      "answer": "AUTO"
+    },
+    {
+      "clue": "C++: `___<typename T> T maxOf(T a, T b)`",
+      "answer": "TEMPLATE"
+    },
+    {
+      "clue": "C++: `___ void draw();` enables runtime dispatch in subclasses",
+      "answer": "VIRTUAL"
+    },
+    {
+      "clue": "C++: unique_ptr and shared_ptr are smart ___",
+      "answer": "POINTERS"
+    },
+    {
+      "clue": "C++: `int* p = ___ int(5);` allocates on the heap",
+      "answer": "NEW"
+    },
+    {
+      "clue": "C++: `___ p;` releases what the previous answer allocated",
+      "answer": "DELETE"
+    },
+    {
+      "clue": "C++: `std::___<std::string, int> m;` ordered key-value container",
+      "answer": "MAP"
+    },
+    {
+      "clue": "C++: `~Widget()` runs automatically when an object dies",
+      "answer": "DESTRUCTOR"
+    },
+    {
+      "clue": "C++: `class Square : ___ Shape` keeps inherited members accessible",
+      "answer": "PUBLIC"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Rust",
+  "entries": [
+    {
+      "clue": "Rust: `___ main() { }` keyword that declares a function",
+      "answer": "FN"
+    },
+    {
+      "clue": "Rust: `let ___ x = 5;` allows reassignment",
+      "answer": "MUT"
+    },
+    {
+      "clue": "Rust: `if ___ Some(v) = opt { }` destructures one pattern",
+      "answer": "LET"
+    },
+    {
+      "clue": "Rust: `___ value { 1 => ..., _ => ... }` exhaustive branching",
+      "answer": "MATCH"
+    },
+    {
+      "clue": "Rust: an `Option<T>` is either Some(T) or ___",
+      "answer": "NONE"
+    },
+    {
+      "clue": "Rust: a `Result<T, E>` is either ___(T) or Err(E)",
+      "answer": "OK"
+    },
+    {
+      "clue": "Rust: `___ Point { x: i32, y: i32 }`",
+      "answer": "STRUCT"
+    },
+    {
+      "clue": "Rust: `___ Point { fn new() -> Self { } }` attaches methods",
+      "answer": "IMPL"
+    },
+    {
+      "clue": "Rust: `pub ___ Draw { fn draw(&self); }` shared behavior",
+      "answer": "TRAIT"
+    },
+    {
+      "clue": "Rust: `let v = ___![1, 2, 3];` growable list macro",
+      "answer": "VEC"
+    },
+    {
+      "clue": "Rust: `opt.___()` extracts the value or panics",
+      "answer": "UNWRAP"
+    },
+    {
+      "clue": "Rust: `let b = a.___();` explicit duplicate, since moves are the default",
+      "answer": "CLONE"
+    },
+    {
+      "clue": "Rust: compile-time rules of ___ and borrowing replace a garbage collector",
+      "answer": "OWNERSHIP"
+    },
+    {
+      "clue": "Rust: `cargo ___` builds and executes the project",
+      "answer": "RUN"
+    }
+  ]
+}

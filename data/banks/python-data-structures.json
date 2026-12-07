@@ -1,0 +1,57 @@
+{
+  "name": "Python Lists & Dicts",
+  "entries": [
+    {
+      "clue": "Python: `nums.___(4)` adds a single item to the end of a list",
+      "answer": "APPEND"
+    },
+    {
+      "clue": "Python: `nums.___([5, 6])` adds every item from another iterable",
+      "answer": "EXTEND"
+    },
+    {
+      "clue": "Python: `nums.___()` removes and returns the last item",
+      "answer": "POP"
+    },
+    {
+      "clue": "Python: `nums.___(1, 'x')` places 'x' at index 1",
+      "answer": "INSERT"
+    },
+    {
+      "clue": "Python: `nums.___()` orders a list in place and returns None",
+      "answer": "SORT"
+    },
+    {
+      "clue": "Python: `for k, v in d.___():` loops over key-value pairs",
+      "answer": "ITEMS"
+    },
+    {
+      "clue": "Python: `d.___()` returns a view of a dictionary's lookup names",
+      "answer": "KEYS"
+    },
+    {
+      "clue": "Python: `d.___('k', 0)` looks up a key with a fallback instead of raising",
+      "answer": "GET"
+    },
+    {
+      "clue": "Python: `s = ___()` — an empty collection of unique items (`{}` would be a dict)",
+      "answer": "SET"
+    },
+    {
+      "clue": "Python: `(1, 2, 3)` — an immutable sequence",
+      "answer": "TUPLE"
+    },
+    {
+      "clue": "Python: `from collections import ___` for fast appends and pops at both ends",
+      "answer": "DEQUE"
+    },
+    {
+      "clue": "Python: `nums.___()` flips a list's order in place",
+      "answer": "REVERSE"
+    },
+    {
+      "clue": "Python: `d.___(other)` merges another dict's pairs into d",
+      "answer": "UPDATE"
+    }
+  ]
+}

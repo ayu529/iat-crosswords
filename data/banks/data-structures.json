@@ -1,0 +1,61 @@
+{
+  "name": "Data Structures",
+  "entries": [
+    {
+      "clue": "First in, first out — like a line at a ticket counter",
+      "answer": "QUEUE"
+    },
+    {
+      "clue": "Last in, first out — like a pile of plates",
+      "answer": "STACK"
+    },
+    {
+      "clue": "Key-value structure with average O(1) lookups",
+      "answer": "HASHMAP"
+    },
+    {
+      "clue": "Chain of nodes, each pointing to its successor",
+      "answer": "LINKEDLIST"
+    },
+    {
+      "clue": "Hierarchy with one root and no cycles",
+      "answer": "TREE"
+    },
+    {
+      "clue": "Complete binary tree where every parent outranks its children",
+      "answer": "HEAP"
+    },
+    {
+      "clue": "Vertices joined by edges",
+      "answer": "GRAPH"
+    },
+    {
+      "clue": "Prefix tree that powers autocomplete",
+      "answer": "TRIE"
+    },
+    {
+      "clue": "Contiguous block of elements accessed by index",
+      "answer": "ARRAY"
+    },
+    {
+      "clue": "Queue you can push to and pop from at both ends",
+      "answer": "DEQUE"
+    },
+    {
+      "clue": "Unordered collection that rejects duplicates",
+      "answer": "SET"
+    },
+    {
+      "clue": "Probabilistic membership test: false positives possible, false negatives never",
+      "answer": "BLOOMFILTER"
+    },
+    {
+      "clue": "Self-balancing BST named after Adelson-Velsky and Landis",
+      "answer": "AVL"
+    },
+    {
+      "clue": "___ search tree: left smaller, right larger",
+      "answer": "BINARY"
+    }
+  ]
+}

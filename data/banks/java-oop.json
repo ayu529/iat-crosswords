@@ -1,0 +1,57 @@
+{
+  "name": "Java OOP",
+  "entries": [
+    {
+      "clue": "Java: `class Dog ___ Animal` inherits from a parent class",
+      "answer": "EXTENDS"
+    },
+    {
+      "clue": "Java: `class Dog ___ Comparable<Dog>` promises to fulfil a contract",
+      "answer": "IMPLEMENTS"
+    },
+    {
+      "clue": "Java: `___ class Shape` can't be instantiated directly",
+      "answer": "ABSTRACT"
+    },
+    {
+      "clue": "Java: `public ___ Drawable { void draw(); }`",
+      "answer": "INTERFACE"
+    },
+    {
+      "clue": "Java: `___.name = name;` refers to the current object",
+      "answer": "THIS"
+    },
+    {
+      "clue": "Java: `___(name);` on a constructor's first line calls the parent's",
+      "answer": "SUPER"
+    },
+    {
+      "clue": "Java: annotation placed on a method that replaces the parent's version",
+      "answer": "OVERRIDE"
+    },
+    {
+      "clue": "Java: `___ int count;` hidden from every other class",
+      "answer": "PRIVATE"
+    },
+    {
+      "clue": "Java: `___ int total;` shared by every instance of the class",
+      "answer": "STATIC"
+    },
+    {
+      "clue": "Java: `if (pet ___ Dog d)` tests and casts in one step",
+      "answer": "INSTANCEOF"
+    },
+    {
+      "clue": "Java: special method with the class's name that sets up new objects",
+      "answer": "CONSTRUCTOR"
+    },
+    {
+      "clue": "Java: `___ Color { RED, GREEN, BLUE }` a fixed set of constants",
+      "answer": "ENUM"
+    },
+    {
+      "clue": "Java 16+: `public ___ Point(int x, int y) {}` a compact immutable data class",
+      "answer": "RECORD"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "OOP & Design Patterns",
+  "entries": [
+    {
+      "clue": "Bundling data with its methods and hiding the internals",
+      "answer": "ENCAPSULATION"
+    },
+    {
+      "clue": "Deriving a new class from an existing one",
+      "answer": "INHERITANCE"
+    },
+    {
+      "clue": "One interface, many implementations",
+      "answer": "POLYMORPHISM"
+    },
+    {
+      "clue": "Exposing what something does while hiding how",
+      "answer": "ABSTRACTION"
+    },
+    {
+      "clue": "Same method name, different parameter lists",
+      "answer": "OVERLOADING"
+    },
+    {
+      "clue": "A subclass replacing a parent's method",
+      "answer": "OVERRIDING"
+    },
+    {
+      "clue": "'Has-a' relationship, often favored over inheritance",
+      "answer": "COMPOSITION"
+    },
+    {
+      "clue": "Pattern guaranteeing exactly one instance",
+      "answer": "SINGLETON"
+    },
+    {
+      "clue": "Pattern where subscribers are notified of state changes",
+      "answer": "OBSERVER"
+    },
+    {
+      "clue": "Pattern that creates objects without naming concrete classes",
+      "answer": "FACTORY"
+    },
+    {
+      "clue": "The L in SOLID: ___ substitution principle",
+      "answer": "LISKOV"
+    },
+    {
+      "clue": "Pattern that wraps an object to add behavior dynamically",
+      "answer": "DECORATOR"
+    },
+    {
+      "clue": "Pattern that lets incompatible interfaces work together",
+      "answer": "ADAPTER"
+    },
+    {
+      "clue": "Pattern that swaps algorithms at runtime",
+      "answer": "STRATEGY"
+    }
+  ]
+}

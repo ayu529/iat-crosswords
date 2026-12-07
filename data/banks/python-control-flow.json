@@ -1,0 +1,57 @@
+{
+  "name": "Python Control Flow",
+  "entries": [
+    {
+      "clue": "Python: `___ x > 0:` starts a conditional block",
+      "answer": "IF"
+    },
+    {
+      "clue": "Python: `if a: ... ___ b: ...` tests a second condition (a contraction)",
+      "answer": "ELIF"
+    },
+    {
+      "clue": "Python: `if a: ... ___: ...` handles every remaining case",
+      "answer": "ELSE"
+    },
+    {
+      "clue": "Python: `___ i in range(5):` iterates over a sequence",
+      "answer": "FOR"
+    },
+    {
+      "clue": "Python: `___ count < 10:` repeats as long as a condition holds",
+      "answer": "WHILE"
+    },
+    {
+      "clue": "Python: `for i in ___(10):` produces 0 through 9",
+      "answer": "RANGE"
+    },
+    {
+      "clue": "Python: keyword that exits the innermost loop immediately",
+      "answer": "BREAK"
+    },
+    {
+      "clue": "Python: keyword that skips the rest of this iteration",
+      "answer": "CONTINUE"
+    },
+    {
+      "clue": "Python: placeholder statement that does nothing at all",
+      "answer": "PASS"
+    },
+    {
+      "clue": "Python 3.10+: `___ command:` followed by `case` blocks",
+      "answer": "MATCH"
+    },
+    {
+      "clue": "Python: `for i, x in ___(items):` hands you index and value together",
+      "answer": "ENUMERATE"
+    },
+    {
+      "clue": "Python: `for a, b in ___(xs, ys):` walks two lists in lockstep",
+      "answer": "ZIP"
+    },
+    {
+      "clue": "Python: `if x ___ allowed:` tests whether x is a member",
+      "answer": "IN"
+    }
+  ]
+}
