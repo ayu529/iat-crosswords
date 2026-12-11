@@ -343,7 +343,6 @@ function buildEntries() {
   entries = [];
   cellEntries = new Map();
   let number = 0;
-  const shownAnswers = new Set();
 
   activePuzzle.rows.forEach((row, rowIndex) => {
     [...row].forEach((value, columnIndex) => {
@@ -354,18 +353,15 @@ function buildEntries() {
       if (!startsAcross && !startsDown) return;
 
       const candidates = [];
-      const cellAnswers = new Set();
       if (startsAcross) {
         const answer = collectCells(rowIndex, columnIndex, "across").map((cell) => activePuzzle.rows[cell.row][cell.column]).join("");
-        if (answer.length >= 2 && !shownAnswers.has(answer) && !cellAnswers.has(answer)) {
-          cellAnswers.add(answer);
+        if (answer.length >= 2) {
           candidates.push(["across", answer]);
         }
       }
       if (startsDown) {
         const answer = collectCells(rowIndex, columnIndex, "down").map((cell) => activePuzzle.rows[cell.row][cell.column]).join("");
-        if (answer.length >= 2 && !shownAnswers.has(answer) && !cellAnswers.has(answer)) {
-          cellAnswers.add(answer);
+        if (answer.length >= 2) {
           candidates.push(["down", answer]);
         }
       }
@@ -375,7 +371,6 @@ function buildEntries() {
       number += 1;
       cells[rowIndex][columnIndex].number = number;
       candidates.forEach(([wordDirection, answer]) => {
-        shownAnswers.add(answer);
         addEntry(wordDirection, rowIndex, columnIndex, number);
       });
     });
